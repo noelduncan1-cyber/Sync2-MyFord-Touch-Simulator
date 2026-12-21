@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SYNC 2 — MyFord Touch fake-backend host</title>
+<script>
+/* Pre-paint window mode . The clean/debug body classes were only added
+   in app.js boot() after DOMContentLoaded + a persist fetch, so the
+   raw HTML header/panel painted first in both windows. Decide the
+   mode from the URL here, before first paint, and hide the old
+   debug chrome inline; style.css body.clean/body.debugonly rules
+   take over once boot() adds the class. */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var mode = q.get('clean') === '1' ? 'clean'
+    : q.get('debug') === '1' ? 'debug' : 'main';
+  document.documentElement.dataset.winmode = mode;
+})();
+</script>
+<style>
+html[data-winmode="clean"] body,html[data-winmode="debug"] body{background:#000}
+html[data-winmode="clean"] header,html[data-winmode="clean"] #panel,
+html[data-winmode="clean"] #wheelBar,html[data-winmode="clean"] #nowPlaying,
+html[data-winmode="clean"] #cluster{display:none!important}
+html[data-winmode="debug"] header,html[data-winmode="debug"] #stageWrap,
+html[data-winmode="debug"] #brandRow,html[data-winmode="debug"] #tabs,
+html[data-winmode="debug"] .tab,html[data-winmode="debug"] .debugHead{display:none!important}
+</style>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div class="brand">SYNC&nbsp;2 <span>MyFord Touch · fake-backend host</span></div>
+  <div class="status">
+    <span id="screenReadout" title="Current screen (SyncViewSet)">booting…</span>
+    <span id="clock"></span>
+    <label>Brand <select id="brandSel"><option>Ford</option><option>Lincoln</option><option>Mercury</option></select></label>
+    <label>Splash <select id="splashSel">
+      <option value="ford">Ford welcome</option><option value="raptor">Raptor welcome</option>
+      <option value="lincoln">Lincoln welcome</option><option value="mercury">Mercury welcome</option><option value="none">None</option></select></label>
+    <button id="rebootBtn" title="Reboot SYNC: departure → Performing System Maintenance → splash → Home (Ctrl+Shift+R)">⟳ Restart SYNC</button>
+    <button id="departBtn">Departure anim</button>
+    <button id="cleanWinBtn" title="Open SYNC alone in a clean window (800x480 aspect, resizable)">⧉ Clean SYNC window</button>
+    <button id="debugWinBtn" title="Open debug tools in a separate window">⧉ Debug window</button>
+    <button id="panelToggleBtn" title="Hide/show debug panel">Hide panel</button>
+  </div>
+</header>
+<main>
+  <section id="stageWrap">
+    <div id="stage">
+      <div id="ruffleContainer"></div>
+    <div id="splash"><video id="splashVideo" muted playsinline></video>
+        <img id="splashImg" alt=""><div id="splashHint">click to skip</div></div>
+      <div id="powerOff"><button id="powerOnBtn">⏻ Power on</button></div>
+      <div id="mapOverlay" hidden>
+        <canvas id="mapCanvas" width="800" height="480"></canvas>
+        <div id="mapTurn"><img id="mapTurnIcon" alt="" src="/fs/8inchSkins/Ford/Sync/Components/Icons/TurnIcons/IconsLarge/Continue.png">
+          <div><div id="mapTurnDist">0.4 mi</div><div id="mapTurnText">Woodward Ave</div></div></div>
+        <div id="mapEta"><div id="mapEtaDist">12 mi</div><div id="mapEtaTime">18 min</div></div>
+        <div id="mapStreet">Woodward Ave</div>
+        <div id="mapCompass">NE</div>
+        <button id="mapClose" title="Exit map / orientation">➤</button>
+      </div>
+    </div>
+    <div id="wheelBar">
+      <button id="voiceBtn" title="Steering-wheel voice button (PTT)">🎙 VOICE</button>
+      <button data-nav="Home">⌂ Home</button>
+      <button data-nav="Phone">Phone</button>
+      <button data-nav="Media">Entertainment</button>
+      <button data-nav="Climate">Climate</button>
+      <button data-nav="Menu">Menu</button>
+      <button data-nav="Info">Info</button>
+      <button id="clusterToggle">Fusion right LCD</button>
+      <span class="vol">Vol <input id="volSlider" type="range" min="0" max="100" value="80"></span>
+    </div>
+    <div id="cluster" hidden tabindex="0" title="2016 Fusion dual-LCD cluster — RIGHT screen only (GS7T-10849-KB/KC recreation). Arrow keys = 5-way pad, Enter = OK.">
+      <div class="cl-head"><span id="clTitle">Entertainment</span><span id="clClock"></span></div>
+      <div id="clBody"></div>
+      <div class="cl-foot"><span>◀ back</span><span>▲▼ scroll</span><span>OK ▶ select</span></div>
+      <div class="cl-pad">
+        <button data-pad="up">▲</button><button data-pad="left">◀</button>
+        <button data-pad="ok">OK</button><button data-pad="right">▶</button><button data-pad="down">▼</button>
+      </div>
+    </div>
+    <div id="nowPlaying">No media loaded — pick a music folder in the Media panel →</div>
+  </section>
+
+  <aside id="panel"><div class="debugHead"><span>MyFord Touch (Sync 2)</span> Debug</div>
+    <div id="debugScene" hidden><div id="debugSceneStage"></div></div>
+    <div class="row wrap" id="brandRow">
+      <label>Brand <select id="brandSel2"><option>Ford</option><option>Lincoln</option><option>Mercury</option></select></label>
+      <label>Splash <select id="splashSel2">
+        <option value="ford">Ford welcome</option><option value="raptor">Raptor welcome</option>
+        <option value="lincoln">Lincoln welcome</option><option value="mercury">Mercury welcome</option><option value="none">None</option></select></label>
+      <label>Window <select id="winSizeSel">
+        <option value="800x480">800×480</option>
+        <option value="1200x720">1200×720</option>
+        <option value="1600x960">1600×960</option>
+        <option value="1500x900">1500×900 (900p)</option>
+        <option value="1800x1080">1800×1080 (1080p)</option></select></label>
+      <button id="fullscreenBtn" title="Fullscreen the SYNC window (F11 toggles, Esc exits)">⛶ Fullscreen</button>
+      <label title="Door chime on the welcome splash, then Samantha speaks the 99041 safety line when Home loads. Once per boot/restart."><input type="checkbox" id="bootChimeToggle" checked> Boot chime + 99041 safety line</label>
+      <span class="hint">Brand switch restarts SYNC with that skin · Window size applies to the SYNC window and is remembered · F11 fullscreen, Esc exits</span>
+    </div>
+    <div class="row wrap"><span id="cdDiagAlways" class="hint">CD diag: checking…</span></div>
+    <nav id="tabs">
+      <button data-tab="screens" class="on">Information · Screens</button>
+      <button data-tab="audio">Media · Audio files</button>
+      <button data-tab="vehicle">Vehicle / Crash</button>
+      <button data-tab="media">Media · USB / CD</button>
+      <button data-tab="voice">Voice / Wheel</button>
+      <button data-tab="phoneclimate">Phone / Climate</button>
+      <button data-tab="dm">Advanced · DM</button>
+      <button data-tab="log">Log</button>
+    </nav>
+
+    <div class="tab" id="tab-screens">
+      <input id="swfSearch" type="search" placeholder="Search all SWFs + splash assets… (e.g. MPSongInfo, Map, Raptor)">
+      <div class="row"><label><input type="checkbox" id="swfBothBrands"> both brands</label>
+      <span id="swfCount"></span></div>
+      <div id="swfList"></div>
+      <div class="row"><button id="hideRawBtn">Hide raw SWF overlay</button>
+      <button id="cycleBtn">cycleScreens()</button></div>
+      <p class="hint">“State” routes through AppConsole.RequestStateChange (real navigation).
+      “Raw” loadClips the SWF over the stage (art/icon/dialog SWFs render standalone;
+      app SWFs need the framework, so State is preferred). Splash MP4/BMP entries play fullscreen.</p>
+    </div>
+
+    <div class="tab" id="tab-audio" hidden>
+      <input id="audioSearch" type="search" placeholder="Search filename / ID / spoken text… (e.g. 101039, ringer, listening)">
+      <div class="row wrap">
+        <select id="audioCat"><option value="">All categories</option></select>
+        <select id="audioLang"><option value="en">ENU/common only</option><option value="">All languages</option></select>
+        <span id="audioCount"></span>
+      </div>
+      <div id="audioList"></div>
+      <p class="hint">All 3,008 Nuance .pcm/.adpcm files, decoded in-browser
+      (IMA ADPCM / s16 PCM, 22050 Hz mono). Categories: Voice Prompts,
+      Tones, Chimes, Ringtones, Warnings (alert popups + EmergencyAssist
+      101xxx spoken lines), Other. Spoken text from Prompts.db where known.
+      Click ▶ to play.</p>
+    </div>
+
+    <div class="tab" id="tab-vehicle" hidden>
+      <h3>Restart</h3>
+      <div class="row wrap"><button id="restartBtn2" class="danger">⟳ Restart SYNC (departure → maintenance → splash → Home)</button>
+      <button id="shutdownBtn">⏻ Shutdown (departure animation)</button></div>
+      <h3>EmergencyAssist / crash</h3>
+      <div class="row wrap">
+        <button id="crashBtn" class="danger">💥 Simulate crash</button>
+        <button id="crashCancelBtn">Cancel 911 call</button>
+        <button id="crashOffBtn">Crash, assist OFF</button>
+        <button id="crashNoPhoneBtn">Crash, no phone</button>
+        <label><input type="checkbox" id="crashAirbag" checked> airbags deployed</label>
+        <label><input type="checkbox" id="crashSeatbelt" checked> seatbelt fastened</label>
+        <label>impact <select id="crashImpact"><option value="101123a">frontal</option><option value="101124a">side</option><option value="101125a">rear</option><option value="101127a">rollover</option><option value="101134">multiple</option></select></label>
+        <label>max speed change <input type="number" id="crashDeltaV" value="35" min="10" max="100" style="width:4em"> mph</label>
+        <label>lat <input type="text" id="crashLat" value="41.8781" style="width:6em"></label>
+        <label>long <input type="text" id="crashLon" value="-87.6298" style="width:6em"></label>
+        <span>(brand follows Brand selector; no recorded "not deployed/not fastened" lines exist — unchecked = line omitted)</span>
+      </div>
+      <h3>MessageCenter warnings (~73)</h3>
+      <select id="warnSel" size="6"></select>
+      <div class="row"><button id="warnOnBtn">Trigger warning + chime</button>
+      <button id="warnOffBtn">Clear warning</button></div>
+      <h3>Vehicle / Crash state</h3>
+      <div class="grid">
+        <label>Outside temp °F <input id="outsideTemp" type="number" value="72"></label>
+        <button id="outsideTempBtn">Send temp</button>
+        <label>Day/night <select id="dayNight"><option value="0">Day</option><option value="1">Night</option></select></label>
+        <button id="dayNightBtn">Send</button>
+        <button id="doorBtn">Driver door open/close</button>
+        <button id="reverseBtn">Reverse gear on/off</button>
+        <button id="distractBtn">Driving restrictions on/off</button>
+        <button id="valetBtn">Valet / transport hints</button>
+        <label>Heading ° <input id="heading" type="range" min="0" max="359" value="45"></label>
+        <span id="headingVal">45° NE</span>
+        <button id="mapBtn">Show fake map</button>
+        <button id="driveBtn">Simulate drive</button>
+      </div>
+    </div>
+
+    <div class="tab" id="tab-media" hidden>
+      <h3>Local music (real audio)</h3>
+      <div class="row wrap">
+        <label class="fileBtn">📁 Pick music folder<input id="folderInput" type="file" webkitdirectory multiple hidden></label>
+        <label class="fileBtn">🎵 Pick files<input id="filesInput" type="file" accept="audio/*" multiple hidden></label>
+        <button id="serverLibBtn">Load server music dir</button>
+      </div>
+      <div id="mediaScanStatus" class="hint" role="status">Pick a music folder — subfolders are scanned too.</div>
+      <div class="row transport">
+        <button data-transport="prev">⏮</button><button data-transport="play">▶</button>
+        <button data-transport="pause">⏸</button><button data-transport="next">⏭</button>
+        <span id="mediaState"></span>
+      </div>
+      <div id="trackList"></div>
+      <p class="hint">Tracks become the virtual USB device (USB1) in Entertainment → Browse.
+      ID3 title/artist/album/genre/art read for MP3; other formats use filename.</p>
+      <h3>Audio CD (real drive)</h3>
+      <div class="row wrap"><span id="cdStatus">CD: checking drive…</span></div>
+      <div class="row transport">
+        <button data-cd="prev" title="Previous CD track">⏮</button><button data-cd="play" title="Play CD">▶</button>
+        <button data-cd="pause" title="Pause CD">⏸</button><button data-cd="next" title="Next CD track">⏭</button>
+        <button data-cd="eject" title="Eject disc">⏏ Eject</button>
+      </div>
+      <div id="cdTrackList"></div>
+      <p class="hint">Insert an audio CD in the Dell drive, then pick CD in Entertainment.
+      The disc is read sector-by-sector and streamed through the same EQ/volume as USB music;
+      track names come from MusicBrainz when online. No disc = fake ABBA disc, as before.</p>
+    </div>
+
+    <div class="tab" id="tab-voice" hidden>
+      <h3>Steering wheel controls</h3>
+    <div id="wheelPanel" title="Steering wheel controls">
+      <div class="wheelPad">
+        <button data-wheel="up">▲</button>
+        <span><button data-wheel="left">◀</button><button data-wheel="ok">OK</button><button data-wheel="right">▶</button></span>
+        <button data-wheel="down">▼</button>
+      </div>
+      <div class="wheelBtns">
+        <button data-wheel="voice" class="voiceBig">🎙 Voice</button>
+        <button data-wheel="phone">📞 Phone</button>
+        <button data-wheel="seek-">⏮ Seek</button>
+        <button data-wheel="seek+">Seek ⏭</button>
+        <button data-wheel="vol-">Vol −</button>
+        <button data-wheel="vol+">Vol +</button>
+        <button data-wheel="mute">Mute</button>
+        <button data-wheel="source">Source</button>
+      </div>
+    </div>
+      <h3>Voice (VUI)</h3>
+      <div class="row"><button id="pttBtn" class="voiceBig">🎙 Push to talk</button>
+      <span id="asrStatus"></span></div>
+      <div class="row"><label title="Always-listening wake word. Audio is processed locally by whisper on this PC only; nothing is sent anywhere."><input type="checkbox" id="wakeToggle" checked> “Hey SYNC” wake word (handsfree, local only — mic audio never leaves this PC)</label> <span id="wakeState" class="hint"></span></div>
+      <div class="row"><input id="voiceCmd" placeholder="…or type a command: play dream · climate 72 · call Mom · voice instructions · help">
+      <button id="voiceCmdBtn">Say it</button></div>
+      <div id="voiceLog"></div>
+      <h3>Prompt player (Nuance recorded fragments)</h3>
+      <div class="row"><input id="promptId" value="101039" size="10">
+      <button id="promptBtn">Play prompt ID</button>
+      <button id="ttsBtn">TTS test</button></div>
+      <select id="promptSel" size="5"></select>
+      <p class="hint">Commands: call &lt;name/number&gt;, play &lt;song/artist&gt;, pause, next/previous track,
+      usb, radio, climate set temperature &lt;n&gt;, voice instructions / line 1-4, phone, entertainment,
+      home, menu, info, help / list of commands, cancel, what's playing.</p>
+    </div>
+
+    <div class="tab" id="tab-phoneclimate" hidden>
+      <h3>Phone</h3>
+      <div class="row wrap"><button id="phoneConnBtn">Connect phone</button>
+      <button id="phoneDiscBtn">Disconnect</button>
+      <button id="phoneIncomingBtn">Incoming call</button>
+      <button id="phoneHangupBtn">Hang up</button></div>
+      <div class="row wrap"><button id="caller1CallBtn">🐷 Alex Rivera is calling</button>
+      <button id="caller2CallBtn">🪵 Brooke Lane is calling</button></div>
+      <div class="row"><label>Phone name <input id="phoneNameInput" size="24" placeholder="My iPhone"></label>
+      <button id="phoneNameBtn">Apply</button></div>
+      <h3>Climate</h3>
+      <div class="row wrap">
+        <button data-climate="7">Driver +</button><button data-climate="8">Driver −</button>
+        <button data-climate="9">Pass +</button><button data-climate="10">Pass −</button>
+        <button data-climate="11">Fan +</button><button data-climate="12">Fan −</button>
+        <button data-climate="13">Auto</button><button data-climate="6">Dual</button><button data-climate="5">A/C</button>
+        <button data-climate="18">Power</button><button data-climate="16">Front defrost</button>
+        <button data-climate="17">Rear defrost</button><button data-climate="15">Recirc</button>
+      </div>
+      <div id="climateState"></div>
+    </div>
+
+    <div class="tab" id="tab-dm" hidden>
+      <h3>Publish notification (SingletonGateway)</h3>
+      <div class="row"><input id="notifyName" value="MessageCenter.Alerts.582" size="28">
+      <input id="notifyVal" value="b:1" size="8" title="b:1 bool, n:5 number, s:text string">
+      <button id="notifyBtn">Publish</button></div>
+      <h3>DataManager get/set</h3>
+      <div class="row"><input id="dmKey" value="ApplicationSettings.ButtonBeepEnabled" size="32">
+      <input id="dmVal" value="n:1" size="8"><button id="dmSetBtn">Set</button></div>
+      <div id="dmLog"></div>
+    </div>
+
+    <div class="tab" id="tab-log" hidden>
+      <div class="row"><button id="clearLogBtn">Clear</button>
+      <label><input type="checkbox" id="logTrace"> show trace/notify</label></div>
+      <pre id="log"></pre>
+    </div>
+  </aside>
+</main>
+<audio id="mediaAudio" preload="auto"></audio>
+<script src="ruffle/ruffle.js"></script>
+<script src="app.js"></script>
+</body></html>

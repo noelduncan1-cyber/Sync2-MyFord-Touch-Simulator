@@ -1,0 +1,184 @@
+*{box-sizing:border-box}body{margin:0;background:#111418;color:#e8ecf1;font:14px system-ui,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;background:#1a1f26;border-bottom:2px solid #2e6da4}
+.brand{font-weight:700;font-size:18px}.brand span{font-weight:400;color:#9fb3c8;font-size:13px}
+.status{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#screenReadout{background:#0b2a44;padding:3px 10px;border-radius:10px;color:#9fd0ff;font-family:monospace}
+main{display:flex;gap:12px;padding:12px;align-items:flex-start}
+#stageWrap{flex:0 0 800px}
+#stage{position:relative;width:800px;height:480px;background:#000;border:3px solid #333;border-radius:8px;overflow:hidden}
+#ruffleContainer,#ruffleContainer>*{width:800px;height:480px}
+#splash{position:absolute;inset:0;background:#000;display:none;z-index:5}
+#splash.on{display:block}
+#splash video,#splash img{width:800px;height:480px;object-fit:cover}
+#splashHint{position:absolute;right:10px;bottom:8px;color:#888;font-size:12px}
+#wheelBar{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center}
+button,.fileBtn{background:#232b35;color:#e8ecf1;border:1px solid #3a4656;border-radius:6px;padding:7px 12px;cursor:pointer;font-size:14px}
+button:hover,.fileBtn:hover{background:#2e3947}
+#voiceBtn{background:#14532d;border-color:#22c55e;font-weight:700;padding:10px 18px}
+.voiceBig{background:#14532d;border-color:#22c55e;font-weight:700}
+.danger{background:#5b1a1a;border-color:#dc2626}
+#nowPlaying{margin-top:8px;color:#9fd0ff;min-height:20px}
+#panel{flex:1;min-width:340px;background:#171c23;border:1px solid #2a333f;border-radius:8px;padding:10px;max-height:calc(100vh - 90px);overflow:auto}
+#tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:10px}
+#tabs button.on{background:#2e6da4}
+.tab h3{margin:14px 0 6px;color:#9fd0ff;font-size:14px}
+.row{display:flex;gap:8px;align-items:center;margin:6px 0}.wrap{flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+input,select{background:#0f1319;color:#e8ecf1;border:1px solid #3a4656;border-radius:5px;padding:6px}
+#swfSearch{width:100%}
+#swfList{height:46vh;overflow:auto;border:1px solid #2a333f;border-radius:6px}
+.swfRow{display:flex;gap:6px;align-items:center;padding:3px 6px;border-bottom:1px solid #20262f;font-size:12.5px}
+.swfRow .nm{flex:1;font-family:monospace;word-break:break-all}
+.swfRow .tag{color:#8ab;font-size:11px}
+.swfRow button{padding:2px 8px;font-size:12px}
+#warnSel,#promptSel{width:100%}
+#trackList{max-height:36vh;overflow:auto}
+.trackRow{padding:4px 6px;cursor:pointer;border-bottom:1px solid #20262f}
+.trackRow:hover{background:#232b35}.trackRow.playing{color:#7dd87d}
+#log{height:55vh;overflow:auto;font-size:11.5px;white-space:pre-wrap}
+#voiceLog,#dmLog{font-size:13px;line-height:1.5}
+.hint{color:#8a97a5;font-size:12.5px}
+.transport button{font-size:17px;padding:6px 14px}
+
+[hidden]{display:none!important}
+
+/* 2016 Fusion right 4.2" LCD recreation (not firmware) */
+#cluster{width:420px;margin:12px auto 0;background:linear-gradient(#0a1622,#050a10);border:3px solid #222;
+ border-radius:14px;color:#eaf4ff;font-family:"Segoe UI",system-ui,sans-serif;overflow:hidden;outline:none}
+#cluster:focus{border-color:#2e6da4}
+.cl-head{display:flex;justify-content:space-between;padding:10px 16px;background:linear-gradient(#144a75,#0b2c47);
+ font-size:19px;font-weight:600;border-bottom:2px solid #2e9be6}
+#clBody{min-height:210px;padding:12px 16px;font-size:18px;line-height:1.55}
+.cl-item{padding:7px 12px;border-radius:5px;color:#cfe6f7}
+.cl-item.sel{background:linear-gradient(#2e9be6,#1668a8);color:#fff;font-weight:600}
+.cl-big{font-size:23px;font-weight:600;color:#fff}
+.cl-sub{color:#9fc6e8;font-size:16px}
+.cl-compass{font-size:54px;text-align:center;color:#fff}
+.cl-foot{display:flex;justify-content:space-between;padding:6px 14px;color:#7fa8c9;font-size:12.5px;border-top:1px solid #1c3a52}
+.cl-pad{display:flex;justify-content:center;gap:6px;padding:8px;background:#0d1117}
+.cl-pad button{border-radius:50%;width:44px;height:36px}
+
+#audioSearch{width:100%}
+#audioList{height:46vh;overflow:auto;border:1px solid #2a333f;border-radius:6px}
+
+/* clean SYNC window: just the 800x480 stage, scaled to fit, aspect kept */
+body.clean header,body.clean #panel,body.clean #wheelBar,body.clean #nowPlaying,body.clean #cluster{display:none!important}
+body.clean{background:#000;overflow:hidden;margin:0}
+body.clean main{display:block;padding:0}
+body.clean #stageWrap{margin:0 auto}
+body.clean #stage{transform-origin:top left;border:none;border-radius:0}
+body.debugonly header,body.debugonly #stageWrap{display:none!important}
+body.debugonly #panel{flex:1}
+body.nopanel #panel{display:none!important}
+
+/* fake nav map overlay (native map is not in SWFs) */
+#mapOverlay{position:absolute;inset:0;z-index:4;background:#10161c}
+#mapCanvas{width:800px;height:480px;display:block}
+#mapTurn{position:absolute;top:12px;right:84px;display:flex;gap:12px;align-items:center;
+ background:rgba(10,20,30,.9);color:#fff;padding:10px 16px;border-radius:8px;border:1px solid #3a5a76}
+#mapTurnIcon{width:56px;height:56px}#mapTurnText{font-size:19px}#mapTurnDist{font-weight:700;font-size:24px}
+#mapEta{position:absolute;left:14px;top:150px;background:rgba(10,20,30,.9);color:#fff;
+ padding:10px 14px;border-radius:8px;border:1px solid #3a5a76;text-align:center}
+#mapEtaDist{font-size:22px;font-weight:700}#mapEtaTime{color:#9fc6e8}
+#mapStreet{position:absolute;left:0;right:0;bottom:0;background:rgba(10,20,30,.92);
+ color:#fff;padding:9px 18px;font-size:20px;border-top:1px solid #3a5a76}
+#mapCompass{position:absolute;top:12px;right:16px;width:54px;height:54px;border-radius:50%;
+ background:rgba(10,20,30,.88);color:#fff;display:flex;align-items:center;justify-content:center;
+ font-size:20px;font-weight:700;border:2px solid #2e9be6}
+#mapClose{position:absolute;top:12px;left:14px;width:48px;height:48px;border-radius:50%;font-size:20px;color:#ff4444;background:rgba(10,20,30,.9)}
+
+/* steering wheel controls (debug window top) */
+#wheelPanel{display:flex;gap:14px;align-items:center;padding:8px 4px;border-bottom:1px solid #333}
+.wheelPad{display:flex;flex-direction:column;align-items:center;gap:3px}
+.wheelPad button{min-width:44px;padding:7px 10px}
+.wheelBtns{display:flex;flex-wrap:wrap;gap:6px}
+.wheelBtns button{padding:9px 12px}
+#powerOff{position:absolute;inset:0;z-index:9;background:#000;display:none;
+ align-items:center;justify-content:center}
+#powerOff.on{display:flex}
+#powerOff button{font-size:22px;padding:16px 30px;border-radius:12px}
+
+/* ===== Debug UI redesign: SYNC 2 match  =====
+   Black/white base like MFT, quadrant accents: Phone yellow, Media red,
+   Climate blue, Information green. Crash red, Voice green. */
+body{background:#000;color:#fff}
+header{background:#000;border-bottom:3px solid #fff}
+.brand span{color:#ccc}
+#screenReadout{background:#111;color:#fff;border:1px solid #555}
+#panel{background:#000;border:2px solid #444;border-radius:0;padding:14px}
+.debugHead{font-size:26px;font-weight:300;letter-spacing:.04em;padding:4px 2px 12px;border-bottom:1px solid #444;margin-bottom:12px}
+.debugHead span{font-weight:700}
+button,.fileBtn{background:linear-gradient(#3a3a3a,#141414);color:#fff;border:1px solid #777;border-radius:4px;padding:12px 16px;font-size:15px;min-height:48px}
+button:hover,.fileBtn:hover{background:linear-gradient(#555,#222);border-color:#fff}
+button:active{background:#fff;color:#000}
+input,select{background:#000;color:#fff;border:1px solid #777;border-radius:4px;padding:11px;font-size:15px;min-height:46px}
+label{font-size:15px}
+#tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#tabs button{text-align:left;font-size:16px;padding:14px 16px;border-left:8px solid #fff}
+#tabs button.on{background:#fff;color:#000;font-weight:700}
+#tabs button[data-tab="screens"]{border-left-color:#2fbf71}
+#tabs button[data-tab="audio"],#tabs button[data-tab="media"]{border-left-color:#e02323}
+#tabs button[data-tab="vehicle"]{border-left-color:#e02323}
+#tabs button[data-tab="voice"]{border-left-color:#22c55e}
+#tabs button[data-tab="phoneclimate"]{border-left:8px solid #f5c518;box-shadow:inset 0 -6px 0 #1e90d6}
+.tab h3{color:#fff;font-size:19px;font-weight:600;border-bottom:2px solid #fff;padding-bottom:6px;margin:22px 0 10px}
+#tab-phoneclimate h3:first-child{border-bottom-color:#f5c518}
+#tab-media h3,#tab-audio h3{border-bottom-color:#e02323}
+#tab-voice h3{border-bottom-color:#22c55e}
+.hint{color:#bbb;font-size:13.5px;line-height:1.45}
+.row{gap:10px;margin:10px 0}
+.grid{gap:10px}
+.danger,#crashBtn{background:linear-gradient(#b91c1c,#7f1d1d);border-color:#ff4444;font-weight:700}
+#voiceBtn,.voiceBig{background:linear-gradient(#15803d,#14532d);border-color:#22c55e;font-weight:700}
+#swfList,#audioList{border:1px solid #555;border-radius:0}
+.swfRow,.trackRow{border-bottom:1px solid #333;padding:8px}
+.swfRow button{min-height:36px;padding:6px 12px}
+.transport button{font-size:20px;padding:12px 20px}
+#brandRow{border:1px solid #444;padding:12px;margin-bottom:12px;background:#0a0a0a}
+#wheelBar button{min-height:48px}
+#tab-phoneclimate h3:nth-of-type(2){border-bottom-color:#1e90d6}
+
+/* ===== Debug as Settings.swf  =====
+   Layout mirrors official Settings screen: top bezel bar, left rail
+   category list (Clock/Display/Sound/Vehicle/Settings/Help style),
+   black right pane rows. Settings = black, no quadrant wash.
+   Quadrant accents only as rail edge + bezel segment line. */
+#panel{display:grid;grid-template-columns:190px 1fr;column-gap:0;align-items:start;padding:0;background:#000}
+.debugHead{grid-column:1/-1;background:linear-gradient(#2b2b2b,#050505);padding:14px 16px 12px;margin:0;border-bottom:3px solid #fff;position:relative}
+.debugHead:after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:linear-gradient(90deg,#f5c518 0 25%,#2fbf71 25% 50%,#e02323 50% 75%,#1e90d6 75% 100%)}
+#brandRow{grid-column:1/-1;margin:0;border:0;border-bottom:1px solid #333;background:#050505}
+#tabs{display:flex;flex-direction:column;gap:0;border-right:1px solid #444;background:#000}
+#tabs button{border:0;border-bottom:1px solid #333;border-left:6px solid #fff;border-radius:0;background:linear-gradient(#262626,#0d0d0d);padding:18px 14px;font-size:16px;text-align:left;min-height:64px}
+#tabs button.on{background:linear-gradient(#8a8a8a,#4a4a4a);color:#fff;font-weight:700}
+.tab{grid-column:2;padding:6px 16px 18px;min-width:0}
+.tab h3{background:linear-gradient(#1c1c1c,#050505);border:1px solid #333;border-bottom:2px solid #fff;padding:12px 14px;margin:18px 0 12px}
+@media(max-width:640px){#panel{grid-template-columns:132px 1fr}#tabs button{font-size:14px;padding:14px 10px}}
+
+/* ===== Debug window = real Settings scene  =====
+   A second bootstrap/AppConsole instance in the debug window, parked
+   at Menu.Settings: official corners (Phone / Information /
+   Entertainment Off / Climate Off), Home decoration, Settings gear
+   pushed, working clock in the top bezel. Corners/rail/Home are
+   decoration; debug controls are native AS2 clips (DebugShim.as)
+   inside the Settings pane. NO HTML overlay. */
+body.debugonly main{padding:0}
+body.debugonly #panel{max-height:100vh;border:0}
+#debugScene{grid-column:1/-1;position:relative;width:100%;aspect-ratio:800/480;background:#000;overflow:hidden}
+#debugSceneStage{position:absolute;left:0;top:0;width:800px;height:480px;transform-origin:top left}
+#debugSceneStage #stage{border:0;border-radius:0}
+
+/* Native AS2 debug : debug window shows
+   only the 800x480 Settings scene; HTML panel is hidden plumbing. */
+body.debugonly #brandRow,body.debugonly #tabs,body.debugonly .tab{display:none!important}
+body.debugonly{background:#000;overflow:hidden}
+body.debugonly main{display:block;padding:0}
+body.debugonly #panel{display:block;width:800px;height:480px;margin:0 auto;padding:0;border:0;max-height:none;overflow:hidden;background:#000}
+body.debugonly #debugScene{width:800px;height:480px;aspect-ratio:auto;margin:0}
+body.debugonly .debugHead{display:none}
+body.debugonly #splashHint{display:none}
+
+/* Debug boot stability : hide the Ruffle stage
+   while the debug companion boots/reboots so native boot screens
+   (Home/PIN/Menu churn) never pop up randomly; the splash overlay
+   is a sibling and still shows. Revealed when boot finishes. */
+body.debugbooting #ruffleContainer{opacity:0;pointer-events:none}

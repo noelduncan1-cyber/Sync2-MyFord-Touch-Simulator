@@ -1,0 +1,1843 @@
+{
+ "archive": "sync2-binaries.tar.gz",
+ "archive_size": 27533859,
+ "archive_sha256": "054d034990d043ebbb858ebb8c18a01497ca818993293193a4b4530ff360dd24",
+ "base64_size": 36711812,
+ "parts": [
+  "part-000.b64",
+  "part-001.b64",
+  "part-002.b64",
+  "part-003.b64",
+  "part-004.b64",
+  "part-005.b64",
+  "part-006.b64",
+  "part-007.b64",
+  "part-008.b64",
+  "part-009.b64",
+  "part-010.b64"
+ ],
+ "file_count": 364,
+ "total_bytes": 32567991,
+ "files": [
+  {
+   "path": "bt/bt-bundle.zip",
+   "size": 11902286,
+   "sha256": "7ed400f1109c95063c83ef764624d50366791064c3531436a19245b4b9df3f42"
+  },
+  {
+   "path": "build/icon.png",
+   "size": 70260,
+   "sha256": "60958903f63f092ec0885b3b856f52e819c471e572cbfaeb10e7254182a8e34f"
+  },
+  {
+   "path": "docs/screenshots/climate.png",
+   "size": 72559,
+   "sha256": "5d7df1a6cad1ec479261f181406919dce667baf46c913be9d15c7f0f7186711e"
+  },
+  {
+   "path": "docs/screenshots/cluster-bluetooth.png",
+   "size": 162234,
+   "sha256": "ca22d9baac7f95ecabfbd4db43533f41ac18303c919a069f2f398fd063bf2fd3"
+  },
+  {
+   "path": "docs/screenshots/cluster-climate.png",
+   "size": 181991,
+   "sha256": "6a711b27e053bfded41421a400f37ab8834cb82f4e8486c9ba28182846f4c57a"
+  },
+  {
+   "path": "docs/screenshots/cluster-compass.png",
+   "size": 195428,
+   "sha256": "28f26be4e656669c92d649afc54de4690e8179b3af2ccdf0996a5ba8070a7d45"
+  },
+  {
+   "path": "docs/screenshots/cluster-entertainment.png",
+   "size": 161726,
+   "sha256": "3f2483551efe7b90e93cf1d2867e4ddf7ea5c53e08995b3e536844b118348824"
+  },
+  {
+   "path": "docs/screenshots/cluster-menu.png",
+   "size": 159504,
+   "sha256": "8c2a033fdd88b6db11a35637cb508fbc69de96b50a04e9bd2ce09d516b7b3d94"
+  },
+  {
+   "path": "docs/screenshots/cluster-phone.png",
+   "size": 184801,
+   "sha256": "fa6ea50bdcdf909958b5fdb59457e1a64a7ede94ff5b9647dd643cfc3667a507"
+  },
+  {
+   "path": "docs/screenshots/debug-climate.png",
+   "size": 74491,
+   "sha256": "fb3817a91ae0fa9defdf42d2d654a22c4d45f6b09ec15d64271b453960bb37de"
+  },
+  {
+   "path": "docs/screenshots/debug-crash.png",
+   "size": 62986,
+   "sha256": "2a1bd2fc417ff1e54f355bd196fa22c74ac3b8126114209bad0c5d9941d53e3d"
+  },
+  {
+   "path": "docs/screenshots/debug-entertainment-more.png",
+   "size": 65107,
+   "sha256": "d15ec71df80789bec3fd5cc675093d2febe90c985186f58dc604d9c67adceb2e"
+  },
+  {
+   "path": "docs/screenshots/debug-entertainment.png",
+   "size": 72436,
+   "sha256": "479e13dc62c95bbddb8ac1a4a744adf269b50958ba4dec661e3229a57094ba8e"
+  },
+  {
+   "path": "docs/screenshots/debug-main.png",
+   "size": 50296,
+   "sha256": "675c49d6dc96e4b944f051fe24acab4ce6f8859d5145b2e9d3c143df16631dca"
+  },
+  {
+   "path": "docs/screenshots/debug-phone.png",
+   "size": 68943,
+   "sha256": "1bf7f8a24f97ba4748c4996e407481b6ac7fdaeb9158a4c7be4e74382589a224"
+  },
+  {
+   "path": "docs/screenshots/debug-voice.png",
+   "size": 68950,
+   "sha256": "4c68184e3d3fb6d72e23183cc4c14d0d314e84d0fe740281d9063aff63a854a7"
+  },
+  {
+   "path": "docs/screenshots/emergency-call.png",
+   "size": 72285,
+   "sha256": "acae000888e41dfdd934bb904046fa34a51ff1a8178d3896c71fe9c2a33f7996"
+  },
+  {
+   "path": "docs/screenshots/emergency-countdown.png",
+   "size": 50766,
+   "sha256": "5c0be86b8eeef870f67f3a7c0bd757d3b70a85563d05437522ac643fac06f1f3"
+  },
+  {
+   "path": "docs/screenshots/entertainment-am.png",
+   "size": 89209,
+   "sha256": "a1ec5617fb1e406bf2ee708b1f0222d354db37c6042da49c1504784334a8f63c"
+  },
+  {
+   "path": "docs/screenshots/entertainment-bluetooth-stock.png",
+   "size": 110582,
+   "sha256": "c1a7c623076b77af9ee17e5fa2fd5f821523aa6b077e063e9d144959067485c6"
+  },
+  {
+   "path": "docs/screenshots/entertainment-bluetooth.png",
+   "size": 109712,
+   "sha256": "9238a60bb043fa822c862f6afc3e58522fa2369efbc28c4febd8a052333b856d"
+  },
+  {
+   "path": "docs/screenshots/entertainment-cd.png",
+   "size": 92101,
+   "sha256": "da6ea5eaa7ec0ce30457f3318526f6aad6b0edc137b6a6a4bfa76cebd8bad01a"
+  },
+  {
+   "path": "docs/screenshots/entertainment-fm.png",
+   "size": 88517,
+   "sha256": "22cca691472ca0b85af314d70c08bd3f1baf7f0619182aedc753e5873e88f0fd"
+  },
+  {
+   "path": "docs/screenshots/entertainment-options.png",
+   "size": 49993,
+   "sha256": "d0c17acd5fc29222bbe603948b2129e994bf85e22a359883cb2746fea1dc9651"
+  },
+  {
+   "path": "docs/screenshots/entertainment-sirius.png",
+   "size": 94352,
+   "sha256": "65b870dd7e8f21d2df1b2439b5cdce4e4691be9c74664f90e4a3018564216efd"
+  },
+  {
+   "path": "docs/screenshots/entertainment-usb.png",
+   "size": 86634,
+   "sha256": "d15406e32f854911b478ce0d7b6d497f68f35e0a4ce8a090db3e1fad84c604d2"
+  },
+  {
+   "path": "docs/screenshots/home.png",
+   "size": 139662,
+   "sha256": "159b7a2886e2480800891613a1ac3cb20c44ec153543ddff4190678c64fa1bd8"
+  },
+  {
+   "path": "docs/screenshots/info.png",
+   "size": 66445,
+   "sha256": "c945ffebdd7d5f11c8d8bf051ad43fca5e1519887cb3c83c5bb41427fc78cb56"
+  },
+  {
+   "path": "docs/screenshots/lincoln-climate.png",
+   "size": 118350,
+   "sha256": "d30fded9dd600352e6a06cd4f5ccde503228043bcb49299bffa9b195691b10df"
+  },
+  {
+   "path": "docs/screenshots/lincoln-entertainment.png",
+   "size": 114989,
+   "sha256": "8b2bd5cd911cc2805206812a7245f510834b767dcfcb03ee2a43ffd55f10f0ab"
+  },
+  {
+   "path": "docs/screenshots/lincoln-home.png",
+   "size": 71558,
+   "sha256": "10396d57e7aee1a5e79d96c4cb22bca0370c57588488c9676929f6929921895f"
+  },
+  {
+   "path": "docs/screenshots/lincoln-phone.png",
+   "size": 148872,
+   "sha256": "d25875e63a2a2711cfb352e25ce86c0b87636cb42aab933303b40ae6d10828b7"
+  },
+  {
+   "path": "docs/screenshots/phone-active-call.png",
+   "size": 56985,
+   "sha256": "d807b33206bed6d2c2ae39681760014ebb38685720cd0b15382e0aae140fbde2"
+  },
+  {
+   "path": "docs/screenshots/phone-incoming.png",
+   "size": 56519,
+   "sha256": "8a0c78a90b99255eef3a23cd965b251bea09bce2770de058c41021fc55efea8c"
+  },
+  {
+   "path": "docs/screenshots/phone-pairing.png",
+   "size": 71981,
+   "sha256": "261f0a3765bbd29fdf02cebbeb3775ffa65df3b8560f4e690a8a120266159c0c"
+  },
+  {
+   "path": "docs/screenshots/phone-phonebook.png",
+   "size": 93353,
+   "sha256": "df6f40eec820fd4bd3693b8d583c257215d2ff96675f8fc08318bb17b65fe8bd"
+  },
+  {
+   "path": "docs/screenshots/phone-ringer.png",
+   "size": 78302,
+   "sha256": "2ece72c644bb9c412643f199f8704982c8f4d5dde23f39598cbd964cdad5b6af"
+  },
+  {
+   "path": "docs/screenshots/phone-settings.png",
+   "size": 91809,
+   "sha256": "5e4cf6ca894b87b8cdd5dd9414016c8011321c592284fe575881cfac956c958e"
+  },
+  {
+   "path": "docs/screenshots/phone-texts.png",
+   "size": 97719,
+   "sha256": "e9456b0ff427e17d3b734af5ac51b853af6bcfddf183b46c3673a8d7d1dcaa99"
+  },
+  {
+   "path": "docs/screenshots/phone.png",
+   "size": 113644,
+   "sha256": "db556fe8791ca10c13c805ce2a97baa0c83c2017aaf7221f7de93c15483250dd"
+  },
+  {
+   "path": "docs/screenshots/settings-menu.png",
+   "size": 67525,
+   "sha256": "c6442e55dee3f10d0dd1e16a1494280f73653d07cf01548bc138e084a4278059"
+  },
+  {
+   "path": "docs/screenshots/settings-system.png",
+   "size": 64014,
+   "sha256": "edcd0574eda30a9a0e10322baa94a731f25f80c2080464cd4316302b84d765c0"
+  },
+  {
+   "path": "docs/screenshots/settings-vehicle.png",
+   "size": 53771,
+   "sha256": "82c6a0024cde81269d9360209e070789993c359c25ef556157a2a7be4564f81e"
+  },
+  {
+   "path": "docs/screenshots/settings.png",
+   "size": 64255,
+   "sha256": "e57eed09153208dd7ed9c1c35b94088aa8001136529a7b565e3718a7666fb926"
+  },
+  {
+   "path": "docs/screenshots/setup.png",
+   "size": 76443,
+   "sha256": "67edff9b94fbd4a827dc656fc6d027902bd4ccedcd32116ae49fdba8b03209b0"
+  },
+  {
+   "path": "docs/screenshots/splash-ford.png",
+   "size": 163468,
+   "sha256": "740da4cf32a6411b2a16f0a45dbf9071090efed54974aef8777e65ba8e4d81d5"
+  },
+  {
+   "path": "docs/screenshots/splash-lincoln.png",
+   "size": 98746,
+   "sha256": "45ac72669093b236f2f2a03938417b280cef8196428ad13863b4bd691b6d98b6"
+  },
+  {
+   "path": "docs/screenshots/splash-mercury.png",
+   "size": 166777,
+   "sha256": "2a538f74b1032fcc28afced7186eec8157ac6f3f5a67a866bd3aa4f3ec74ce39"
+  },
+  {
+   "path": "docs/screenshots/splash-raptor.png",
+   "size": 92865,
+   "sha256": "a8af1d1221f68f31dcf5530980be73755caa3d76fafb84304abf135fc9fd67b7"
+  },
+  {
+   "path": "docs/screenshots/valet-pin.png",
+   "size": 47532,
+   "sha256": "b78176ceabe8fc63b7c79ae406b98b408d1578eecf4e686fd9f20fd75b59c765"
+  },
+  {
+   "path": "docs/screenshots/voice.png",
+   "size": 53399,
+   "sha256": "c0f4b88c28b7048c36e20b49a709595669046654a0fc5e38fa631e71becaa619"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Change_Lane_East.png",
+   "size": 12760,
+   "sha256": "929490e22a3980a5229332f41b72de87d4aa4c7cf2143dab11e6b93ffef8ed23"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Change_Lane_West.png",
+   "size": 13130,
+   "sha256": "984077c276c1eef988e7407f3cfc35546e0ce2401e3f2b1baa3af09944725573"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Continue.png",
+   "size": 8115,
+   "sha256": "a2194198191c64e4459d88715676238092e8246f4251f790516c98a5667ad482"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Dest_Ahead.png",
+   "size": 15252,
+   "sha256": "598931df25a0e588eeb1a849a8a2b7f24b67d0d942dfbf060c53df04c9e3ab4d"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Dest_Left.png",
+   "size": 17629,
+   "sha256": "4c9413cd6481a2b1a5bd1a98c404b5cacad9572be58475369b4da23688425b80"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Dest_Right.png",
+   "size": 17271,
+   "sha256": "168c70492b0127a890c9bcc07337147dff3b858f3f0b5d36bcd42d48d2b0fdb4"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Keep_Left.png",
+   "size": 14471,
+   "sha256": "60c263d395a921e8d7b51046e50af0c7b0698f3013159f7c24d3c81ee7f18ecd"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Keep_Right.png",
+   "size": 14759,
+   "sha256": "42c98295561c601ab02c80a6924adc07b1782e37bf952e5fce29467fee4f8c6b"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Left.png",
+   "size": 9556,
+   "sha256": "d4dca4fe4c55c648a6f460e60c4af0baff22e87c0ced5f852f94830fc08f54e0"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Left_Exit.png",
+   "size": 14667,
+   "sha256": "d6f548f92f2cd9933fddfe3fd1d483528737c631e2f41a69eaf788b0b5aa38c6"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Off_Route.png",
+   "size": 11295,
+   "sha256": "739882c931f2bb37f482b64c49f420817506b533dfd0ed9fcfa66757a7879d82"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_LH1.png",
+   "size": 14929,
+   "sha256": "a039e839414426301fefee890fc91dfa6b4d82b9b8ec65356d2cb2c3743612be"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_LH2.png",
+   "size": 15413,
+   "sha256": "344285778e70d085002a65ab1e3da7edef6d70868cf1433236d95c8d48921a3c"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_LH3.png",
+   "size": 14771,
+   "sha256": "bdcd1a2ae01fdeba7e8fc61626c234a16340a67c40ba48a30cada43c27ad0bb7"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_LH4.png",
+   "size": 14620,
+   "sha256": "77ea82aa4bc4cfe75a1dabfa78535fe9cf17bf4f4550cd507bb7da3bd792dfa7"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_LH5.png",
+   "size": 15183,
+   "sha256": "6858f571173e61bdb83235d2784179b7d30c93edfc609dc99c9618370664e0c4"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_LH6.png",
+   "size": 15500,
+   "sha256": "5792eee7797e8afe3b1a64576e8f3806833b4fb6ba7c3771ed7a370560291ac1"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_LH7.png",
+   "size": 13794,
+   "sha256": "241ff47c032332f1641460526b4bde9a94b7b0bc1c7f4794ae5dd86ea113bea4"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_RH1.png",
+   "size": 15338,
+   "sha256": "7df666c692b8c44c71a1c7dc50da42b28cac91e46704f41540886933e5103922"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_RH2.png",
+   "size": 15817,
+   "sha256": "306fe495a3ff174ecb4f163ee3b29763f3d10744248a5e011e61dddc805c83b1"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_RH3.png",
+   "size": 15026,
+   "sha256": "4956a37f80ae7f6361764ca2b465afa6927255e8e4322377421d9fbaade6e6e5"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_RH4.png",
+   "size": 15395,
+   "sha256": "8aa7fd6e1d56c1bd9de97835e662908096e153685f5af596076aaf16d1cfd880"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_RH5.png",
+   "size": 15141,
+   "sha256": "c7ea1062bc14aa386b7a5cf78c6848d6ba26d0a214b1c454559e89159c8e2afe"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_RH6.png",
+   "size": 14670,
+   "sha256": "d1b38f872dff9195042218dbf0031b7c05279e1270f5f00a9d5a58844bb9d94d"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/RA_RH7.png",
+   "size": 14059,
+   "sha256": "1574ca6377be88ffb975f69c50b62d7974efe7119e5f949b45c916c7b1d3e0ec"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Right.png",
+   "size": 9686,
+   "sha256": "eb020889fcb05d41c6bd54704f47119599fed28ee71d8357493e6a1e2c145df7"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Right_Exit.png",
+   "size": 14456,
+   "sha256": "1241e0cd2ac07396e3b140ed6dcfa017906338bcc4c8e26c22d36d97b37f7f02"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Sharp_Left.png",
+   "size": 9979,
+   "sha256": "ce6a9e4188e38344b07e0045a275363ba3d85d91ca1cce80691bfa8b6a84b4e6"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Sharp_Right.png",
+   "size": 10149,
+   "sha256": "a94be95cd22570e38666c95e19ad08ddbeba07d3b752a855891c86184b368add"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Slight_Left.png",
+   "size": 9007,
+   "sha256": "905075747d33a4bf4470352dba56cf39d289263ac76ad9cd8e2dacfd1b2715b3"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/Slight_Right.png",
+   "size": 9066,
+   "sha256": "f563ee34f94f3a007f0d118661b9728af824576be74033cc6a689715a661e20b"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/U-Turn_Left_Traffic.png",
+   "size": 12115,
+   "sha256": "9b854ab2262e6ee0e8b7a01c0b320b2f7632f7e650a7102ec4d3bc232de815f6"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/IconsHuge/U-Turn_Right_Traffic.png",
+   "size": 12055,
+   "sha256": "505a6ce937d7e68f8215654c0c699fa813d690e2dd82d4a05b992a98b9f1492b"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Info/SyncServices/SyncServices.swf",
+   "size": 129241,
+   "sha256": "f1d522501d9d283c77f3b5e9b6775540f1fdb658ccf2794bd859c0d9790c9d3b"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Menu/Vehicle/VehicleHealthReport/VehicleHealthReport.swf",
+   "size": 33529,
+   "sha256": "086dfe44fab8cc2a1cb6b585d0dd43c68f4a55d1da76d3fb341ac61084977a6e"
+  },
+  {
+   "path": "packages/EA5T-14D546-BE/data/Menu/Vehicle/VehicleHealthReport/VehicleHealthReportIcon.swf",
+   "size": 336,
+   "sha256": "8b6035833ea05b854900b99a61e8d4670aaa2b48b2d544012e106488652b6dcc"
+  },
+  {
+   "path": "packages/EA5T-14D546-DF/data/EmergencyAssistGlobal.db",
+   "size": 8192,
+   "sha256": "d8a8b9cfbb28c174ff6d2e45ed01caf91a3ff0f7ee32575935b276ea8414a031"
+  },
+  {
+   "path": "packages/EA5T-14F496-MA/data/Custom/Raptor_DM8_Dep_Anim.mp4",
+   "size": 215203,
+   "sha256": "ed98085698bc9d618874791dc27c52078d9f6bffc64c671ab885101304de9adc"
+  },
+  {
+   "path": "packages/EA5T-14F496-MA/data/Custom/Raptor_DM8_Open_Anim.mp4",
+   "size": 279936,
+   "sha256": "d0d0ada206bade7289fce4edb802af386d284be3c7f2341132767c9f030e5933"
+  },
+  {
+   "path": "packages/EA5T-14F496-MA/data/Custom/Raptor_DM8_Open_Img.bmp",
+   "size": 768072,
+   "sha256": "e49be8d3b75472ff882a0ab760b964265db6277ea69240d7f44a389db655f6bf"
+  },
+  {
+   "path": "packages/EA5T-14F496-MA/data/Custom/Raptor_DM8_Wel_Anim.mp4",
+   "size": 206350,
+   "sha256": "7561669350c9a990d567810fcc01318fddd53fdbc3596215f50118e4c55e4ac7"
+  },
+  {
+   "path": "packages/EA5T-14F496-VE/data/MapC489.swf",
+   "size": 348248,
+   "sha256": "584fa7f9b8edece10ff261a6a953b68141d9cfb4475e9a92aa6eca775bfd2a46"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/ConsolasNewIsoWhiteOutline.png",
+   "size": 82020,
+   "sha256": "d47f28e72bceb426f031332f74f3b9aa6c80e388051803fda0d2707760a8d3b8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/ar_SA/audio_info_ar_SA.txt",
+   "size": 15072,
+   "sha256": "9a31583e14343dce00a8c1c54e0a9fffd61dbe4e9c828c4d2e60e5595c9443b6"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/de_DE/audio_info_de_DE.txt",
+   "size": 15236,
+   "sha256": "e2a7db661715a1a0b5f91dff512b3d308f8a41eb479f93ea983d7df0d79b79ac"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/en_GB/audio_info_en_GB.txt",
+   "size": 12960,
+   "sha256": "ab4978d7e5d833382c4e4dedd3aeac8910a65aa5e8ed50e2f99695c3ad7c282e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/en_US/audio_info_en_US.txt",
+   "size": 25180,
+   "sha256": "52008a03eb004b54bb60ad440679cefed36cc736711c081220cdb9431dacb365"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/es_ES/audio_info_es_ES.txt",
+   "size": 16724,
+   "sha256": "70881d617f85d10df574cebd02742ceab7cfe92db67de8f5e1b33ad642469f5a"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/es_MX/audio_info_es_MX.txt",
+   "size": 24926,
+   "sha256": "182a871b0ca56fd4279349a09fc6f90dbd6a8738280fcec826bc61051806cdd8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/fr_CA/audio_info_fr_CA.txt",
+   "size": 20068,
+   "sha256": "bd8e458f334d65846207ddceb8b084fbc204edccfa898a2cfb8c0ef2e4eecdd7"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/fr_FR/audio_info_fr_FR.txt",
+   "size": 16954,
+   "sha256": "71d0a5183f5b8594763e7c8be08d1e98c85c81792a7d9212cb73f17f6d6b01d3"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/it_IT/audio_info_it_IT.txt",
+   "size": 15138,
+   "sha256": "1bf8c76379f658caab09ecff5d672b4be0b0f01324ad89cf68e2c52a555e59f9"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/nl_NL/audio_info_nl_NL.txt",
+   "size": 14686,
+   "sha256": "d2aacaf69d171ae343eb72b75a9bb72e2d531a846f4d35524ef12ca31512b227"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/pt_BR/audio_info_pt_BR.txt",
+   "size": 14460,
+   "sha256": "0273dc5441d5ad7be7e56cc18ce26b9726b7d1eab8c3cbbed3868b99d66253cc"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/pt_PT/audio_info_pt_PT.txt",
+   "size": 14474,
+   "sha256": "8a5f2ac707b53591b744579fe58e2d45ac91994a6a48ba54b507df00d0b99765"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/ru_RU/audio_info_ru_RU.txt",
+   "size": 17930,
+   "sha256": "e1ceb8e47e45bbcaf109e16a07076dc8f0f66f8c5929860f26b267d3289ea34f"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/tr_TR/audio_info_tr_TR.txt",
+   "size": 13210,
+   "sha256": "7b8935d551ca3086e995bafccd1214f3916599918fe92c8800adb6716825fa85"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/Config/voice_rules/zh_CN/audio_info_zh_CN.txt",
+   "size": 4678,
+   "sha256": "b9068904b9faa9bedef6c390966c6a2aedba0517cb39720d892db8ae9e7c782f"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/AfterwaypointFerryTexture.PNG",
+   "size": 2842,
+   "sha256": "66baf0bd9d6bc576f8e28d9a8498af940ee34be6d236eb0367a4f43278aa11c2"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/DEFSIGN.bmp",
+   "size": 12856,
+   "sha256": "1aaa77cd548b5696f4f967c7f0fd30e6a709b6229fc4fa71b3a25241cc599867"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/DEFSIGN.png",
+   "size": 1419,
+   "sha256": "3f2e847c60889fd36084de2b8bf335285e65d1c45dfcfef99a5389adbcb82738"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/FerryTexture.PNG",
+   "size": 2844,
+   "sha256": "ed335c162039d82fcdc40aeeb060eccad5644ac121281055ddcf0d244997b4b4"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Forecast.png",
+   "size": 1304,
+   "sha256": "077741441d9c8eb5cd89583452cf2c160cd89080941f0b50bc0ef09a39ea7358"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Historic.png",
+   "size": 286,
+   "sha256": "12ac2f53161176d3f7df0f76e8cc7aae0195a7343d0797345d4600108965d5a4"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Hurricane.png",
+   "size": 1141,
+   "sha256": "01a76cbf7b60e15f4351d66fd97dd89f4951bcb517849f4223f6e910c84d5507"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/IpdFerryTexture.PNG",
+   "size": 2838,
+   "sha256": "badcbb802375e352f0cd1ca5bc11c9cf2f8cde80c18fcf37d4826252536a3e20"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/MapBar.png",
+   "size": 3325,
+   "sha256": "655519bfa8d75b4c9d03f8c2c634ec4a52f701dadc876e99c30b3c65fcb15f10"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/MapBarHalo.png",
+   "size": 3524,
+   "sha256": "c237d078d4b815c0e9d129c705df6de0afb7901daca652548078c70b6f0a6540"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/RailRoadTexture.png",
+   "size": 805,
+   "sha256": "00c4a28c56f48f0ad828cf8b0ad430a0129cdf58456d2d1927c5bf3484629bd8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/RoadTexture.png",
+   "size": 2998,
+   "sha256": "226c4229662b7968709fba6dd837ddf462eba05a4d4ec7b7977cb23ff4bb3078"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Tomadic_hail_positive.png",
+   "size": 2150,
+   "sha256": "89ea8c157af31c64f401599d8bb43be7217e88a8dcef1a76cbab8604d5bb2927"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Tomadic_hail_probable.png",
+   "size": 2083,
+   "sha256": "30ffba7396637e8fc7858909bd097d3cd539f39a626faa9062cae18a3de0168d"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Tornadic.png",
+   "size": 2217,
+   "sha256": "156a0938f456d6b3da78391e94a0c72f374679899e055f8450f1e51b3f6faaf4"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Tornadic_mesocyclonic.png",
+   "size": 2118,
+   "sha256": "2d955d9f86f203369181da3da70bd9317cc3bb7dc359fd8c9fe6914949422d7c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Tornadic_move_dir.png",
+   "size": 379,
+   "sha256": "6e89e69ac10a12d65802915d1caf707af9bc5fd0a80d3aef3131eb6071e708ed"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/TrafficTexture.png",
+   "size": 3316,
+   "sha256": "2014b5b697db24db16305928a4fd8827a015f98394f16a617e7ee26c05210c2a"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Tropical-Cyclone.png",
+   "size": 1317,
+   "sha256": "06f6e55346949beb58aa14a32883def3baa00ce5365df8891bfb19eb0974eabf"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/TurnArrowHead.png",
+   "size": 1403,
+   "sha256": "40dcedb01e314c1c13f1fc90963fe33a65d8bdaa6a0f3834721295651621db85"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/Typhoon.png",
+   "size": 1134,
+   "sha256": "ef1e1bad0212421300e6ad8f31f19423bea76e2ad67cb815812d19f6505b5935"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/arrow.png",
+   "size": 3210,
+   "sha256": "3451b189fa73317be3e79f3e3c5b252d45f64abee2a05db0681c9ce9f2309008"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/auto.png",
+   "size": 2211,
+   "sha256": "3c81104b7c623d2bd21ccb15154f74ac0faec3db8c8eeaefe22f32721f8ecc25"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/breadcrumb.png",
+   "size": 873,
+   "sha256": "3a20b4b9c9fa7d96d3048b4a8ca54c903d260100fc998b4aa2cb8e5811339f15"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/cn/auto.png",
+   "size": 2114,
+   "sha256": "d77c8b5d1492481aeac667c2adeb6b53a78d9e6c9809ada44fae49932398e0db"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/cn/custom_zoom_img.png",
+   "size": 17250,
+   "sha256": "15d622550838b70c45777228478ab78e5f2fe5f56677407b5266252ba26bf1e8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/cold_front_pattern.png",
+   "size": 1195,
+   "sha256": "9177a471ed1c7f8ae89d6caf7e450af245e31a6654099c79b502d433b8721a41"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_misc.png",
+   "size": 129095,
+   "sha256": "c68a918dc17fa2966e2f1386d4429bd408e1412ad10219f540618bc3aaebb712"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_poi_icon_eu.png",
+   "size": 460345,
+   "sha256": "4492c1b6447bffecbecc8cd1cff6a50c348fec0b510dddc06202cae59f3ab64b"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_poi_icon_gcc.png",
+   "size": 97379,
+   "sha256": "5c570368397ad9c514411e29a355a283b8ce228407c7cd03573c164fa8c208e6"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_poi_icon_na.png",
+   "size": 484885,
+   "sha256": "58a3b61b6d1105c5af605ab90759ffa96a080e486e8ba40649e8ca1b099e23fe"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_poi_icon_sa.png",
+   "size": 163962,
+   "sha256": "e0b193db7a7d87d058f816bfa5ef1dba1523142be836bc53482f74670b6b1fa0"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_poi_icons_cn.png",
+   "size": 152044,
+   "sha256": "69c04fa0c77fe4c74eab6c3c8dd209a76fa82a865a73d9c599f11a8765739d22"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_road_sign_cn.png",
+   "size": 3014,
+   "sha256": "86573031bad8b93301e9b24c66646cab54c380d8ab29e17aba3647d73cff68e6"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_road_sign_eu.png",
+   "size": 83216,
+   "sha256": "13bc706b779066dbaff2690f2da54aa5aa32bfe611ec87fb4f987e4741e26a3c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_road_sign_gcc.png",
+   "size": 9262,
+   "sha256": "f493bdcc1537260e084836b877ecf7215b455cf03aed3bfbf098e24bcc0fc18e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_road_sign_na.png",
+   "size": 78904,
+   "sha256": "f84edc46e2198f903d67125ef50ea6cfee4d7b60eebd9b4fbd4bc00fe696e507"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/combined_road_sign_sa.png",
+   "size": 9037,
+   "sha256": "3f89a96f4c81d9a39a32b791da1b84bacb4effd0f0ae17392c85714882ea66ca"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/custom_zoom_img.png",
+   "size": 15423,
+   "sha256": "cc9454da4a333531ff4aa24678a2a7f181e7f55ffd3a6fb06a0a4b6900d51e50"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/dot.png",
+   "size": 1118,
+   "sha256": "b6e9fd37ab013630b21f9a5213e2eaf8efc26d726d99f96d6141f398081cea88"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/dot_green.png",
+   "size": 971,
+   "sha256": "dde533c100f4dacea02d6b7ea12a35a6ee7756f2bc79be00fae476a8a7280322"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/grid.png",
+   "size": 104,
+   "sha256": "0ecc779d15fb7619071b8b2f7d8a630c0adb517fabf63e7f1277b4762abe8235"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/hack_dot.png",
+   "size": 2806,
+   "sha256": "7f46164437212804634ef86d2571c80e4047e577b0f582a1934e221103ed63f1"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/high_pressure.png",
+   "size": 850,
+   "sha256": "71204ed70832c030be512b43fa7b8ac310418ceb8ae4bff6bcc3fa48acffd61c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/low_pressure.png",
+   "size": 888,
+   "sha256": "6bd5a978e4e2fae7dd6b21af986744e9664ed530c3ba3585b8c0520bd33b9966"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/map_scale.png",
+   "size": 3678,
+   "sha256": "822d833a99bf5e0a2ef626c802e3c4f9293f60cf5e1a1cefffab24c0b46caebb"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/nav_dot.png",
+   "size": 1118,
+   "sha256": "b6e9fd37ab013630b21f9a5213e2eaf8efc26d726d99f96d6141f398081cea88"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/occluded_front_pattern.png",
+   "size": 954,
+   "sha256": "3c106304d9d02992d5bca3912427d3e22277db0a0fac8f3241e34f5a159eae09"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/stationary_front_pattern.png",
+   "size": 1640,
+   "sha256": "947de6dc2ddc507ceb661663df19a0eac3d84b39ae7a9a1e17f17c934312c03b"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/tiny_blank.png",
+   "size": 68,
+   "sha256": "2aa4fa20701cdd6d8d56046069001186b5267e3ee7d0ef618ad2f4a683723e11"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/tropical_storm.png",
+   "size": 1090,
+   "sha256": "49c4e2f3b403bd8acbe766a48d7c29132518e2159a00810d68615361dda46593"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/warm_front_pattern.png",
+   "size": 435,
+   "sha256": "0e308fdaf759b8342eac8828fd0c003273e798001b1589cf950029ddfc6102bd"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/wind_cursor.png",
+   "size": 3986,
+   "sha256": "a8da363cd3b21e13492a00325d8722d5a7adf19a44fadb5a170f94b99dd5acee"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyEarly/ogl_map_engine_resources/wind_image.png",
+   "size": 331,
+   "sha256": "9307f69cf38fdd8ed61c699b431b023b9ab939ed7bc4b600ee74544afa979ef5"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/ar_SA/audio_info_ar_SA.txt",
+   "size": 15072,
+   "sha256": "9a31583e14343dce00a8c1c54e0a9fffd61dbe4e9c828c4d2e60e5595c9443b6"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/de_DE/audio_info_de_DE.txt",
+   "size": 15088,
+   "sha256": "4f7cd069faa29dc3814261d0957fbd4df9bdf9c7cf354410335c8e3087c5b745"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/en_GB/audio_info_en_GB.txt",
+   "size": 12960,
+   "sha256": "ab4978d7e5d833382c4e4dedd3aeac8910a65aa5e8ed50e2f99695c3ad7c282e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/en_US/audio_info_en_US.txt",
+   "size": 25180,
+   "sha256": "52008a03eb004b54bb60ad440679cefed36cc736711c081220cdb9431dacb365"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/es_ES/audio_info_es_ES.txt",
+   "size": 17644,
+   "sha256": "65b021f57c15b868fdd73c5581b5b897e83d27cac19c08ac2fcf162e263cad1d"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/es_MX/audio_info_es_MX.txt",
+   "size": 24926,
+   "sha256": "182a871b0ca56fd4279349a09fc6f90dbd6a8738280fcec826bc61051806cdd8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/fr_CA/audio_info_fr_CA.txt",
+   "size": 20068,
+   "sha256": "bd8e458f334d65846207ddceb8b084fbc204edccfa898a2cfb8c0ef2e4eecdd7"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/fr_FR/audio_info_fr_FR.txt",
+   "size": 16954,
+   "sha256": "71d0a5183f5b8594763e7c8be08d1e98c85c81792a7d9212cb73f17f6d6b01d3"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/it_IT/audio_info_it_IT.txt",
+   "size": 15138,
+   "sha256": "1bf8c76379f658caab09ecff5d672b4be0b0f01324ad89cf68e2c52a555e59f9"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/nl_NL/audio_info_nl_NL.txt",
+   "size": 14696,
+   "sha256": "4927b9059c98d41683fb3fb28ac4d225352b0fbc5bc9176c5226cdd8270d72d8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/pt_BR/audio_info_pt_BR.txt",
+   "size": 14460,
+   "sha256": "0273dc5441d5ad7be7e56cc18ce26b9726b7d1eab8c3cbbed3868b99d66253cc"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/pt_PT/audio_info_pt_PT.txt",
+   "size": 14474,
+   "sha256": "8a5f2ac707b53591b744579fe58e2d45ac91994a6a48ba54b507df00d0b99765"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/ru_RU/audio_info_ru_RU.txt",
+   "size": 17430,
+   "sha256": "c81e8e8b156826b03f1b0908ca4a1aeae467e996cdc516667cc11183019c0bf3"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/tr_TR/audio_info_tr_TR.txt",
+   "size": 13210,
+   "sha256": "7b8935d551ca3086e995bafccd1214f3916599918fe92c8800adb6716825fa85"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/config/voice_rules/zh_CN/audio_info_zh_CN.txt",
+   "size": 4852,
+   "sha256": "7518db098bdb367e990b796522e9e6b3230c5d556618ecb3585b7693676bbed0"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/2d_annotations.png",
+   "size": 97536,
+   "sha256": "57bf1449913fdd13da4846f89e416726d7d505a96defd5556f651b34c4797ff9"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/AfterwaypointFerryTexture.PNG",
+   "size": 2842,
+   "sha256": "66baf0bd9d6bc576f8e28d9a8498af940ee34be6d236eb0367a4f43278aa11c2"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/ConsolasNewIsoWhiteOutline.png",
+   "size": 82020,
+   "sha256": "d47f28e72bceb426f031332f74f3b9aa6c80e388051803fda0d2707760a8d3b8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/DEFSIGN.png",
+   "size": 1419,
+   "sha256": "3f2e847c60889fd36084de2b8bf335285e65d1c45dfcfef99a5389adbcb82738"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/FerryTexture.PNG",
+   "size": 2844,
+   "sha256": "ed335c162039d82fcdc40aeeb060eccad5644ac121281055ddcf0d244997b4b4"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Forecast.png",
+   "size": 1304,
+   "sha256": "077741441d9c8eb5cd89583452cf2c160cd89080941f0b50bc0ef09a39ea7358"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Historic.png",
+   "size": 286,
+   "sha256": "12ac2f53161176d3f7df0f76e8cc7aae0195a7343d0797345d4600108965d5a4"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Hurricane.png",
+   "size": 1141,
+   "sha256": "01a76cbf7b60e15f4351d66fd97dd89f4951bcb517849f4223f6e910c84d5507"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/IpdFerryTexture.PNG",
+   "size": 2838,
+   "sha256": "badcbb802375e352f0cd1ca5bc11c9cf2f8cde80c18fcf37d4826252536a3e20"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/RailRoadTexture.png",
+   "size": 805,
+   "sha256": "00c4a28c56f48f0ad828cf8b0ad430a0129cdf58456d2d1927c5bf3484629bd8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/RoadTexture.png",
+   "size": 2998,
+   "sha256": "226c4229662b7968709fba6dd837ddf462eba05a4d4ec7b7977cb23ff4bb3078"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Tomadic_hail_positive.png",
+   "size": 2150,
+   "sha256": "89ea8c157af31c64f401599d8bb43be7217e88a8dcef1a76cbab8604d5bb2927"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Tomadic_hail_probable.png",
+   "size": 2083,
+   "sha256": "30ffba7396637e8fc7858909bd097d3cd539f39a626faa9062cae18a3de0168d"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Tornadic.png",
+   "size": 2217,
+   "sha256": "156a0938f456d6b3da78391e94a0c72f374679899e055f8450f1e51b3f6faaf4"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Tornadic_mesocyclonic.png",
+   "size": 2118,
+   "sha256": "2d955d9f86f203369181da3da70bd9317cc3bb7dc359fd8c9fe6914949422d7c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Tornadic_move_dir.png",
+   "size": 379,
+   "sha256": "6e89e69ac10a12d65802915d1caf707af9bc5fd0a80d3aef3131eb6071e708ed"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_439.png",
+   "size": 1367,
+   "sha256": "81d8cbcee725abda55b9c500d1a30136ae5942c6d94089b7a809007cc5dfa47a"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_440.png",
+   "size": 1131,
+   "sha256": "0cb902e1847324887823a4a11256ef8bc1bdbbe285d7240f0edfb00e608f19fa"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_442.png",
+   "size": 1352,
+   "sha256": "045250a75e65bd1b809ebbe4b17d5bddb8873f6a72c659dfea3cdd25eb20449c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_443.png",
+   "size": 1044,
+   "sha256": "e466391e58dc00ad6bbb1c06248ac2a804e1a045b7bf60ed284f5b58fed05c0b"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_444.png",
+   "size": 1393,
+   "sha256": "317f3697aa6c204c71a8db60a5e397c1705eed47033999749f025d08d08ca448"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_445.png",
+   "size": 1211,
+   "sha256": "1f2da3686d5c3f02f07ca2e38c070160340d98b97c2eaa681de4626b2c2a1569"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_446.png",
+   "size": 1582,
+   "sha256": "46b7bc08d0bc9a91397034b8f9ced17f7d51da7c82c5a59787fbf83fe8b7c0aa"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_447.png",
+   "size": 1551,
+   "sha256": "3a8020b08c10d135b498d120490ef233b4c2fd165baca742472c9cf7ef9fd144"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_448.png",
+   "size": 1344,
+   "sha256": "f5d0e00e77ce98b69f58c54b540c4f506c66ddee4cbcb0c9cb14bbcec4b2a54c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_450.png",
+   "size": 1508,
+   "sha256": "82ea58e10066a244a06d26d93f602682dcf3c388e1ef6fad36da90ab73a3263b"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_452.png",
+   "size": 1154,
+   "sha256": "73bd213a9b7635ac6b891f599426f824ecbc9ca3ea6f3a78348150ce1cc2194c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficIncident/g_917.png",
+   "size": 1515,
+   "sha256": "8902046726a460bc580c8a986dd3e050c06ae344bb9fd2b1565f0437d89d39a6"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TrafficTexture.png",
+   "size": 207,
+   "sha256": "b7755c9542767b1deb1338a2ced0a455fe2b02b6b4b93babf0e145378fefe057"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Tropical-Cyclone.png",
+   "size": 1317,
+   "sha256": "06f6e55346949beb58aa14a32883def3baa00ce5365df8891bfb19eb0974eabf"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/TurnArrowHead.png",
+   "size": 1403,
+   "sha256": "40dcedb01e314c1c13f1fc90963fe33a65d8bdaa6a0f3834721295651621db85"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/Typhoon.png",
+   "size": 1134,
+   "sha256": "ef1e1bad0212421300e6ad8f31f19423bea76e2ad67cb815812d19f6505b5935"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/anz/custom_zoom_img.png",
+   "size": 19238,
+   "sha256": "4964ddca1eb53369677bd73121f7b1dad7624aa872ffb9806a89f88829ae4ee8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/anz/hazardspot_active_s.png",
+   "size": 1613,
+   "sha256": "a3d07c3f8fbbcca71f3d3d697a2c7ce000aa566bdfc573999f5018b943e0f2b9"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/anz/hazardspot_hidden.png",
+   "size": 156,
+   "sha256": "401e73d4e1b4158105169df92a444b0ebe4d1d8ccd48138cef2dfd2b99471d73"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/anz/hazardspot_inactive_s.png",
+   "size": 1711,
+   "sha256": "89a9ffc0d0a2330554395ddffd3032f970cc598ecb94df95d49d0649a2885d2f"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/arrow.png",
+   "size": 3210,
+   "sha256": "3451b189fa73317be3e79f3e3c5b252d45f64abee2a05db0681c9ce9f2309008"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/auto.png",
+   "size": 1363,
+   "sha256": "626b972efdc2190c364468ac28615218c5c19e0246eea37a9191be1109a61a78"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/breadcrumb.png",
+   "size": 873,
+   "sha256": "3a20b4b9c9fa7d96d3048b4a8ca54c903d260100fc998b4aa2cb8e5811339f15"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/cn/auto_chi.png",
+   "size": 3954,
+   "sha256": "59a413cafeb3bb81b73c8e745e99eefeb2e77fdd36ce4580a87ca4566b3e4d1a"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/cn/custom_zoom_img_chi.png",
+   "size": 21045,
+   "sha256": "11eb3a1871e5b8bf9b0a37184ebd27d024bec9eca980ac348e68e25af9207300"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/cn/hazardspot_active_s.png",
+   "size": 1613,
+   "sha256": "a3d07c3f8fbbcca71f3d3d697a2c7ce000aa566bdfc573999f5018b943e0f2b9"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/cn/hazardspot_hidden.png",
+   "size": 156,
+   "sha256": "401e73d4e1b4158105169df92a444b0ebe4d1d8ccd48138cef2dfd2b99471d73"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/cn/hazardspot_inactive_s.png",
+   "size": 1711,
+   "sha256": "89a9ffc0d0a2330554395ddffd3032f970cc598ecb94df95d49d0649a2885d2f"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/cold_front_pattern.png",
+   "size": 1195,
+   "sha256": "9177a471ed1c7f8ae89d6caf7e450af245e31a6654099c79b502d433b8721a41"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_lane_icon.png",
+   "size": 8388,
+   "sha256": "88a337ca6ac73709cc8b5cb397e01dc72613d09d6355435c7aa39d9465ce69ee"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_misc.png",
+   "size": 130485,
+   "sha256": "0b422e255dd813b13cab37d1366c65a688575a14e83c2616b83a853d64381c52"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_poi_icon_anz.png",
+   "size": 155527,
+   "sha256": "f3803520aa5d7eef15beba2c0a5488d7b4fb0635c1bd4dfc2c58f68778c5ef7f"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_poi_icon_eu.png",
+   "size": 442816,
+   "sha256": "cf7c062191cdf4a219036df38aa8acfdf1e8ac7eb2cfda4d805367ea1a7063c3"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_poi_icon_gcc.png",
+   "size": 164367,
+   "sha256": "97cc29109d69e0b9035c8c3763b2eb0a8c03ea714c70698f18b045767f68bf55"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_poi_icon_na.png",
+   "size": 497643,
+   "sha256": "32f25e7aba3659f56c20b778033892f34e412dd243a70123f1c1420dd95d3053"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_poi_icon_sa.png",
+   "size": 188623,
+   "sha256": "d1628357f5cda2f852b30762dc0927aece06c9df530826097d834fae410b0088"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_poi_icons_cn.png",
+   "size": 139583,
+   "sha256": "f8895e81ea52e3f9ea3dc4107c5cb186cd3d7b9cbfaa292dcfd0157c8b36a747"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_road_sign_anz.png",
+   "size": 25292,
+   "sha256": "5ff08b5f5f8ae20c92b89b069ee71428c712fe8f9221eda556a0d952f77e86e5"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_road_sign_cn.png",
+   "size": 3014,
+   "sha256": "86573031bad8b93301e9b24c66646cab54c380d8ab29e17aba3647d73cff68e6"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_road_sign_eu.png",
+   "size": 47805,
+   "sha256": "2d3a0a405d2eba8ecc0ee088d5bba6e931b75f02b84875514a42f8b891f0ed08"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_road_sign_gcc.png",
+   "size": 26314,
+   "sha256": "3480e4e0aafc75c6d280d92decbe1e1fd81b9506d03d369738ad9fcab826b7e0"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_road_sign_na.png",
+   "size": 83328,
+   "sha256": "094c007f3553c335ebba02f8579f2bf0851ade449e48aff2cd2647f4f160eff0"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/combined_road_sign_sa.png",
+   "size": 13952,
+   "sha256": "6586954edefe607b08e641eafd200451b8f5b439995dab00ccb0ce624c912e65"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/custom_zoom_img.png",
+   "size": 15734,
+   "sha256": "c07c0abeaf5acb6ab13b295ea45e6584558f4fe77cae6bb4ba9c0a3d74a98221"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/dot.png",
+   "size": 1118,
+   "sha256": "b6e9fd37ab013630b21f9a5213e2eaf8efc26d726d99f96d6141f398081cea88"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/dot_green.png",
+   "size": 971,
+   "sha256": "dde533c100f4dacea02d6b7ea12a35a6ee7756f2bc79be00fae476a8a7280322"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/eu/DEFSIGN_EU.png",
+   "size": 3674,
+   "sha256": "471ce51dc8ce9664c7d5934cc530e7ea640c778c6aa18e10afc989f344bcf922"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/eu/auto_rus.png",
+   "size": 2231,
+   "sha256": "26cbe6537f92afc1f95edbbec8982f38635d5dd804abd88c789b3a3673c4ffd8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/eu/auto_tur.png",
+   "size": 2159,
+   "sha256": "159d73400581df665b011dac5d282aefcd3bccaec9a7131c8880f882488be997"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/eu/custom_zoom_img.png",
+   "size": 19238,
+   "sha256": "4964ddca1eb53369677bd73121f7b1dad7624aa872ffb9806a89f88829ae4ee8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/grid.png",
+   "size": 104,
+   "sha256": "0ecc779d15fb7619071b8b2f7d8a630c0adb517fabf63e7f1277b4762abe8235"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/hack_dot.png",
+   "size": 2806,
+   "sha256": "7f46164437212804634ef86d2571c80e4047e577b0f582a1934e221103ed63f1"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/hazardspot_active_s.png",
+   "size": 3891,
+   "sha256": "d1b9e0082034a0d5e5512ba62d5ff8e63aae53eefc861f357ebec010d2d34684"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/hazardspot_hidden.png",
+   "size": 140,
+   "sha256": "b8f06a19ef29e66c792c9c2828a5a49206b70759b20492c1b827300de8228b1c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/hazardspot_inactive_s.png",
+   "size": 3810,
+   "sha256": "7ab77313a9d8fe95dd6a21fb05c8aa9d0851bc4ccd156e7a3d958ab9778e315e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/high_pressure.png",
+   "size": 850,
+   "sha256": "71204ed70832c030be512b43fa7b8ac310418ceb8ae4bff6bcc3fa48acffd61c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/low_pressure.png",
+   "size": 888,
+   "sha256": "6bd5a978e4e2fae7dd6b21af986744e9664ed530c3ba3585b8c0520bd33b9966"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/map_scale.png",
+   "size": 293,
+   "sha256": "aac145d8011bdb32a461171fde5b1420e089538057a21e432cdd5631d722338c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/nav_dot.png",
+   "size": 1118,
+   "sha256": "b6e9fd37ab013630b21f9a5213e2eaf8efc26d726d99f96d6141f398081cea88"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/occluded_front_pattern.png",
+   "size": 954,
+   "sha256": "3c106304d9d02992d5bca3912427d3e22277db0a0fac8f3241e34f5a159eae09"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/red_star_bj.png",
+   "size": 1318,
+   "sha256": "be6d1f5adef2ea9e4837aa19d0ccc8b8d7c496f6c81fdf6194b1a49d41891c17"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/stationary_front_pattern.png",
+   "size": 1640,
+   "sha256": "947de6dc2ddc507ceb661663df19a0eac3d84b39ae7a9a1e17f17c934312c03b"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/tiny_blank.png",
+   "size": 68,
+   "sha256": "2aa4fa20701cdd6d8d56046069001186b5267e3ee7d0ef618ad2f4a683723e11"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/tropical_storm.png",
+   "size": 1090,
+   "sha256": "49c4e2f3b403bd8acbe766a48d7c29132518e2159a00810d68615361dda46593"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/warm_front_pattern.png",
+   "size": 435,
+   "sha256": "0e308fdaf759b8342eac8828fd0c003273e798001b1589cf950029ddfc6102bd"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/wind_cursor.png",
+   "size": 3986,
+   "sha256": "a8da363cd3b21e13492a00325d8722d5a7adf19a44fadb5a170f94b99dd5acee"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Bin(ROW)/MyGlobal/ogl_map_engine_resources/wind_image.png",
+   "size": 331,
+   "sha256": "9307f69cf38fdd8ed61c699b431b023b9ab939ed7bc4b600ee74544afa979ef5"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/AvoidAreaEdit.swf",
+   "size": 48087,
+   "sha256": "95145502408eae7c37f99781fef0a462056c875884e4182bde6ee86590ac4e10"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/AvoidAreaEditName.swf",
+   "size": 39807,
+   "sha256": "d6fa436f9e05d13d1db633c2cbb9a82056966ae7aa4751cfea7e1314b94606ec"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/AvoidAreas.swf",
+   "size": 47376,
+   "sha256": "0cd8824421e7ac17615b10f34c28931da8081e0d8a91e1bfc669eda50569f9a2"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/CityCenter.swf",
+   "size": 215334,
+   "sha256": "00b0b161d651f8a7adbc74d36998fa3b02ecba1b76bd1bd604f6597d33d6d511"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/ETADetail.swf",
+   "size": 53956,
+   "sha256": "23544c353b25bd69275cd42d3718acdfb31db48bae2071e23155ca9894600b1c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/FreewayEntranceExit.swf",
+   "size": 205495,
+   "sha256": "774e27a23c4bd8ff9412e1520ef8b29196ca0a90dba6e7897efcf7847c2c740b"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/Intersection.swf",
+   "size": 243503,
+   "sha256": "eac7313fc4d69c885de2859103f7a5a0951a947c87b5dc164559828571d5f062"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/LatLongEntry.swf",
+   "size": 95224,
+   "sha256": "f0d76652a953f7f95778f25981d894f03fb2aa663c47138df9381d27021c8cd9"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/Map.swf",
+   "size": 348230,
+   "sha256": "99a8383d6c89099276a3858f16a00237ef2eb25c7c890337950186694bac426f"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/MapC489.swf",
+   "size": 348248,
+   "sha256": "584fa7f9b8edece10ff261a6a953b68141d9cfb4475e9a92aa6eca775bfd2a46"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/MapPOIIcons.swf",
+   "size": 131414,
+   "sha256": "3cd8e27d344ff0a2adb1a36ab3c2045fd7333ce101adf5193e9a91e1961f8961"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/MapViewEditRoute.swf",
+   "size": 155530,
+   "sha256": "7d66e277bc34b52ffbe67883469b4474b029cd7f45ce32494a2b7a56af662032"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/Nav.swf",
+   "size": 118474,
+   "sha256": "9d7856ada944f11429ce3163f47893be46ee19e5ce5b4b0233f8b41968feba3f"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/NavConsoleObject.swf",
+   "size": 94276,
+   "sha256": "282b00167d7d8d9bb7c43cfc8f062fec148e9c4288c50e9f16d5d2f37d723444"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/NavFavorites.swf",
+   "size": 138153,
+   "sha256": "44c995dc1fe359149d5549e325d406ff689af5431e55ce35e07fb15a4d43dcd1"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/NavFavoritesAdd.swf",
+   "size": 57500,
+   "sha256": "654b239b674f0be3b12d26e42cfc1dce314452d76aec6a133168b937d87003e8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/NavFavoritesEdit.swf",
+   "size": 70223,
+   "sha256": "e5b8f68f9fc82f9eb2ddf441f1887d778f64e916b302a2cb367c2d4867dbc106"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/NavFavoritesShow.swf",
+   "size": 118010,
+   "sha256": "5eaf95639995e8f4454858751efbe20be9e9c463b9b8d5848bf5f802c7974fc0"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/NavSmartCorner.swf",
+   "size": 66771,
+   "sha256": "5407d4cb93931b509fcf3482e66bb695158d485f4c95d52e568a7ef67953ea64"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POICandidates.swf",
+   "size": 183700,
+   "sha256": "a249a04476b63c37494b17313460f7ca3e9bf7a7d9821ab3f5d204db7878f478"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POICategories.swf",
+   "size": 87734,
+   "sha256": "266af046be85a43e011facee46df3ab4d2756d43e627a04067c38285632f8d6e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POIDetails.swf",
+   "size": 133802,
+   "sha256": "0a7dac53a675b6acfbcfae0a299579faee6f7f7284ea4b448f427dc2749591aa"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POIDetailsPremium.swf",
+   "size": 95293,
+   "sha256": "cfe5667f8df3365c047c41f424572d5ea487241accbd90cd8449f704f65b46ae"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POIEmergency.swf",
+   "size": 54316,
+   "sha256": "1947aedfa1d37853e3df5f5ab0af3ffe7d72c99668e22408f72f0633a8ed0ae8"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POIExitResults.swf",
+   "size": 70635,
+   "sha256": "dfb90f64f067ac69b6f6b168313190d07226c60e766e160f61b85713f2be791c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POIMenu.swf",
+   "size": 54836,
+   "sha256": "362c491f355eea0e1d7607b79cf06eea83058954984456bc22e0c6dfc89063cf"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POINearFavoriteDestinations.swf",
+   "size": 34863,
+   "sha256": "55ce084e74729dab5189e9400a9466313802379f9af96e96a1cf8e7343ddeaf1"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/POISearchByName.swf",
+   "size": 111296,
+   "sha256": "f71c78dcafaf9b1eb6d232a2baf22657ab9dd02a3ac342d3af016b51f7fe5008"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/PreviousPoints.swf",
+   "size": 122645,
+   "sha256": "b2603bef8777b6e3cf22f35d1f15e95182c326b16e211083069107e212bfe50b"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/RoutingProcess.swf",
+   "size": 128101,
+   "sha256": "cd4adf379286c1b2148bfd2d1d978127e89d9093ce7e5a727352789fd1e93b5e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/SearchByPhone.swf",
+   "size": 65058,
+   "sha256": "411e1ff58a6911efe091dc0fde08ab10ce0678b544d0d96be83db3a01e864fbb"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/StreetAddress.swf",
+   "size": 170321,
+   "sha256": "68d1ba7b95c66d5cbb03c955ced06475fc7738e0563f251ad77891d5cdac6768"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/Traffic.swf",
+   "size": 136020,
+   "sha256": "2a61120b622b4d91647154b60bc2f165e912167b401b28dac47cfae92bc39c4c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/TrafficPlaceEditName.swf",
+   "size": 40202,
+   "sha256": "df9310ce616c9b404283cef6fde9afb722a2d1957332183071b44535eb31e692"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/TurnDetail.swf",
+   "size": 120072,
+   "sha256": "77d80b0fde7d07a5bb2fc4bf98ff2bceda4a77009c0b0e31ad3055d477c65f69"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/ViewRoute.swf",
+   "size": 132411,
+   "sha256": "69e04d4f770914cdfd3462f1f594b6a8465ccfae80f683ee61b73be261bc0ed7"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/WPDetails.swf",
+   "size": 53275,
+   "sha256": "d799010b95bcd80ed7394c6dc1940f95e7184aa8305bb092fe2dd90a6646c6ea"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/WayPoints.swf",
+   "size": 239252,
+   "sha256": "bfb7353e6553c49bfad45d1a3b776bd32a19602b6b6ec86891805eefd396184e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/Nav/WeatherMap.swf",
+   "size": 146197,
+   "sha256": "1f2fbe8032f2b510053cdf95c05f529b5e78c3edf0640767286e49267fd35669"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/AddressBook.swf",
+   "size": 688,
+   "sha256": "4fbf681caf95dcb80d4fdbfe2b3086422c56c2a5c4ffb91010b465adf6d8bc1c"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/Fav.swf",
+   "size": 662,
+   "sha256": "bc4b55da8f9217472c1c88f97396e44ca7e4bf52af07cd6e1444475365c8943e"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/Map.swf",
+   "size": 1180,
+   "sha256": "985438b1a9ffa8f190d01078ec2af0d204aeb67b425216c6fbb6058d5fdfbb40"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/Nav.swf",
+   "size": 212,
+   "sha256": "df7ef3b5a597abcfa1979fce6e249fb5f7681da372e4497bb9fb535961f750ec"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/POIMenu.swf",
+   "size": 567,
+   "sha256": "642eeeb7f7d89549c0d43f26522db9c015245548c579147053f8a6c32c497f02"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/Route.swf",
+   "size": 1180,
+   "sha256": "985438b1a9ffa8f190d01078ec2af0d204aeb67b425216c6fbb6058d5fdfbb40"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/WeatherMap.swf",
+   "size": 1005,
+   "sha256": "d89701099896609579f432ec5c20421c9a50249d98d5e8f92eebd79f0d061e19"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/compass_txt_anim_360.swf",
+   "size": 41662,
+   "sha256": "56138bc59469e064df1eae532aed677effa48a1e0caeb4c264ec98c005819194"
+  },
+  {
+   "path": "packages/EA5T-14F657-AG/data/NavIcons/compass_txt_static_360.swf",
+   "size": 17884,
+   "sha256": "7633bd8ff17b49ea12eeae6601cd0d9fe77e7530dd64355adad3c8a89a29244e"
+  },
+  {
+   "path": "public/assets/backgrounds/ford-blue.png",
+   "size": 18184,
+   "sha256": "d9df294fa9510f54feac32517d2cb83ec996da0e1c8211435a006e5d398da5c0"
+  },
+  {
+   "path": "public/assets/backgrounds/ford-green.png",
+   "size": 19350,
+   "sha256": "6329b374a989e3eae959bb5fecc7a028201b9d33c4034d46689b91e899ccf430"
+  },
+  {
+   "path": "public/assets/backgrounds/ford-red.png",
+   "size": 23808,
+   "sha256": "00840c068c3599c6d21fc384582f76dcfcfaf5f83d7937dbdafec39e75d74420"
+  },
+  {
+   "path": "public/assets/backgrounds/ford-yellow.png",
+   "size": 19525,
+   "sha256": "278c2c76b78f40c55f34c337d9f5724786a9ff48d96acd479f1d7ced5739b95b"
+  },
+  {
+   "path": "public/assets/backgrounds/lincoln-blue.png",
+   "size": 81132,
+   "sha256": "b0a6023a8aa4a2c194c82a2d43e14c2b9722a2a52cc1e4f011603e06282be679"
+  },
+  {
+   "path": "public/assets/backgrounds/lincoln-green.png",
+   "size": 82649,
+   "sha256": "ea854f8309f5118bc89ebd09d4649ae16ac659994b4ca7907d26eeded6dd5100"
+  },
+  {
+   "path": "public/assets/backgrounds/lincoln-red.png",
+   "size": 82110,
+   "sha256": "231f039835f6dae2e1ed661e2386891d0db62d9ca0a795946bbc212e86ebfe78"
+  },
+  {
+   "path": "public/assets/backgrounds/lincoln-yellow.png",
+   "size": 82883,
+   "sha256": "38289edb453dabc5417a17a94981aa6e166dbd9984feb5413195ca5dd9aa7ecb"
+  },
+  {
+   "path": "public/assets/beep.wav",
+   "size": 14598,
+   "sha256": "fab253a69ef7917ea84967804c4b8e42e236f322252ca209ea07a6177730a030"
+  },
+  {
+   "path": "public/assets/chime-lincoln.wav",
+   "size": 142928,
+   "sha256": "cfee694c707dc7450b3ecee05e5970b9cba9204d427015e1fae51c261bf94ae8"
+  },
+  {
+   "path": "public/assets/chime.wav",
+   "size": 142928,
+   "sha256": "ce6f35ae407dc54ffdc335e4902a3112798c4b4dd0a0e73e29e51cdf12c6dafc"
+  },
+  {
+   "path": "public/bootstrap.swf",
+   "size": 208643,
+   "sha256": "829f808e6ebc95657835b9ab63202a3b51c5f1baa4cb765114f0aa95e7e23ad7"
+  },
+  {
+   "path": "public/cluster/font-light.ttf",
+   "size": 241364,
+   "sha256": "3f55f769da3956047407c1559bf32288d15f4f4c0509a4ed8a6806d88a067694"
+  },
+  {
+   "path": "public/cluster/font-roman.ttf",
+   "size": 136666,
+   "sha256": "ca1edfe646137fb39ac71f1cc5c3d12ee8a3e3930dd9279dbbaad6e75c3d1b2b"
+  },
+  {
+   "path": "public/cluster/img-0647.png",
+   "size": 100925,
+   "sha256": "d800d01e83d2caf410e26ba36ccd18cb6ed280f58f2b42a2e4ef6b684bdced91"
+  },
+  {
+   "path": "public/cluster/img-0650.png",
+   "size": 873,
+   "sha256": "e354d893423e873f1443e9bdeef761bf2c36f8628b69afe72e58febdfa28dec3"
+  },
+  {
+   "path": "public/cluster/img-0653.png",
+   "size": 27330,
+   "sha256": "77152ef746b7fc4c9228487b02c954fde10113b3f1ab349bf52d88dbef33b06d"
+  },
+  {
+   "path": "public/cluster/img-0654.png",
+   "size": 29371,
+   "sha256": "9cdb3d21c5f24dd3d7d9ef4dffa2395b49a9a0a1e88b877a930a7743a1a4371a"
+  },
+  {
+   "path": "public/cluster/img-0655.png",
+   "size": 28501,
+   "sha256": "e920f93fd083cec819c43260e071eb25d0d6a433fecee791c9f99205eada10a5"
+  },
+  {
+   "path": "public/cluster/img-0656.png",
+   "size": 34516,
+   "sha256": "da4ccdf78f65de8012c5f66f113ac47f72890ed9da0e4c9fb687ee478ec6621d"
+  },
+  {
+   "path": "public/cluster/img-0657.png",
+   "size": 413,
+   "sha256": "3a2030f45bd4e9cddcef5f6cc3a1471157885a5b6842e3291a41359ca7dfeb1a"
+  },
+  {
+   "path": "public/cluster/img-0658.png",
+   "size": 196,
+   "sha256": "0d4198e4cd92fb9654c9cdc63f86a15668640667ba60c25e6453880434d8b687"
+  },
+  {
+   "path": "public/cluster/img-0782.png",
+   "size": 1089,
+   "sha256": "49c8741816bb524fd486a1181479a8176d079dc1f267516991aee88f9e1569ba"
+  },
+  {
+   "path": "public/cluster/img-0783.png",
+   "size": 1109,
+   "sha256": "a93c3d3ea7fe0555b4b63a04613a7e0d5b6da7bff9814522e6f8d4ba23b446ee"
+  },
+  {
+   "path": "public/cluster/img-0786.png",
+   "size": 6730,
+   "sha256": "fd96fb13bc9bc573761e7e1dc2635139c2c61b017b087a23f2c1333b616a2b06"
+  },
+  {
+   "path": "public/cluster/img-0787.png",
+   "size": 2321,
+   "sha256": "a47bf8e6bdfc0a134fe7bfe2d173d4b676bb9de52ce779e39053b63e512b9b8d"
+  },
+  {
+   "path": "public/cluster/img-0928.png",
+   "size": 117,
+   "sha256": "87ef696d3c26086ecc7f9a260a5aa040fee49a490653e031cc34c0e99bd24696"
+  },
+  {
+   "path": "public/cluster/img-0935.png",
+   "size": 258,
+   "sha256": "e3a774dada022afa9fd8ae5303cd49c2ff0b0bd4b19a1c0ad7c3b8e9f3e82603"
+  },
+  {
+   "path": "public/cluster/img-0936.png",
+   "size": 250,
+   "sha256": "96e188e8225f9e9faf8b65e0a4c1675015bb5f16b12047970fe02915ebd2e1aa"
+  },
+  {
+   "path": "public/cluster/img-0941.png",
+   "size": 118,
+   "sha256": "b025b33afcea7419c8044c2ae004d05819f2e43e0f5df9e628ca88de199c4312"
+  },
+  {
+   "path": "public/cluster/img-0950.png",
+   "size": 814,
+   "sha256": "376f673215f7d67f0cc286575e52d29ee3edcf4f8058587ff913b5aa0a5a9006"
+  },
+  {
+   "path": "public/cluster/img-0951.png",
+   "size": 405,
+   "sha256": "00f7c339421f74613f164fe92d8c050963f6e48ba3595a23e2bba130e83ae03b"
+  },
+  {
+   "path": "public/cluster/img-0952.png",
+   "size": 124,
+   "sha256": "98ff9382c666be4eeb467df9a85fc75c20ca0a6fef8f365b9b9979e623fecdc3"
+  },
+  {
+   "path": "public/cluster/img-0953.png",
+   "size": 138,
+   "sha256": "a271cd7ad61ba34f92e342e3e6a1a62aaf877e2b117917711c535bd525660637"
+  },
+  {
+   "path": "public/cluster/img-0954.png",
+   "size": 136,
+   "sha256": "33c284d4a48d93961b0b82af828d631d921edd2b5adf85e350f6d2ba76238146"
+  },
+  {
+   "path": "public/cluster/img-0955.png",
+   "size": 132,
+   "sha256": "0a9dfccb42ecafe133843d2050060c48757a61f68c35f3ca16c220826c764d5b"
+  },
+  {
+   "path": "public/cluster/img-0956.png",
+   "size": 133,
+   "sha256": "16135a5418bbc7a2fc2078e4f25da2e8433a6e2549ea4665321e5df5fa6e667b"
+  },
+  {
+   "path": "public/cluster/img-0957.png",
+   "size": 138,
+   "sha256": "80ad5894d1f769e6c5258bb1757d43c37ab9b7b73b9281592aa1566fb2aa556d"
+  },
+  {
+   "path": "public/cluster/img-0958.png",
+   "size": 135,
+   "sha256": "f03f7e23f8020c25073b2121e199807447487a008ee1e21400803d96eb7d7088"
+  },
+  {
+   "path": "public/cluster/img-0959.png",
+   "size": 124,
+   "sha256": "deff28f850d13460c10a23ef9f9938739e5da56d65d7018c6db263234aac673d"
+  },
+  {
+   "path": "public/cluster/img-0960.png",
+   "size": 137,
+   "sha256": "9fbdfb310a4f670647fb78de75128e56f4fd75990957bd0e25b626644b824f32"
+  },
+  {
+   "path": "public/cluster/img-0961.png",
+   "size": 150,
+   "sha256": "0af41f96fb88a378edf2afecf37c1681a64f179152e4f579a9ffefed9d411bfb"
+  },
+  {
+   "path": "public/fonts/helvetica-neue-lt-std.swf",
+   "size": 238460,
+   "sha256": "d943a5bdd6d8353d389b063565d7e6ee92420582b74dddeb2fbb9b8857a61811"
+  },
+  {
+   "path": "public/splash/ford-departure.webm",
+   "size": 172352,
+   "sha256": "27317f36b6b0b4ac8a1924526d9457d02037b3b6b99b2608604e3c487e3f6046"
+  },
+  {
+   "path": "public/splash/ford-door.webm",
+   "size": 42180,
+   "sha256": "7d3eff1d8c52c51509388d45a4c126b2739b88a2189b4c08e7cedd927b80079c"
+  },
+  {
+   "path": "public/splash/ford-welcome.webm",
+   "size": 225093,
+   "sha256": "19a4ae0d878156e2de254ad689192306bc28798962840c21824b609c3617344d"
+  },
+  {
+   "path": "public/splash/lincoln-departure.webm",
+   "size": 416483,
+   "sha256": "2909f803d34bd1ab6281cae515ff74530577dc6f461c25dda844a10d77131804"
+  },
+  {
+   "path": "public/splash/lincoln-door.webm",
+   "size": 151672,
+   "sha256": "6a4ec7fac39af5bdc8fb112f4092881c4bd1d502f8ded5f62c13d9822dd21aa5"
+  },
+  {
+   "path": "public/splash/lincoln-welcome.webm",
+   "size": 216357,
+   "sha256": "ff1f6cb4c2d9b59cbf61df7acec69fbf41988424e2be584c0d1148d8ab080bec"
+  },
+  {
+   "path": "public/splash/mercury-departure.webm",
+   "size": 99019,
+   "sha256": "c0415886d8ee64bb0f14cf2e910b9a368bc18d4feb359a6276f6debf79c82751"
+  },
+  {
+   "path": "public/splash/mercury-welcome.png",
+   "size": 315731,
+   "sha256": "4326f077162c4138189a97bbe6619f866a4ed1b45d4677cf0165ae89b36d9e13"
+  },
+  {
+   "path": "public/splash/mercury-welcome.webm",
+   "size": 130094,
+   "sha256": "4a67a4e3226faf2ca42380bd23d3338451012786f77b8d82f947cd0f8e9ddd44"
+  },
+  {
+   "path": "public/splash/raptor-departure.webm",
+   "size": 223294,
+   "sha256": "521e411e3dd59fa958259d7ecd9581124996cac116762cc09718e6071547c2aa"
+  },
+  {
+   "path": "public/splash/raptor-open.webm",
+   "size": 11982,
+   "sha256": "7b391db9bac785eb09fc2cb918c4fb6cfb29d14854c4cbfd23c8f108ce04ec60"
+  },
+  {
+   "path": "public/splash/raptor-welcome.webm",
+   "size": 219192,
+   "sha256": "a8c25170cac326c9235c71ef6fe8d2788c2f4dcb40ce391b555629c858cfcdba"
+  }
+ ]
+}

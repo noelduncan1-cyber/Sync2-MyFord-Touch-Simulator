@@ -1,0 +1,28 @@
+name: Restore binaries
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Restore and verify binary assets
+        run: python3 .sync2-restore/restore.py
+
+      - name: Remove restore kit and commit
+        run: |
+          git rm -r --quiet .sync2-restore
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add screenshots and binary assets"
+          git push origin main

@@ -1,0 +1,237 @@
+PARENT_TYPE|TYPE|SUB_TYPE|DESCRIPTION|BMP_ID
+﻿10001|||Tourisme Michelin:fre;Michelin Touristenattraktionen:ger;Michelin tourism:eng;Turismo Michelín:spa;Turismo Michelin:ita;Toerisme Michelin:dut|10001
+10002|||Hôtels Guide Michelin:fre;Im Guide Michelin Geführte Hotels:ger;Michelin Guide Hotels:eng;Hoteles de la Guía Michelín:spa;Hotel della Guida Michelin:ita;Hotel Gids Michelin:dut;米其林酒店指南:zho|10002
+10003|||Restaurants Guide Michelin:fre;Im Guide Michelin Geführte Restaurants:ger;Michelin Guide Restaurants:eng;Restaurantes de la Guía Michelín:spa;Ristoranti della Guida Michelin:ita;Restaurants Michelingids:dut;米其林餐飲指南:zho|10003
+10001|AB||Intérêts touristiques:fre;Sehenswürdigkeiten:ger;Tourist attractions:eng;Grado de Interés turístico:spa;Grado di interesse:ita;Bezienswaardigheden:dut|
+10001|AB|0|Sans étoile:fre;Without star:eng;Ohne Stern:ger;Sin la estrella:spa;Senza stella:ita;Zonder ster:dut|
+10001|AB|1|Intéressant:fre;Interesting:eng;Sehenswert:ger;Interesante:spa;Interesante:ita;Interessant:dut|1
+10001|AB|2|Mérite un détour:fre;Worth a detour:eng;Verdient einen Umweg:ger;Vale la pena desviarse:spa;Merita una deviazione:ita;Een omweg waard:dut|2
+10001|AB|3|Vaut le voyage:fre;Worth a journey:eng;Eine Reise wert:ger;Justifica el viaje:spa;Vale il viaggio:ita;De reis waard:dut|3
+10001|AE||Un Coup de Coeur:fre;Ein Stich ins Herz:ger;Remarkable:eng;Lugar con encanto:spa;Da non perdere:ita;Een Slag van Hart:dut|
+10001|AE|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut|4
+10001|AE|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut|
+10001|AF||Intéressant pour les enfants:fre;Interessant für Kinder:ger;Interesting for children:eng;Interesante para niños:spa;Interessante per i bambini:ita;Interessant voor kinderen:dut|
+10001|AF|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut|5
+10001|AF|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut|
+10001|AG||Catégories:fre;Kategorien:ger;Categories:eng;Categorías:spa;Categorie:ita;Categorie:dut|
+10001|AG|1|Architecture civile et historique:fre;Historical and civil architecture:eng;Zivile und historische Architektur:ger;Arquitectura civil e histórica:spa;Architettura civile e storica:ita;Architectuur, civiel en historisch:dut|6
+10001|AG|2|Edifice religieux:fre;Sacred Buildings:eng;Religiöses Bauwerk:ger;Monumento religioso:spa;Edificio religioso:ita;Religieus Bouwwerk:dut|7
+10001|AG|3|Musées:fre;Museums:eng;Museen:ger;Museos:spa;Musei:ita;Musea:dut|8
+10001|AG|4|Rues quartiers historiques:fre;Historical streets and area:eng;Historische Viertel/Straßen:ger;Calles, casco histórico:spa;Vie e quartieri storici:ita;Historische wijken:dut|9
+10001|AG|5|Sites urbains, Sites naturels:fre;Urban or natural sites:eng;Interessante Orte, Naturschauspiele:ger;Lugares de interés urbanos, sitios naturales:spa;Siti urbani, Siti naturali:ita;Bezienswaardigheden, Natuurmonumenten:dut|10
+10001|AG|6|Loisirs:fre;Leisures:eng;Freizeit:ger;Entretenimiento:spa;Divertimenti:ita;Attracties:dut|11
+10001|AG|7|Châteaux:fre;Castles:eng;Schlösser:ger;Castillos:spa;Castelli:ita;Kastelen:dut|12
+10001|AH||Aperçu:fre;Aufhängertext:ger;Overview:eng;Vistazo:spa;Prima vista:ita;Overzicht:dut|
+10001|AI||Périodes d'ouverture:fre;Öffnungszeiten:ger;Opening times:eng;Periodos de apertura:spa;Periodi d'apertura:ita;Openingstijdenen:dut|
+10001|AJ||Prix:fre;Preis:ger;Price:eng;Precio:spa;Prezzo:ita;Prijs:dut|
+10001|AK||Commentaires:fre;Kommentare:ger;Comments:eng;Comentarios:spa;Commenti:ita;Commentaren:dut|
+10002|AG||Catégories:fre;Kategorien:ger;Categories:eng;Categorías:spa;Categorie:ita;Categorie:dut;類別:zho|
+10002|AG|1|Hôtel simple et confortable:fre;Simple and comfortable hotel:eng;Einfaches komfortables Hotel:ger;Hotel sencillo y confortable:spa;Hotel semplice e confortevole:ita;Eenvoudig en comfortabel Hotel:dut;舒適:zho|
+10002|AG|2|Hôtel très confortable:fre;Very comfortable hotel:eng;Sehr komfortables Hotel:ger;Hotel muy confortable:spa;Hotel molto confortevole:ita;Zeer comfortabel hotel:dut;十分舒適:zho|
+10002|AG|3|Hôtel de luxe:fre;Luxury hotel:eng;Luxushotel:ger;Hotel de lujo:spa;Hotel di lusso:ita;Luxe hotel:dut;豪華:zho|
+10002|AB||Confort:fre;Komfort:ger;Comfort:eng;Confort:spa;Confort:ita;Comfort:dut;酒店 - 根據舒適程度分類:zho|
+10002|AB|5|Hôtel de grand luxe et tradition:fre;Luxury in the traditional style hotel:eng;Hotel mit grossem Luxus und Tradition:ger;Hotel de gran lujo y tradiciόn:spa;Albergo gran lusso e tradizione:ita;Zeer luxueus, traditioneel hotel:dut;豪華:zho|13
+10002|AB|10|Hôtel agréable de grand luxe et tradition:fre;Luxury in the traditional style and pleasant hotel:eng;Hotel mit grossem Luxus und Tradition, angenehm:ger;Hotel de gran lujo, tradiciόn y agradable:spa;Gran lusso e tradizione, e ameno:ita;Zeer luxueus en aangenaam hotel:dut;豪華:zho|14
+10002|AB|4|Hôtel de grand confort:fre;Top class comfort hotel:eng;Hotel mit grossem Komfort:ger;Hotel de gran confort:spa;Albergo gran confort:ita;Eeste klas hotel:dut;高級舒適:zho|15
+10002|AB|9|Hôtel agréable de grand confort:fre;Top class comfortable and pleasant hotel:eng;Hotel mit grossem Komfort, angenehm:ger;Hotel de gran confort y agradable:spa;Albergo gran confort, e ameno:ita;Eerste klas en aangenaam hotel:dut;高級舒適:zho|16
+10002|AB|3|Hôtel très confortable:fre;Very comfortable hotel:eng;Hotel sehr komfortabel:ger;Hotel muy confortable:spa;Albergo molto confortevole:ita;Zeer comfortabel hotel:dut;十分舒適:zho|17
+10002|AB|8|Hôtel agréable très confortable:fre;Very comfortable and pleasant hotel:eng;Hotel sehr komfortabel, angenehm:ger;Hotel muy confortable y agradable:spa;Albergo molto confortevole, e ameno:ita;Zeer comfortabel en aangenaam hotel:dut;十分舒適:zho|18
+10002|AB|2|Hôtel de bon confort:fre;Comfortable hotel:eng;Hotel mit gutem Komfort:ger;Hotel confortable:spa;Albergo di buon confort:ita;Geriefelijk hotel:dut;舒適:zho|19
+10002|AB|7|Hôtel agréable de bon confort:fre;Comfortable and pleasant hotel:eng;Hotel mit gutem Komfort, angenehm:ger;Hotel confortable y agradable:spa;Albergo di buon confort, e ameno:ita;Geriefelijk en aangenaam hotel:dut;舒適:zho|20
+10002|AB|1|Hôtel assez confortable:fre;Quite comfortable hotel:eng;Hotel mit Standard-Komfort:ger;Hotel sencillo pero confortable:spa;Albergo abbastanza confortevole:ita;Vrij geriefelijk hotel:dut;頗舒適:zho|21
+10002|AB|6|Hôtel agréable assez confortable:fre;Quite comfortable and pleasant hotel:eng;Hotel mit Standard-Komfort, angenehm:ger;Hotel sencillo pero confortable y agradable:spa;Albergo abbastanza confortevole, e ameno:ita;Vrij geriefelijk en aangenaam hotel:dut;頗舒適:zho|22
+10002|AB|11|Hôtel simple mais convenable:fre;Simple comfort hotel:eng;Bürgerliches Hotel:ger;Hotel sencillo pero correcto:spa;Albergo semplice, ma conveniente:ita;Eenvoudig maar correct hotel:dut;簡單舒適的酒店:zho|23
+10002|AB|277|Hôtel agréable - Simple mais convenable:fre;Pleasant hotel - Simple comfort:eng;Angenehm Hotel - Bürgerlich:ger;Hotel agradable - Sencillo pero correcto:spa;Alberghi gradevoli - Semplice, ma conveniente:ita;Eenvoudig maar correct hotel en aangenaam:dut;令人愉悅的酒店 - 簡單而舒適:zho|24
+10002|AB|141|Maison d'hôte:fre;Guesthouse:eng;Privatzimmer:ger;Otro tipo de alojamiento seleccionado:spa;Altra forme di alloggio consigliate:ita;Huis van gastheer:dut;客房:zho|25
+10002|AB|210|Maison d'hôte agréable:fre;Pleasant guesthouse:eng;Angenehme Privatzimmer:ger;Otro tipo de alojamiento seleccionado:spa;Altro esercizio consigliato, e ameno:ita;Huis van aangename gastheer:dut;令人愉悅的客房:zho|26
+10002|AL||Prix:fre;Preis:ger;Price:eng;Precio:spa;Prezzo:ita;Prijs:dut;價錢:zho|
+10002|AL|1|Moins de 50 EUR:fre;Less than 50 EUR:eng;Unter 50 EUR:ger;Menos de 50 EUR:spa;Meno di 50 EUR:ita;Minder dan 50 EUR:dut;不超過 50 EUR:zho|
+10002|AL|2|Entre 50 et 70 EUR:fre;Between 50 and 70 EUR:eng;Zwischen 50 und 70 EUR:ger;Entre 50 y 70 EUR:spa;50 - 70 EUR:ita;50 tot 70 EUR:dut;在 50 和 70 EUR 之間:zho|
+10002|AL|3|Entre 70 et 90 EUR:fre;Between 70 and 90 EUR:eng;Zwischen 70 und 90 EUR:ger;Entre 70 y 90 EUR:spa;70 - 90 EUR:ita;70 tot 90 EUR:dut;在 70 和 90 EUR 之間:zho|
+10002|AL|4|Entre 90 et 130 EUR:fre;Between 90 and 130 EUR:eng;Zwischen 90 und 130 EUR:ger;Entre 90 y 130 EUR:spa;90 - 130 EUR:ita;90 tot 130 EUR:dut;在 90 和 130 EUR 之間:zho|
+10002|AL|5|Plus de 130 EUR:fre;More than 130 EUR:eng;Über 130 EUR:ger;Más de 130 EUR:spa;Più di 130 EUR:ita;Meer dan 130 EUR:dut;超過 130 EUR:zho|
+10002|AL|0|Non Disponible:fre;Unsurveyed:eng;Nicht verfügbar:ger;No disponible:spa;Non disponibile:ita;Niet- Beschikbaar:dut;未登記:zho|
+10002|price_classification_HKG||Prix:fre;Preis:ger;Price:eng;Precio:spa;Prezzo:ita;Prijs:dut;價錢:zho|
+10002|price_classification_HKG|1|Less than 2500 HKD:eng;不超過 2500 HKD:zho|
+10002|price_classification_HKG|2|Between 2500 and 3500 HKD:eng;在 2500 和 3500 HKD 之間:zho|
+10002|price_classification_HKG|3|Between 3500 and 5000 HKD:eng;在 3500 和 5000 HKD 之間:zho|
+10002|price_classification_HKG|4|Between 5000 and 7000 HKD:eng;在 5000 和 7000 HKD 之間:zho|
+10002|price_classification_HKG|5|More than 7000 HKD:eng;超過 7000 HKD:zho|
+10002|price_classification_HKG|0|Unsurveyed:eng;未登記:zho|
+10002|price_classification_MAC||Prix:fre;Preis:ger;Price:eng;Precio:spa;Prezzo:ita;Prijs:dut;價錢:zho|
+10002|price_classification_MAC|1|Less than 2000 MOP:eng;不超過 2000 MOP:zho|
+10002|price_classification_MAC|2|Between 2000 and 3000 MOP:eng;在 2000 和 3000 MOP 之間:zho|
+10002|price_classification_MAC|3|Between 3000 and 4000 MOP:eng;在 3000 和 4000 MOP 之間:zho|
+10002|price_classification_MAC|4|Between 4000 and 6000 MOP:eng;在 4000 和 6000 MOP 之間:zho|
+10002|price_classification_MAC|5|More than 6000 MOP:eng;超過 6000 MOP:zho|
+10002|price_classification_MAC|0|Unsurveyed:eng;未登記:zho|
+10002|AM||Sports:fre;Sport:ger;Sport:eng;Deportes:spa;Sport:ita;Sport:dut;運動:zho|
+10002|AM|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|27
+10002|AM|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AN||Accès handicapé:fre;Behindertengerecht:ger;Disabled rooms:eng;Acceso para minusválidos:spa;Portatori di handicap:ita;Aangepaste:dut;輪椅適用:zho|
+10002|AN|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|28
+10002|AN|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AO||Salles de conférences:fre;Konferenzräume:ger;Equipped conference hall:eng;Salas de conferencias:spa;Sale per conferenze:ita;Vergaderzalen:dut;會議室:zho|
+10002|AO|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|29
+10002|AO|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AP||Agréable:fre;Angenehm:ger;Pleasant:eng;Ameno:spa;Agradable:ita;Aangenaam:dut;令人愉悅:zho|
+10002|AP|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|
+10002|AP|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AQ||Air conditionné:fre;Klimaanlage:ger;Air conditioning:eng;Aire acondicionado:spa;Aria condizionata:ita;Airconditioning:dut;空調:zho|
+10002|AQ|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|30
+10002|AQ|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|BM||Parking:fre;Parkplatz:ger;Car park:eng;Aparcamientos:spa;Parcheggio:ita;Parkeerplaats:dut;停車場:zho|
+10002|BM|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|31
+10002|BM|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AR||Jardin:fre;Garten:ger;Garden:eng;Jardín:spa;Giardino:ita;Tuin:dut;花園:zho|
+10002|AR|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|32
+10002|AR|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AS||Accès interdit aux chiens:fre;Hunde nicht erlaubt:ger;No dogs allowed:eng;Prohibidos los perros:spa;Accesso vietato ai cani:ita;Honden worden niet toegelaten:dut;不可攜帶寵物:zho|
+10002|AS|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|33
+10002|AS|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AT||Etablissement en partie réservé aux non-fumeurs:fre;Haus teilweise reserviert für Nichtraucher:ger;Establishment partly reserved for non-smokers:eng;Habitaciones para no fumadores:spa;Esercizio riservato in parte ai non fumatori:ita;Bedrijf dat gedeeltelijk gereserveerd is voor niet-rockers:dut;為部份非吸煙者預留的場所:zho|
+10002|AT|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|34
+10002|AT|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AU||Cure thermale, balnéothérapie:fre;Thermalkur, Badeabteilung:ger;Hydrotherapy:eng;Balneario, cura termal:spa;Cura termale, idroterapia:ita;Balneotherapie, thalassotherapie, badkuur:dut;水療:zho|
+10002|AU|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|35
+10002|AU|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AV||Piscine, plage:fre;Schwimbad, Strandbad:ger;Swimming pool, beach:eng;Piscina, Playa:spa;Piscina, Spiaggia:ita;Zwembad, strand:dut;游泳池，海灘:zho|
+10002|AV|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|36
+10002|AV|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AW||Bib Hôtel:fre;Bib Hotel:ger;Bib Hotel:eng;Bib Hotel:spa;Bib Hotel:ita;Bib Hotel:dut;Bib Hotel:zho|
+10002|AW|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|37
+10002|AW|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AX||Bib Gourmand:fre;Bib Gourmand:ger;Bib Gourmand:eng;Bib Gourmand:spa;Bib Gourmand:ita;Bib Gourmand:dut;評審員的推介:zho|
+10002|AX|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|38
+10002|AX|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AY||Hôtel tranquille:fre;Ruhiges Hotel:ger;Quiet Hotel:eng;Hotel tranquilo:spa;Hotel tranquillo:ita;Rustige instelling:dut;安靜的酒店:zho|
+10002|AY|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|39
+10002|AY|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AZ||Prix du petit déjeuner inclus:fre;Frühstück inbegriffen:ger;Breakfast Price Included:eng;Precio del desayuno incluido:spa;Inclusa prima colazione:ita;Prijs van het ontbijt:dut;早餐價格：包括:zho|
+10002|AZ|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|40
+10002|AZ|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10002|AI||Périodes d'ouverture:fre;Öffnungszeiten:ger;Opening times:eng;Períodos de apertura:spa;Periodi d'apertura:ita;Openingstijdenen:dut;休息日期 營業時間:zho|
+10002|BA||Prix du petit déjeuner:fre;Preis des Frühstücks:ger;Price of breakfast:eng;Precio del desayuno:spa;Prezzo della prima collazione:ita;Prijs van het ontbijt:dut;早餐價格:zho|
+10002|BB||Nombre de Chambres:fre;Anzahl der Zimmer:ger;Number of Rooms:eng;Número de habitaciones:spa;Numero di camere:ita;Aantal Kamers:dut;房間數:zho|
+10002|BC||Prix repas:fre;Preis der Mahlzeit:ger;Meal prices:eng;Precio de la comida:spa;Prezzo pranzo:ita;Prijs maaltijd:dut;價錢:zho|
+10002|BD||Commentaires:fre;Kommentare:ger;Comments:eng;Comentarios:spa;Commenti:ita;Commentaren:dut;評論:zho|
+10002|BE||Installations:fre;Anlagen:ger;Facilities:eng;Instalaciones:spa;Attrezzature:ita;Installaties:dut;座落地點:zho|
+10002|BF||Nota Bene:fre;Nota Bene:ger;Nota Bene:eng;Nota Bene:spa;Nota Bene:ita;Nota Bene:dut;請注意:zho|
+10002|BG||Cartes de crédit acceptées:fre;Kreditkarten akzeptiert:ger;Credit cards accepted:eng;Se aceptan tarjetas de crédito:spa;Carte di credito accettate:ita;Creditcards welkom:dut;可接受信用卡:zho|
+10002|BH||Station de métro la plus proche:fre;Dem Hotel nächstgelegene U-Bahnstation:ger;Nearest Underground station:eng;Estación de metro más próxima:spa;Stazione della metropolitana più vicina:ita;Dichtsbijzijnde metrostation:dut;地鐵車站:zho|
+10002|BJ||Prix des Chambres:fre;Zimmerpreise:ger;Room Prices:eng;Precio de las habitacione:spa;Prezzo camere:ita;Prijzen van de kamers met ontbijt:dut;價錢:zho|
+10003|AB||Confort:fre;Komfort:ger;Comfort:eng;Confort:spa;Confort:ita;Comfort:dut;舒適:zho|
+10003|AB|12|Restaurant assez confortable:fre;Quite comfortable restaurant:eng;Restaurant mit Standard-Komfort:ger;Restaurante sencillo pero confortable:spa;Ristorante abbastanza confortevole:ita;Vrij geriefelijk restaurant:dut;頗舒適:zho|117
+10003|AB|16|Restaurant de grand luxe et tradition:fre;Luxury in the traditional style restaurant:eng;Restaurant mit grosser Luxus und Tradition:ger;Restaurante de gran lujo y tradiciόn:spa;Ristorante gran lusso e tradizione, e ameno:ita;Zeer luxueus restaurant:dut;豪華:zho|118
+10003|AB|21|Restaurant agréable de grand luxe et tradition:fre;Luxury in the traditional style and pleasant restaurant:eng;Restaurant mit grossem Luxus und Tradition, angenehm:ger;Restaurante de gran lujo, tradiciόn y agradable:spa;Ristorante gran lusso e tradizione, e ameno:ita;Zeer luxueus en aangenaam restaurant:dut;奢華的傳統風格，令人愉悅的餐館:zho|119
+10003|AB|15|Restaurant de grand confort:fre;Top class comfort restaurant:eng;Restaurant mit grossem Komfort:ger;Restaurante de gran confort:spa;Ristorante gran confort:ita;Eerste klas restaurant:dut;高級舒適:zho|120
+10003|AB|20|Restaurant agréable de grand confort:fre;Top class comfort and pleasant restaurant:eng;Restaurant mit grossem Komfort, angenehm:ger;Restaurante gran confort y agradable:spa;Ristorante gran confort, e ameno:ita;Eerste klas en aangenaam restaurant:dut;頂級舒適而令人愉悅的餐館:zho|121
+10003|AB|14|Restaurant très confortable:fre;Very comfortable restaurant:eng;Restaurant sehr komfortabel:ger;Restaurante muy confortable:spa;Ristorante molto confortevole:ita;Zeer comfortabel restaurant:dut;十分舒適:zho|122
+10003|AB|19|Restaurant agréable très confortable:fre;Very comfortable and pleasant restaurant:eng;Restaurant sehr komfortabel, angenehm:ger;Restaurante muy confortable y agradable:spa;Ristorante molto confortevole, e ameno:ita;Zeer comfortabel en aangenaam restaurant:dut;非常舒適而令人愉快的餐館:zho|123
+10003|AB|13|Restaurant de bon confort:fre;Comfortable restaurant:eng;Restaurant mit gutem Komfort:ger;Restaurante confortable:spa;Ristorante di buon confort:ita;Geriefelijk restaurant:dut;舒適:zho|124
+10003|AB|18|Restaurant agréable de bon confort:fre;Comfortable and pleasant restaurant:eng;Restaurant mit gutem Komfort, angenehm:ger;Restaurante confortable y agradable:spa;Ristorante di buon confort, e ameno:ita;Geriefelijk en aangenaam restaurant:dut;令人舒適愉悅的餐館:zho|125
+10003|AB|17|Restaurant agréable assez confortable:fre;Quite comfortable and pleasant restaurant:eng;Restaurant mit Standard-Komfort, angenehm:ger;Restaurante sencillo pero confortable y agradable:spa;Ristorante abbastanza confortevole, e ameno:ita;Vrij geriefelijk en aangenaam restaurant:dut;安靜舒適而令人愉悅的餐館。:zho|126
+10003|AB|286|Bar à tapas:fre;Tapas bar:eng;Tapas-Bar:ger;Bar de tapas:spa;Bar con tapas:ita;Tapas:dut;西班牙風味小館:zho|127
+10003|AB|236|Bar à tapas agréable:fre;Pleasant tapas bar:eng;Tapas-Bar angenehm:ger;Bar de tapas agradable:spa;Bar con tapas ameno:ita;Tapas en aangenaam:dut;令人愉悅的西班牙風味小館:zho|128
+10003|AB|282|Traditionnel pub anglais servant des repas:fre;Traditional pubs serving food:eng;Traditionelle Pubs, die Speisen anbieten:ger;Pub tradicional inglés con cocina:spa;Tradizionali Pub inglese dove servonno pasti:ita;Traditionele Engelse pub waar een maaltijd wordt geserveerd:dut;有供應餐點的傳統酒吧:zho|129
+10003|AB|284|Traditionnel pub anglais agréable servant des repas:fre;Traditional and pleasant pubs serving food:eng;Traditionelle Pubs, die Speisen anbieten, angenehm:ger;Pub tradicional inglés con cocina, agradable:spa;Pub tradizionali con cucina, e ameno:ita;Traditionele Engelse pub waar een maaltijd wordt geserveerd:dut;傳統而令人愉悅的酒吧，有供應餐飲:zho|130
+10003|AB|504|Restaurant d'hôtel du Guide Michelin:fre;Restaurant in Michelin Guide Hotel:eng;Ein Restaurant aus dem Michelin Führer:ger;Restaurante de un hotel de la Guía Michelin:spa;Ristorante di un albergo della Guida Michelin:ita;Het restaurant van een hotel uit de Michelin Gids:dut;米其林酒店指南的餐館:zho|131
+10003|AB|557|Restaurant proposant une cuisine simple et un service rapide:fre;Restaurant offering simple food and fast service:eng;Restaurant mit einfacher Küche und schnellem Service:ger;Restaurante de cocina sencilla y servicio rápido:spa;Ristorante che propone una cucina semplice con un servizio veloce:ita;Restaurant met een eenvoudige keuken en een snelle service:dut;供應簡單餐飲和快速服務的餐館:zho|132
+10003|AB|558|Restaurant agréable proposant une cuisine simple et un service rapide:fre;Pleasant restaurant offering simple food and fast service:eng;Angenehmes Restaurant mit einfacher Küche und schnellem Service:ger;Restaurante agradable de cocina sencilla y servicio rápido:spa;Ristorante piacevole che propone una cucina semplice con un servizio veloce:ita;Aangenaam restaurant met een eenvoudige keuken en een snelle service:dut;令人愉悅的餐館，供應簡單餐飲和快速服務:zho|133
+10003|AB|600|Restaurant proposant une cuisine simple:fre;Restaurant offering simple food:eng;Restaurant mit einfacher Küche:ger;Restaurante de cocina sencilla:spa;Ristorante che propone una cucina semplice:ita;Restaurant met een eenvoudige keuken:dut;簡單的食店:zho|134
+10003|AB|601|Restaurant agréable proposant une cuisine simple:fre;Pleasant restaurant offering simple food:eng;Angenehmes Restaurant mit einfacher Küche:ger;Restaurante agradable de cocina sencilla:spa;Ristorante piacevole che propone una cucina semplice:ita;Aangenaam restaurant met een eenvoudige keuken:dut;簡單的食店:zho|135
+10003|AL||Prix:fre;Preis:ger;Price:eng;Precio:spa;Prezzo:ita;Prijs:dut;價錢:zho|
+10003|AL|1|Moins de 15 EUR:fre;Less than 15 EUR:eng;Unter 15 EUR:ger;Menos de 15 EUR:spa;Meno di 15 EUR:ita;Minder dan 15 EUR:dut;不超過 15 EUR:zho|
+10003|AL|2|Entre 15 et 20 EUR:fre;Between 15 and 20 EUR:eng;Zwischen 15 und 20 EUR:ger;15 a 20 EUR:spa;15 - 20 EUR:ita;15 tot 20 EUR:dut;在 15 和 20 EUR 之間:zho|
+10003|AL|3|Entre 20 et 25 EUR:fre;Between 20 and 25 EUR:eng;Zwischen 20 und 25 EUR:ger;20 a 25 EUR:spa;20 - 25 EUR:ita;20 tot 25 EUR:dut;在 20 和 25 EUR 之間:zho|
+10003|AL|4|Entre 25 et 35 EUR:fre;Between 25 and 35 EUR:eng;Zwischen 25 und 35 EUR:ger;25 a 35 EUR:spa;25 - 35 EUR:ita;25 tot 35 EUR:dut;在 25 和 35 EUR 之間:zho|
+10003|AL|5|Plus de 35 EUR:fre;More than 35 EUR:eng;Über 35 EUR:ger;Mas de 35 EUR:spa;Più di 35 EUR:ita;Meer dan 35 EUR:dut;超過 35 EUR:zho|
+10003|AL|0|Non Disponible:fre;Unsurveyed:eng;Nicht verfügbar:ger;No disponible:spa;Non disponibile:ita;Niet- Beschikbaar:dut;未登記:zho|
+10003|price_classification_HKG||Prix:fre;Preis:ger;Price:eng;Precio:spa;Prezzo:ita;Prijs:dut;價錢:zho|
+10003|price_classification_HKG|1|不超過 200 HKD:zho;Less than 200 HKD:eng|
+10003|price_classification_HKG|2|在 200 和 350 HKD 之間:zho;Between 200 and 350 HKD:eng|
+10003|price_classification_HKG|3|在 350 和 500 HKD 之間:zho;Between 350 and 500 HKD:eng|
+10003|price_classification_HKG|4|在 500 和 750 HKD 之間:zho;Between 500 and 750 HKD:eng|
+10003|price_classification_HKG|5|超過 750 HKD:zho;More than 750 HKD:eng|
+10003|price_classification_HKG|0|未登記:zho;Unsurveyed:eng|
+10003|price_classification_MAC||Prix:fre;Preis:ger;Price:eng;Precio:spa;Prezzo:ita;Prijs:dut;價錢:zho|
+10003|price_classification_MAC|1|不超過 200 MOP:zho;Less than 200 MOP:eng|
+10003|price_classification_MAC|2|在 200 和 350 MOP 之間:zho;Between 200 and 350 MOP:eng|
+10003|price_classification_MAC|3|在 350 和 500 MOP 之間:zho;Between 350 and 500 MOP:eng|
+10003|price_classification_MAC|4|在 500 和 750 MOP 之間:zho;Between 500 and 750 MOP:eng|
+10003|price_classification_MAC|5|超過 750 MOP:zho;More than 750 MOP:eng|
+10003|price_classification_MAC|0|未登記:zho;Unsurveyed:eng|
+10003|BK||Les étoiles Michelin:fre;Michelin-Sterne:ger;Michelin stars:eng;Las estrellas Michelín:spa;Le Stelle Michelin:ita;De Michelin-sterren:dut;美食星級:zho|
+10003|BK|0|Sans étoile:fre;Without star:eng;Ohne Stern:ger;Sin estrella:spa;Senza stella:ita;Zonder ster:dut;無米其林星等:zho|
+10003|BK|1|Une très bonne table:fre;A very good restaurant:eng;Eine sehr gute Küche:ger;Muy buena mesa:spa;Un'ottima tavola:ita;Een uitstekende keuken:dut;同類別中出眾的餐廳:zho|136
+10003|BK|2|Une table excellente:fre;Excellent cooking:eng;Eine hervorragende Küche:ger;Mesa excelente:spa;Tavola eccellente:ita;Verfijnde keuken:dut;傑出美食，值得繞道前往:zho|137
+10003|BK|3|Une des meilleures tables:fre;Exceptional cuisine:eng;Eine der besten Küchen:ger;Una de las mejores mesas:spa;Una delle migliori tavole:ita;Uitzonderlijke keuken:dut;出類拔萃的菜餚，值得專程到訪:zho|138
+10003|AW||Bib Hôtel:fre;Bib Hotel:ger;Bib Hotel:eng;Bib Hotel:spa;Bib Hotel:ita;Bib Hotel:dut;Bib Hotel:zho|
+10003|AW|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|37
+10003|AW|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AX||Bib Gourmand:fre;Bib Gourmand:ger;Bib Gourmand:eng;Bib Gourmand:spa;Bib Gourmand:ita;Bib Gourmand:dut;評審員的推介:zho|
+10003|AX|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|38
+10003|AX|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|BL||Menu économique:fre;Preiswertes Menü:ger;Good value menu:eng;Menú económico:spa;Pasti a prezzi contenuti:ita;Menu economisch:dut;超值菜單:zho|
+10003|BL|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|139
+10003|BL|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AP||Agréable:fre;Angenehm:ger;Pleasant:eng;Agradable:spa;Ameno:ita;Aangenaam:dut;令人愉悅:zho|
+10003|AP|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|
+10003|AP|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AQ||Air conditionné:fre;Klimaanlage:ger;Air conditioning:eng;Aire acondicionado:spa;Aria condizionata:ita;Airconditioning:dut;空調:zho|
+10003|AQ|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|30
+10003|AQ|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|BM||Parking:fre;Parkplatz:ger;Car park:eng;Aparcamientos:spa;Parcheggio:ita;Parkeerplaats:dut;室外停車場:zho|
+10003|BM|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|31
+10003|BM|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AR||Jardin:fre;Garten:ger;Garden:eng;Jardín:spa;Giardino:ita;Tuin:dut;花園:zho|
+10003|AR|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|32
+10003|AR|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AS||Accès interdit aux chiens:fre;Hunde nicht erlaubt:ger;No dogs allowed:eng;Prohibidos los perros:spa;Accesso vietato ai cani:ita;Honden worden niet toegelaten:dut;不可攜帶寵物:zho|
+10003|AS|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|33
+10003|AS|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AN||Accès handicapé:fre;Behindertengerecht:ger;Disabled rooms:eng;Acceso para minusválidos:spa;Portatori di handicap:ita;Aangepaste:dut;輪椅適用:zho|
+10003|AN|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|28
+10003|AN|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AT||Etablissement en partie réservé aux non-fumeurs:fre;Haus teilweise reserviert für Nichtraucher:ger;Establishment partly reserved for non-smokers:eng;Habitaciones para no fumadores:spa;Esercizio riservato in parte ai non fumatori:ita;Bedrijf dat gedeeltelijk gereserveerd is voor niet-rockers:dut;為部份非吸煙者預留的場所:zho|
+10003|AT|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|34
+10003|AT|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|BN||Brunch:fre;Brunch:ger;Brunch:eng;Brunch:spa;Brunch:ita;Brunch:dut;早午餐:zho|
+10003|BN|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|140
+10003|BN|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|BO||Nocturne:fre;Spät geöffnet:ger;Eat Late:eng;Nocturno:spa;Aperto fino a tardi:ita;Laat eten:dut;夜宵:zho|
+10003|BO|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|141
+10003|BO|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|BP||Sake:fre;Sake:ger;Sake:eng;Sake:spa;Sake:ita;Sake:dut;清酒:zho|
+10003|BP|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|142
+10003|BP|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|BQ||Cocktail:fre;Cocktail:ger;Cocktail:eng;Cocktail:spa;Cocktail:ita;Cocktail:dut;開胃食品:zho|
+10003|BQ|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|143
+10003|BQ|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|AG||Catégories:fre;Kategorien:ger;Categories:eng;Categorías:spa;Categorie:ita;Categorie:dut;類別:zho|
+10003|AG|1|Restaurant simple:fre;Simple Restaurant:eng;Einfaches Restaurant:ger;Restaurante sencillo:spa;Ristorante semplice:ita;Eenvoudig restaurant:dut;舒適:zho|
+10003|AG|2|Restaurant assez chic:fre;Styled restaurant:eng;Restaurant gehobener Klasse:ger;Restaurante elegante:spa;Ristorante abbastanza chic:ita;Herstellend genoeg elegantie:dut;十分舒適:zho|
+10003|AG|3|Restaurant luxueux:fre;Luxury restaurant:eng;Luxusrestaurant:ger;Restaurante de lujo:spa;Ristorante di lusso:ita;Luxueus restaurant:dut;豪華:zho|
+10003|view||Vue:fre;Aussicht:ger;View:eng;Vista interesante:spa;Vista interesante:ita;Standpunt:dut;有景觀:zho|
+10003|view|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|57
+10003|view|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|counter||Restaurant avec comptoir:fre;Counter restaurant:ger;Counter restaurant:eng;Restaurante con barra:spa;Counter restaurant:ita;Counter restaurant:dut;櫃檯式:zho|
+10003|counter|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|144
+10003|counter|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|private_room||Salons particuiers:fre;Privatzimmer:ger;Private room:eng;Salones privados:spa;Saloni particolari:ita;Zalen:dut;私人房間及容納人數:zho|
+10003|private_room|1|Vrai:fre;True:eng;Richtig:ger;Verdadero:spa;Vero:ita;Ware:dut;真:zho|104
+10003|private_room|0|Faux:fre;False:eng;Falsch:ger;Falso:spa;Falso:ita;Vals:dut;錯誤:zho|
+10003|BR||Chef:fre;Küchenchef:ger;Chef:eng;Chef:spa;Capocuoco:ita;Chef:dut;廚師:zho|
+10003|AI||Périodes d'ouverture:fre;Öffnungszeiten:ger;Opening times:eng;Periodos de apertura:spa;Periodi d'apertura:ita;Openingstijdenen:dut;休息日期 營業時間:zho|
+10003|BC||Prix repas:fre;Preis der Mahlzeit:ger;Meals prices:eng;Precio comida:spa;Prezzo pranzo:ita;Prijs maaltijd:dut;價錢:zho|
+10003|BA||Prix du petit déjeuner:fre;Preis des Frühstücks:ger;Price of continental breakfast:eng;Precio del desayuno:spa;Prezzo della prima collazione:ita;Prijs van het ontbijt:dut;歐陸早餐價格:zho|
+10003|BB||Nombre de Chambres:fre;Anzahl der Zimmer:ger;Number of Rooms:eng;Número de habitaciones:spa;Numero di camere:ita;Aantal Kamers:dut;房間數:zho|
+10003|BS||Cuisine:fre;Küche:ger;Cooking type:eng;Cocina:spa;Cucina:ita;Uitzonderlijke keuken:dut;烹調方式:zho|
+10003|BD||Commentaires:fre;Kommentare:ger;Comments:eng;Comentarios:spa;Commenti:ita;Commentaren:dut;評論:zho|
+10003|BV||Spécialités:fre;Spezialitäten:ger;Specialities:eng;Especialidades:spa;Specialità:ita;Specialiteiten:dut;烹調特色:zho|
+10003|BW||Vins régionaux:fre;Weine aus der Umgebung:ger;Regional wines:eng;Vinos regionales:spa;Vini regionali:ita;Regionalen wijnen:dut;產區酒:zho|
+10003|BE||Installations:fre;Anlagen:ger;Facilities:eng;Instalaciones:spa;Attrezzature:ita;Installations:dut;座落地點:zho|
+10003|BF||Nota Bene:fre;Nota Bene:ger;Nota Bene:eng;Nota Bene:spa;Nota Bene:ita;Nota Bene:dut;請注意:zho|
+10003|BG||Cartes de crédit acceptées:fre;Kreditkarten akzeptiert:ger;Credit cards accepted:eng;Tarjetas de crédito aceptadas:spa;Carte di credito accettate:ita;Creditcards welkom:dut;可接受信用卡:zho|
+10003|BH||Station de métro la plus proche:fre;Dem Hotel nächstgelegene U-Bahnstation:ger;Nearest Underground station:eng;Estación de metro mas próxima:spa;Stazione della metropolitana più vicina:ita;Dichtsbijzijnde metrostation:dut;地鐵車站:zho|
+10003|BJ||Prix des Chambres:fre;Zimmerpreise:ger;Room Prices:eng;Precio habitaciones:spa;Prezzo camere:ita;Prijzen van de kamers met ontbijt:dut;房價:zho|

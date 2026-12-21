@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GuidanceTimings>
+    <RoadType type="Motorway">
+        <InfoGuidanceWithoutDistance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="5.5" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="8.5" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </InfoGuidanceWithoutDistance>
+
+        <InfoGuidanceWithDistance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="2" type="lower" unit="mile" />
+                    <Dist length="5.5" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="3" type="lower" unit="km" />
+                    <Dist length="8.5" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+        </InfoGuidanceWithDistance>
+    
+        <FirstGuidance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="1.5" type="upper" unit="mile" />
+                    <Dist length="0.65" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="2.5" type="upper" unit="km" />
+                    <Dist length="1.0" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </FirstGuidance>
+
+        <SecondGuidance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.65" type="upper" unit="mile" />
+                    <Dist length="0.2" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="1.0" type="upper" unit="km" />
+                    <Dist length="0.3" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </SecondGuidance>
+
+        <ThirdGuidance>
+            <TimingSet type="arrival" unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.01875" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet type="arrival" unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.03" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.2" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.3" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+        </ThirdGuidance>
+    </RoadType>
+    
+    
+
+    <RoadType type="Surface">
+        <InfoGuidanceWithoutDistance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="5.5" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="8.5" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </InfoGuidanceWithoutDistance>
+
+        <InfoGuidanceWithDistance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="1.5" type="lower" unit="mile" />
+                    <Dist length="5.5" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="2" type="lower" unit="km" />
+                    <Dist length="8.5" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+        </InfoGuidanceWithDistance>
+    
+        <FirstGuidance>
+            <TimingSet unit="Imperial">
+                <Timing speed="&gt 65" unit="mph">
+                    <Dist length="1" type="upper" unit="mile" />
+                    <Dist length="0.5" type="lower" unit="mile" />
+                </Timing>
+                <Timing speed="&gt 40" unit="mph">
+                    <Dist length="0.5" type="upper" unit="mile" />
+                    <Dist length="0.31" type="lower" unit="mile" />
+                </Timing>
+                <Timing speed="other" unit="mph">
+                    <Dist length="0.31" type="upper" unit="mile" />
+                    <Dist length="0.2" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="&gt 100" unit="kph">
+                    <Dist length="1.5" type="upper" unit="km" />
+                    <Dist length="0.8" type="lower" unit="km" />
+                </Timing>
+                <Timing speed="&gt 65" unit="kph">
+                    <Dist length="0.8" type="upper" unit="km" />
+                    <Dist length="0.5" type="lower" unit="km" />
+                </Timing>
+                <Timing speed="other" unit="kph">
+                    <Dist length="0.5" type="upper" unit="km" />
+                    <Dist length="0.3" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </FirstGuidance>
+
+        <SecondGuidance>
+            <TimingSet unit="Imperial">
+                <Timing speed="&gt 65" unit="mph">
+                    <Dist length="0.5" type="upper" unit="mile" />
+                    <Dist length="0.023" type="lower" unit="mile" />
+                </Timing>
+                <Timing speed="&gt 40" unit="mph">
+                    <Dist length="0.31" type="upper" unit="mile" />
+                    <Dist length="0.023" type="lower" unit="mile" />
+                </Timing>
+                <Timing speed="other" unit="mph">
+                    <Dist length="0.2" type="upper" unit="mile" />
+                    <Dist length="0.023" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="&gt 100" unit="kph">
+                    <Dist length="0.8" type="upper" unit="km" />
+                    <Dist length="0.04" type="lower" unit="km" />
+                </Timing>
+                <Timing speed="&gt 65" unit="kph">
+                    <Dist length="0.5" type="upper" unit="km" />
+                    <Dist length="0.04" type="lower" unit="km" />
+                </Timing>
+                <Timing speed="other" unit="kph">
+                    <Dist length="0.3" type="upper" unit="km" />
+                    <Dist length="0.04" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </SecondGuidance>
+
+        <ThirdGuidance>
+            <TimingSet type="arrival" unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.00625" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet type="arrival" unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.01" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.023" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.04" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+        </ThirdGuidance>
+    </RoadType>
+
+
+
+    <RoadType type="Residential">
+        <InfoGuidanceWithoutDistance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="5.5" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="8.5" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </InfoGuidanceWithoutDistance>
+
+        <InfoGuidanceWithDistance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="1.5" type="lower" unit="mile" />
+                    <Dist length="5.5" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="2" type="lower" unit="km" />
+                    <Dist length="8.5" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+        </InfoGuidanceWithDistance>
+    
+        <FirstGuidance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.31" type="upper" unit="mile" />
+                    <Dist length="0.2" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.5" type="upper" unit="km" />
+                    <Dist length="0.3" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </FirstGuidance>
+
+        <SecondGuidance>
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.2" type="upper" unit="mile" />
+                    <Dist length="0.023" type="lower" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.3" type="upper" unit="km" />
+                    <Dist length="0.04" type="lower" unit="km" />
+                </Timing>
+            </TimingSet>
+        </SecondGuidance>
+
+        <ThirdGuidance>
+            <TimingSet type="arrival" unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.00625" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet type="arrival" unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.01" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+
+            <TimingSet unit="Imperial">
+                <Timing speed="all" unit="mph">
+                    <Dist length="0.023" type="upper" unit="mile" />
+                </Timing>
+            </TimingSet>
+            <TimingSet unit="global">
+                <Timing speed="all" unit="kph">
+                    <Dist length="0.04" type="upper" unit="km" />
+                </Timing>
+            </TimingSet>
+        </ThirdGuidance>
+    </RoadType>
+
+</GuidanceTimings>
+

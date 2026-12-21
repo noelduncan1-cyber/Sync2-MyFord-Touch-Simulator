@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session type="rule_config" name="NA_rule_tree_config_file.xml">
+    <rule_set name="en_US" path="en_US"></rule_set>
+    <rule_set name="fr_CA" path="fr_CA"></rule_set>
+    <rule_set name="es_MX" path="es_MX"></rule_set>
+    <rule_set name="de_DE" path="de_DE"></rule_set>
+    <rule_set name="en_GB" path="en_GB"></rule_set>
+    <rule_set name="fr_FR" path="fr_FR"></rule_set>
+    <rule_set name="pt_PT" path="pt_PT"></rule_set>
+    <rule_set name="pt_BR" path="pt_BR"></rule_set>
+    <rule_set name="es_ES" path="es_ES"></rule_set>
+    <rule_set name="tr_TR" path="tr_TR"></rule_set>
+    <rule_set name="ru_RU" path="ru_RU"></rule_set>
+    <rule_set name="it_IT" path="it_IT"></rule_set>
+    <rule_set name="nl_NL" path="nl_NL"></rule_set>
+    <rule_set name="zh_CN" path="zh_CN"></rule_set>
+	<rule_set name="nl_NL" path="nl_NL"></rule_set>
+	<rule_set name="ar_SA" path="ar_SA"></rule_set>
+</session>
+

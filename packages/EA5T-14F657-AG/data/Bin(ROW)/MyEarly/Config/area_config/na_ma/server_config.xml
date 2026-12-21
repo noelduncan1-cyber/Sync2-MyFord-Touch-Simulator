@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Services>
+    <Log>
+       <Executor Type="FILE" Path="..\tmsdev.log" Mask="ERROR+REQUEST" MaxSize="52428800" MaxLines="200000" MaxFiles="10" Append="true" TID="true" Enable="true"/>
+    </Log>
+    <HighWay>
+       <HighWayStandardizerConfig path="highway_standardizer_config\standardizer.cfg"/> 
+    </HighWay>
+    <AdminRules>
+       <AdminRulesConfig path="admin_rules.xml"/>
+    </AdminRules>
+    <Resource>
+        <TmdData path="lmore_data\" BufferSize="10680064" />   
+        <DisplayData path="display_data\" /> 
+    </Resource>
+    <Routing>
+        <RCM path="rcm\rcm_all_type.xml" />
+        <EcoRcm path="shortcut_weight\rcm_eco.xml"/>
+        <EcoInfoTable>
+      	        <VehicleBasicInfo VehicleModel="0"  VehicleEngineType1="R" VehicleEngineType2="9"  VehicleDriveType="255" GasCurveMoudle="4"   GroupName="wolverine4" />
+		<VehicleBasicInfo VehicleModel="0"  VehicleEngineType1="K" VehicleEngineType2="P"  VehicleDriveType="2"   GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="0"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="1"  VehicleEngineType1="R" VehicleEngineType2="9"  VehicleDriveType="255" GasCurveMoudle="4"   GroupName="wolverine4" />	
+		<VehicleBasicInfo VehicleModel="1"  VehicleEngineType1="K" VehicleEngineType2="p"  VehicleDriveType="2"   GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="1"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="N" VehicleEngineType2="G"  VehicleDriveType="255" GasCurveMoudle="1"   GroupName="c346n" />	
+		<VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="R" VehicleEngineType2="9"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />
+		<VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="4"   GroupName="wolverine4" />			
+		<VehicleBasicInfo VehicleModel="3"  VehicleEngineType1="J" VehicleEngineType2="T"  VehicleDriveType="255" GasCurveMoudle="4"   GroupName="wolverine4" />	
+		<VehicleBasicInfo VehicleModel="3"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="4"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="5"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="6"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="7"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="U" VehicleEngineType2="A"  VehicleDriveType="255" GasCurveMoudle="3"   GroupName="cd4" />	
+		<VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="K" VehicleEngineType2="P"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />
+		<VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="T" VehicleEngineType2="N"  VehicleDriveType="255" GasCurveMoudle="4"   GroupName="wolverine4" />	
+		<VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="6"   GroupName="wolverine6" />	
+		<VehicleBasicInfo VehicleModel="31" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5"   GroupName="wolverine5" />	
+		<VehicleBasicInfo VehicleModel="43" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+		<VehicleBasicInfo VehicleModel="43" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+		<VehicleBasicInfo VehicleModel="44" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+		<VehicleBasicInfo VehicleModel="44" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+		<VehicleBasicInfo VehicleModel="45" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+		<VehicleBasicInfo VehicleModel="45" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+		<VehicleBasicInfo VehicleModel="46" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+		<VehicleBasicInfo VehicleModel="46" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2"   GroupName="p473" />
+        </EcoInfoTable>
+        <ShortcutWeight path="shortcut_weight\" BasicFileName="eco_weight.binary" />
+    </Routing>
+    <Traffic>
+        <Win32Sqlite path="traffic_data\Traffic.db" />
+        <OnBoardSqlite path="\TempData\Traffic.db" />
+        <TmcIdData path="traffic_data"/>
+        <HistoricalSpeedData path="traffic_data"/>
+        <EventTableData path="traffic_data"/>
+    </Traffic>
+    <POI>
+        <TMDBData path="tmdb/poi_data_na_ma.tmdb" bufferSize="2097152" versionPath="tmdb/data_version.xml" />
+        <TMDBDataVersion path="tmdb/poi_version.txt" />
+        <Region name="NA" />
+        <FuzzyConfigPath path="fuzzyconfig-na.xml" />
+        <CategoryTree path="na_categoryid_mapping.map" />
+        <CatSearch>
+            <NearBy maxNumber="50" maxRadius="50"/>
+            <InState maxNumber="50"/>
+        </CatSearch>
+        <DisplaySearch maxNumber="65535"/>
+        <NearExit maxNumber="40" maxRadius="1.0" exitCategory="1001,60,62,48,77"/>
+        <SmartSpeller>
+            <InState indexPath="tmdb/poi_in_state_speller_na_ma.index" cacheSize="3145728" maxNumber="200"/>               
+            <!--for the header cache, we set the max header count as the cache's capacity; for the tree cache, we use size(bytes)-->
+            <NearBy indexPath="tmdb/poi_near_by_speller_na_ma.index" tmdbPath="tmdb/" cacheSize="3145728" maxNumber="200" maxRadius="22" tmdbCacheSize="1048576"/>
+            <PhoneNumber indexPath="tmdb/poi_phone_name_speller_na_ma.index" maxNumber="200"/>
+        </SmartSpeller>
+		<WideCityData>
+			<DescFile path="tmdb/external.txt" />
+		</WideCityData>
+        <DynamicData>
+			<DynamicCatId fuelId="60" movieId="121" skiId="140" />
+            <BaseDB path="tmdb/BaseLib.db" version="8"/>
+        </DynamicData>
+    </POI>
+    <DynamicSpeed>
+        <LowerLevelTmdbData path="traffic_data\historical_speed-na1.grp"/>
+        <UpperLevelTmdbData path="traffic_data\historical_speed-na.grp"/>
+        <TmdbCache fileCacheSize="200000" spatialIndexCacheSize="200000" attrIndexCacheSize="200000" /> 
+        <HistorySpeedData path="traffic_data\global_history_speed.binary"/>
+        <HistorySpeedDataCache fileCacheSize="256" />
+    </DynamicSpeed>    
+</Services>
+

@@ -1,0 +1,138 @@
+<!--Updated on 2010-01-05,Previous verison 2010-12-12-->
+<!--Change Item: add PRI,VIR in NA-->
+<?xml version="1.0"?>
+<CountryProfiles>
+
+<!--EU-->
+	<Country name="ALB" equivalent="AUT,BEL,BIH,CHE,CZE,DEU,ESP,FIN,FRA,GRC,ITA,LTU,LUX,MNE,POL,RUS,SRB,SVK">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="SubState" />
+			<Admin type="L4" value="City" />
+			<Admin type="L5" value="SubCity" />
+			<Admin type="L6" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+    </Country>
+
+	<Country name="BGR" equivalent="DNK,EST,HRV,HUN,LIE,MKD,MLT,NLD,NOR,PRT,ROU,SVN,SWE,TUR,IMN,IRL,BLR,ISL,MDA,UKR,LVA">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="City" />
+			<Admin type="L4" value="SubCity" />
+			<Admin type="L5" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+   </Country>
+    
+    	<Country name="AND" equivalent="GIB,MCO,SMR,VAT">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="City" />
+			<Admin type="L3" value="SubCity" />
+			<Admin type="L4" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+  </Country>
+    
+   <Country name="GBR" equivalent="">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+		  <Admin type="L3" value="SubState" />
+			<Admin type="L4" value="City" />
+			<Admin type="L5" value="SubCity" />
+			<Admin type="L6" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+    </Country>
+
+
+
+<!--CN-->
+	<Country name="CHN" equivalent="">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+		  <Admin type="L3" value="City" />
+			<Admin type="L4" value="SubCity" />
+			<Admin type="L5" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+ </Country>
+
+<!--SA-->
+
+<Country name="BRA" equivalent="ARG">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="City" />
+			<Admin type="L4" value="SubCity" />
+			<Admin type="L5" value="LocalCity" />
+	   <Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+ </Country>
+
+ <Country name="URY" equivalent="">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="City" />
+		  <Admin type="L4" value="SubCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+ </Country>
+    
+   <Country name="CHL" equivalent="">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="SubState" />
+			<Admin type="L4" value="City" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+ </Country>
+    
+<!--GCC-->
+  <Country name="ARE" equivalent="BHR,SAU,OMN,QAT,KWT">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="City" />
+			<Admin type="L4" value="SubCity" />
+			<Admin type="L5" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+ </Country>
+   
+  
+ 
+  <!--NA-->
+  	<Country name="USA" equivalent="CAN,PRI,VIR">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="Substate" />
+			<Admin type="L4" value="City" />
+			<Admin type="L5" value="SubCity" />
+			<Admin type="L6" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+ </Country>
+	
+		<Country name="MEX" equivalent="">
+		<AdminAreaMap>
+			<Admin type="IC" value="Country" />
+			<Admin type="L2" value="State" />
+			<Admin type="L3" value="City" />
+			<Admin type="L4" value="SubCity" />
+			<Admin type="L5" value="LocalCity" />
+			<Admin type="PS" value="ZipCode" />
+		</AdminAreaMap>
+	  </Country>
+	
+  	 <Default value="USA" />
+ </CountryProfiles>

@@ -1,0 +1,346 @@
+﻿102003	Bitte fahren Sie zur markierten Route, dann beginnt die Routenführung
+102006	Bitte wenden
+102007	Sie befinden sich nicht auf der berechneten Route
+102008	Die Routenführung ist beendet
+102012	und dann
+102013	Die Routenführung beginnt jetzt
+102014	erreicht
+102015	Ihr Zwischenziel
+102016	Ihr Ziel
+102017	Achtung! Fährüberfahrt
+102018	Fährüberfahrt voraus
+102019	Ihr Ziel
+102020	Sie erreichen demnächst
+102021	Ihr Zwischenziel
+102022	erreichen Sie demnächst
+102031	bis zum Ziel folgen
+102032	bis zum Zwischenziel folgen
+102039	halb
+102040	rechts
+102041	weiter geradeaus fahren
+102042	links
+102043	scharf
+102044	weiter geradeaus fahren
+102045	Ausfahrt
+102049	abbiegen
+102050	abbiegen
+102051	nehmen
+102052	Ausfahrt
+102053	die Ausfahrt
+102054	die erste
+102055	die zweite
+102056	die dritte
+102057	die vierte
+102058	die fünfte
+102059	die sechste
+102060	die siebte
+102061	die achte
+102062	die neunte
+102063	die zehnte
+102064	die elfte
+102065	die zwölfte
+102066	die angezeigte
+102067	Ausfahrt fahren
+102068	folgen
+102069	folgen
+102074	Dem Straßenverlauf
+102075	In
+102076	Es befindet sich auf der
+102077	weiter folgen
+102078	an der nächsten
+102079	an der zweiten
+102080	an der dritten
+102081	an der angezeigten
+102082	fahren
+102091	an Ausfahrt
+102092	geradeaus fahren
+102093	weiter geradeaus fahren
+102094	weiter geradeaus fahren
+102095	halten
+102096	Es konnte keine Route berechnet werden
+102097	halten
+102098	Die Route wird berechnet
+102099	Es konnte keine Route berechnet werden, da Ihr Ziel oder Zwischenziel zu nah an Ihrem jetzigen Standort liegt
+102100	Siehe Karte
+102110	zehn Meter
+102111	zwanzig Meter
+102112	dreißig Meter
+102113	vierzig Meter
+102114	dreißig Meter
+102115	fünfzig Meter
+102116	einhundertundfünfzig Meter
+102117	zweihundert Meter
+102118	dreihundert Meter
+102119	vierhundert Meter
+102120	fünfhundert Meter
+102121	sechshundert Meter
+102122	siebenhundert Meter
+102123	achthundert Meter
+102124	neunhundert Meter
+102125	eins Komma eins Kilometer
+102126	eins Komma zwei Kilometer
+102127	eins Komma drei Kilometer
+102128	eins Komma vier Kilometer
+102129	einen Kilometer
+102130	eins Komma fünf Kilometer
+102131	zwei Kilometer
+102132	drei Kilometer
+102133	vier Kilometer
+102134	fünf Kilometer
+102135	sechs Kilometer
+102136	sieben Kilometer
+102137	acht Kilometer
+102138	neun Kilometer
+102139	zehn Kilometer
+102140	zehn Yards
+102141	zwanzig Yards
+102142	dreißig Yards
+102143	vierzig Yards
+102144	fünfzig Yards
+102145	einhundert Yards
+102146	eine Zehntel Meile
+102147	zwei Zehntel Meilen
+102148	drei Zehntel Meilen
+102149	vier Zehntel Meilen
+102150	eine halbe Meile
+102151	sechs Zehntel Meilen
+102152	sieben Zehntel Meilen
+102153	acht Zehntel Meilen
+102154	neun Zehntel Meilen
+102155	eine Viertel Meile
+102156	eine Meile
+102157	ein-ein-Viertel Meilen
+102158	ein-ein-halb Meilen
+102159	zwei Meilen
+102160	drei Meilen
+102161	vier Meilen
+102162	fünf Meilen
+102163	zehn Metern
+102164	zwanzig Metern
+102165	dreißig Metern
+102166	vierzig Metern
+102167	fünfzig Metern
+102168	einhundert Metern
+102169	einhundertfünfzig Metern
+102170	zweihundert Metern
+102171	dreihundert Metern
+102172	vierhundert Metern
+102173	fünfhundert Metern
+102174	sechshundert Metern
+102175	siebenhundert Metern
+102176	achthundert Metern
+102177	neunhundert Metern
+102178	einem Kilometer
+102179	eins Komma eins Kilometern
+102180	eins Komma zwei Kilometern
+102181	eins Komma drei Kilometern
+102182	eins Komma vier Kilometern
+102183	eins Komma fünf Kilometern
+102184	zwei Kilometern
+102185	drei Kilometern
+102186	vier Kilometern
+102187	fünf Kilometern
+102188	sechs Kilometern
+102189	sieben Kilometern
+102190	acht Kilometern
+102191	neun Kilometern
+102192	zehn Kilometern
+102193	einer Zehntel Meile
+102194	einer halben Meile
+102195	einer Viertel Meile
+102196	einer Meile
+102198	A
+102199	B
+102200	C
+102201	D
+102202	E
+102203	F
+102204	G
+102205	H
+102206	I
+102207	J
+102208	K
+102209	L
+102210	M
+102211	N
+102212	O
+102213	P
+102214	Q
+102215	R
+102216	S
+102217	T
+102218	U
+102219	V
+102220	W
+102221	X
+102222	Y
+102223	Z
+102224	A
+102225	B
+102226	C
+102227	D
+102228	E
+102229	F
+102230	G
+102231	H
+102232	I
+102233	J
+102234	K
+102235	L
+102236	M
+102237	N
+102238	O
+102239	P
+102240	Q
+102241	R
+102242	S
+102243	T
+102244	U
+102245	V
+102246	W
+102247	X
+102248	Y
+102249	Z
+102309	Osten
+102310	Norden
+102311	Süden
+102312	Westen
+102313	Nord-Osten
+102314	Nord-Westen
+102315	Süd-Osten
+102316	Süd-Westen
+102361	linken
+102362	rechten
+102363	Demnächst
+102364	der
+102365	Fährüberfahrt
+102366	Jetzt
+102367	Jetzt der
+102368	Richtung
+102369	Seite
+102370	Sie haben
+102371	Wenn möglich
+102372	Ziel innerhalb
+102373	Zone mit beschränktem Zugang
+102374	an der
+102375	auf
+102376	auf der
+102377	auf die
+102379	die
+102380	haben Sie
+102381	im Kreisverkehr
+102383	weiter geradeaus
+102431	innerhalb
+102432	einer größeren Anlage
+102433	befindet sich in einer
+102435	verkehrsfreien Zone
+102437	Befolgen Sie die Verkehrsregeln, seien Sie wachsam und nutzen Sie während der Fahrt die Sprachsteuerung
+102441	Neuberechnung aufgrund von Verkehrsstörung
+102462	bis zum Kreisverkehr folgen
+102463	Ausfahrt nehmen
+102464	weiter
+102500	null
+102501	eins
+102502	zwei
+102503	drei
+102504	vier
+102505	fünf
+102506	sechs
+102507	sieben
+102508	acht
+102509	neun
+102510	zehn
+102511	elf
+102512	zwölf
+102513	dreizehn
+102514	vierzehn
+102515	fünfzehn
+102516	sechzehn
+102517	siebzehn
+102518	achtzehn
+102519	neunzehn
+102520	zwanzig
+102521	dreißig
+102522	vierzig
+102523	fünfzig
+102524	sechzig
+102525	siebzig
+102526	achtzig
+102527	neunzig
+102528	hundert
+102529	zwei-hundert
+102530	drei-hundert
+102531	vier-hundert
+102532	fünf-hundert
+102533	sechs-hundert
+102534	sieben-hundert
+102535	acht-hundert
+102536	neun-hundert
+102537	tausend
+102538	zwei-tausend
+102539	drei-tausend
+102540	vier-tausend
+102541	fünf-tausend
+102542	sechs-tausend
+102543	sieben-tausend
+102544	acht-tausend
+102545	neun-tausend
+102546	null
+102547	eins
+102548	zwei
+102549	drei
+102550	vier
+102551	fünf
+102552	sechs
+102553	sieben
+102554	acht
+102555	neun
+102556	zehn
+102557	elf
+102558	zwölf
+102559	dreizehn
+102560	vierzehn
+102561	fünfzehn
+102562	sechzehn
+102563	siebzehn
+102564	achtzehn
+102565	neunzehn
+102566	zwanzig
+102567	dreißig
+102568	vierzig
+102569	fünfzig
+102570	sechzig
+102571	siebzig
+102572	achtzig
+102573	neunzig
+102574	hundert
+102575	zwei-hundert
+102576	drei-hundert
+102577	vier-hundert
+102578	fünf-hundert
+102579	sechs-hundert
+102580	sieben-hundert
+102581	acht-hundert
+102582	neun-hundert
+102583	tausend
+102584	zwei-tausend
+102585	drei-tausend
+102586	vier-tausend
+102587	fünf-tausend
+102588	sechs-tausend
+102589	sieben-tausend
+102590	acht-tausend
+102591	neun-tausend
+102592	ein
+102593	und
+102594	für
+102596	bei
+102597	auf das
+102598	auf den
+102599	auf die
+102600	in das
+102601	in den
+102602	in die
+102603	in die Straße
+102604	dem
+102605	der Straße

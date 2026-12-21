@@ -1,0 +1,37 @@
+[separators]
+/:.: :\:-:'
+[directionals]
+NORTHEAST:NE:N E
+NORTHWEST:NW:N W
+SOUTHEAST:SE:S E
+SOUTHWEST:SW:S W
+EAST:E
+WEST:W
+NORTH:N
+SOUTH:S
+[highways]
+US
+I
+CR
+CA
+FM
+HWY
+HIGHWAY
+RT
+RTE
+ROUTE
+TC
+AB
+BC
+MB
+NB
+NL
+NF
+NS
+NT
+NU
+ON
+PE
+QC
+SK
+YT

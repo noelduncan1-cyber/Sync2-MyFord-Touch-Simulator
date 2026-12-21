@@ -1,0 +1,16 @@
+[separators]
+/:.: :\:-:' 
+[directionals]
+NORTHEAST:NE:N E
+NORTHWEST:NW:N W
+SOUTHEAST:SE:S E
+SOUTHWEST:SW:S W
+EAST:E
+WEST:W
+NORTH:N
+SOUTH:S
+[highways]
+A
+D
+E
+N

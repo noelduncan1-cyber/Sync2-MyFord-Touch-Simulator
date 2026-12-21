@@ -1,0 +1,1055 @@
+<?xml version="1.0"?>
+<RCMS version="1.0">
+
+    <RouteStyle Dataset="TeleAtlas" Country="US" StyleName="FASTEST" Version="0001"    StyleValue="0" Descript="">
+
+        <!-- Following lines are used by engine -->
+        <Promote>
+            <Level0 MinValue="20" MaxValue="70" />
+            <Level1 MinValue="30" MaxValue="70" />
+            <Level2 MinValue="30" MaxValue="70" />
+            <Level3 MinValue="30" MaxValue="70" />
+            <Level4 MinValue="30" MaxValue="70" />
+
+            <!-- Different distance route class have different max promoting level .Unit is meter -->
+            <MaxDistLevel0 Value="5000" />
+            <MaxDistLevel1 Value="50000" />
+            <MaxDistLevel2 Value="300000" />
+            <MaxDistLevel3 Value="2000000" />
+        </Promote>
+        <Heuristic>
+            <!-- 100(%) is equivalent to the usual A* algorithm. Greater value means more accelerated exploration-->
+            <FactorPercent Value="105" />
+
+            <PriorityDelta Value="0" />
+
+        <!-- Estimate speed used by heuristic function. Unit is m/s  -->
+        <HeuristicSpeed Value="22"/>
+
+            <!-- Different priority have different heuristic factor -->
+            <PriorityFactor0 Value="0" />
+            <PriorityFactor1 Value="0" />
+            <PriorityFactor2 Value="0" />
+            <PriorityFactor3 Value="0" />
+            <PriorityFactor4 Value="0" />
+
+
+            <!-- Different speed category has different speed. It is a factor -->
+            <SpeedFactor0 Value="0" />
+            <SpeedFactor1 Value="0" />
+            <SpeedFactor2 Value="0" />
+            <SpeedFactor3 Value="0" />
+            <SpeedFactor4 Value="0" />
+        </Heuristic>
+
+    <!-- Turn cost module, It will be read by txt order, unit is second -->
+    <TurnCost>
+        <TurnCost0 Value="2"/>
+        <TurnCost1 Value="4"/>
+        <TurnCost2 Value="5"/>
+        <TurnCost3 Value="8"/>
+        <TurnCost4 Value="9"/>
+        <TurnCost5 Value="10"/>
+        <TurnCost6 Value="15"/>
+        <TurnCost7 Value="25"/>
+        <TurnCost8 Value="35"/>
+        <TurnCost9 Value="34"/>
+        <TurnCost10 Value="25"/>
+        <TurnCost11 Value="23"/>
+        <TurnCost12 Value="22"/>
+        <TurnCost13 Value="20"/>
+        <TurnCost14 Value="15"/>
+        <TurnCost15 Value="5"/>
+    </TurnCost>
+    <RouteMethod Value="1024"/>
+
+        <!-- Following lines are used by call back function -->
+        <!-- Use different Heuristic speed when direct distance is different.Unit of DistLessThan is Km, unit of SpeedValue is m/s  -->
+        <DistHeuristic>
+            <DistHeuristic0 DistLessThan="1000" SpeedValue="35" />
+            <DistHeuristic0 DistLessThan="2000" SpeedValue="30" />
+            <DistHeuristic0 DistLessThan="3000" SpeedValue="25" />
+        </DistHeuristic>
+
+    <ExtraCost>
+        <ExitHighWay Value="5"/>
+    </ExtraCost>
+
+    <!-- Following lines are used by call back function -->
+    <CostTrans>
+       	<AverageSpeed Value="9.690580284" />  						
+    </CostTrans>
+    <RoadUsage>
+        <!-- Determin which road type is navigable. Default all roads are navigable -->
+        <RoadUsage0 RoadType="*" SubType="*" Navigable= "true"/>
+        <RoadUsage1 RoadType="8" SubType="*" Navigable= "false"/>
+        <RoadUsage2 RoadType="9" SubType="*" Navigable= "false"/>        
+        <RoadUsage3 RoadType="E" SubType="*" Navigable="false"/>
+    </RoadUsage>
+
+<RoadCost>
+      <!-- Determin speed value by road type and speed category, unit of SpeedValue is m/s -->
+      <!-- BEGIN Computer generated RCM, Fri Aug 28 22:41:37 CST 2009 -->
+      <!-- normal -->
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="0" Priority="*" SpeedValue="36.11111" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="1" Priority="*" SpeedValue="31.94444" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="2" Priority="*" SpeedValue="27.77778" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="3" Priority="*" SpeedValue="25.00000" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="4" Priority="*" SpeedValue="22.22222" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="5" Priority="*" SpeedValue="19.44444" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="6" Priority="*" SpeedValue="16.66667" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="7" Priority="*" SpeedValue="15.27778" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="8" Priority="*" SpeedValue="13.88889" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="9" Priority="*" SpeedValue="12.50000" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="A" Priority="*" SpeedValue="11.11111" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="B" Priority="*" SpeedValue= "9.72222" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="C" Priority="*" SpeedValue= "8.33333" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="D" Priority="*" SpeedValue= "5.55556" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="E" Priority="*" SpeedValue= "2.77778" />
+      <RoadCost RoadType="*" SubType="*" SpeedCategory="F" Priority="*" SpeedValue= "1.38889" />
+
+      <!-- special Total 774 cases covered -->
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="1" Priority="5" SpeedValue="35.43889" /><!-- 32, per:0.33849%, cnt:113804 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="1" Priority="4" SpeedValue="35.05833" /><!-- 32, per:0.03415%, cnt:11480 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="1" Priority="3" SpeedValue="34.87778" /><!-- 32, per:0.00239%, cnt:804 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="1" Priority="2" SpeedValue="34.69722" /><!-- 32, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="1" Priority="5" SpeedValue="35.23889" /><!-- 32, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="1" Priority="3" SpeedValue="34.87778" /><!-- 32, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="1" Priority="5" SpeedValue="32.54444" /><!-- 32, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="1" Priority="4" SpeedValue="31.54444" /><!-- 32, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="1" Priority="5" SpeedValue="35.23889" /><!-- 32, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="1" Priority="5" SpeedValue="35.23889" /><!-- 32, per:0.00051%, cnt:172 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="1" Priority="4" SpeedValue="35.05833" /><!-- 32, per:0.00006%, cnt:21 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="1" Priority="3" SpeedValue="34.87778" /><!-- 32, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="2" Priority="5" SpeedValue="34.40556" /><!-- 28, per:0.45916%, cnt:154374 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="2" Priority="4" SpeedValue="34.22500" /><!-- 28, per:0.19127%, cnt:64306 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="2" Priority="3" SpeedValue="34.04444" /><!-- 28, per:0.01308%, cnt:4399 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="2" Priority="2" SpeedValue="33.86389" /><!-- 28, per:0.00033%, cnt:111 -->   
+      <RoadCost RoadType="0" SubType="3" SpeedCategory="2" Priority="4" SpeedValue="34.22500" /><!-- 28, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="3" SpeedCategory="2" Priority="3" SpeedValue="34.04444" /><!-- 28, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="2" Priority="5" SpeedValue="34.40556" /><!-- 28, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="2" Priority="4" SpeedValue="34.22500" /><!-- 28, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="2" Priority="3" SpeedValue="34.04444" /><!-- 28, per:0.00010%, cnt:34 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="2" Priority="2" SpeedValue="33.86389" /><!-- 28, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="2" Priority="5" SpeedValue="32.54444" /><!-- 28, per:0.00009%, cnt:31 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="2" Priority="4" SpeedValue="31.54444" /><!-- 28, per:0.00007%, cnt:25 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="2" Priority="3" SpeedValue="27.37778" /><!-- 28, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="2" Priority="5" SpeedValue="34.40556" /><!-- 28, per:0.00024%, cnt:81 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="2" Priority="4" SpeedValue="34.22500" /><!-- 28, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="2" Priority="3" SpeedValue="34.04444" /><!-- 28, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="2" Priority="5" SpeedValue="34.40556" /><!-- 28, per:0.00140%, cnt:472 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="2" Priority="4" SpeedValue="34.22500" /><!-- 28, per:0.00049%, cnt:166 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="2" Priority="3" SpeedValue="34.04444" /><!-- 28, per:0.00005%, cnt:16 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="3" Priority="5" SpeedValue="33.85000" /><!-- 25, per:0.14732%, cnt:49530 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="3" Priority="4" SpeedValue="33.66944" /><!-- 25, per:0.11271%, cnt:37893 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="3" Priority="3" SpeedValue="33.38889" /><!-- 25, per:0.01120%, cnt:3767 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="3" Priority="2" SpeedValue="33.10833" /><!-- 25, per:0.00054%, cnt:183 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="3" Priority="1" SpeedValue="32.92778" /><!-- 25, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="3" Priority="5" SpeedValue="33.85000" /><!-- 25, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="3" Priority="4" SpeedValue="33.66944" /><!-- 25, per:0.00009%, cnt:30 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="3" Priority="3" SpeedValue="33.28889" /><!-- 25, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="3" Priority="2" SpeedValue="33.10833" /><!-- 25, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="3" Priority="5" SpeedValue="31.54444" /><!-- 25, per:0.00008%, cnt:27 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="3" Priority="4" SpeedValue="31.54444" /><!-- 25, per:0.00012%, cnt:39 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="3" Priority="3" SpeedValue="29.37778" /><!-- 25, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="3" Priority="5" SpeedValue="31.85000" /><!-- 25, per:0.00032%, cnt:107 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="3" Priority="4" SpeedValue="31.66944" /><!-- 25, per:0.00010%, cnt:35 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="3" Priority="3" SpeedValue="31.48889" /><!-- 25, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="3" Priority="5" SpeedValue="31.85000" /><!-- 25, per:0.00103%, cnt:347 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="3" Priority="4" SpeedValue="31.66944" /><!-- 25, per:0.00056%, cnt:189 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="3" Priority="3" SpeedValue="31.48889" /><!-- 25, per:0.00012%, cnt:40 -->   
+      <RoadCost RoadType="0" SubType="1" SpeedCategory="4" Priority="4" SpeedValue="33.11389" /><!-- 22, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="4" Priority="5" SpeedValue="33.29444" /><!-- 22, per:0.03256%, cnt:10947 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="4" Priority="4" SpeedValue="33.11389" /><!-- 22, per:0.04235%, cnt:14238 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="4" Priority="3" SpeedValue="32.93333" /><!-- 22, per:0.00748%, cnt:2516 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="4" Priority="2" SpeedValue="32.75278" /><!-- 22, per:0.00037%, cnt:123 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="4" Priority="1" SpeedValue="32.57222" /><!-- 22, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="0" SubType="3" SpeedCategory="4" Priority="4" SpeedValue="33.11389" /><!-- 22, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="3" SpeedCategory="4" Priority="3" SpeedValue="32.93333" /><!-- 22, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="4" Priority="5" SpeedValue="33.29444" /><!-- 22, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="4" Priority="4" SpeedValue="33.11389" /><!-- 22, per:0.00013%, cnt:43 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="4" Priority="3" SpeedValue="32.93333" /><!-- 22, per:0.00005%, cnt:16 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="4" Priority="2" SpeedValue="32.75278" /><!-- 22, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="4" Priority="5" SpeedValue="31.54444" /><!-- 22, per:0.00010%, cnt:35 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="4" Priority="4" SpeedValue="30.54444" /><!-- 22, per:0.00018%, cnt:61 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="4" Priority="3" SpeedValue="27.37778" /><!-- 22, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="4" Priority="5" SpeedValue="33.29444" /><!-- 22, per:0.00046%, cnt:156 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="4" Priority="4" SpeedValue="33.11389" /><!-- 22, per:0.00041%, cnt:139 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="4" Priority="3" SpeedValue="32.93333" /><!-- 22, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="4" Priority="5" SpeedValue="33.29444" /><!-- 22, per:0.00070%, cnt:234 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="4" Priority="4" SpeedValue="33.11389" /><!-- 22, per:0.00053%, cnt:178 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="4" Priority="3" SpeedValue="32.93333" /><!-- 22, per:0.00005%, cnt:18 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="5" Priority="5" SpeedValue="32.73889" /><!-- 19, per:0.00383%, cnt:1289 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="5" Priority="4" SpeedValue="32.55833" /><!-- 19, per:0.00712%, cnt:2395 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="5" Priority="3" SpeedValue="32.37778" /><!-- 19, per:0.00142%, cnt:479 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="5" Priority="2" SpeedValue="32.19722" /><!-- 19, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="5" Priority="1" SpeedValue="32.01667" /><!-- 19, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="3" SpeedCategory="5" Priority="3" SpeedValue="32.37778" /><!-- 19, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="5" Priority="5" SpeedValue="32.73889" /><!-- 19, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="5" Priority="4" SpeedValue="32.55833" /><!-- 19, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="5" Priority="3" SpeedValue="32.37778" /><!-- 19, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="5" Priority="5" SpeedValue="31.54444" /><!-- 19, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="5" Priority="4" SpeedValue="27.37778" /><!-- 19, per:0.00007%, cnt:23 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="5" Priority="3" SpeedValue="27.37778" /><!-- 19, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="5" Priority="5" SpeedValue="32.73889" /><!-- 19, per:0.00007%, cnt:23 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="5" Priority="4" SpeedValue="32.55833" /><!-- 19, per:0.00030%, cnt:101 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="5" Priority="3" SpeedValue="32.37778" /><!-- 19, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="5" Priority="5" SpeedValue="32.73889" /><!-- 19, per:0.00016%, cnt:55 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="5" Priority="4" SpeedValue="32.55833" /><!-- 19, per:0.00012%, cnt:39 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="6" Priority="5" SpeedValue="32.18333" /><!-- 17, per:0.00134%, cnt:452 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="6" Priority="4" SpeedValue="32.00278" /><!-- 17, per:0.00338%, cnt:1136 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="6" Priority="3" SpeedValue="31.82222" /><!-- 17, per:0.00165%, cnt:554 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="6" Priority="2" SpeedValue="31.64167" /><!-- 17, per:0.00008%, cnt:26 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="6" Priority="5" SpeedValue="32.18333" /><!-- 17, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="6" Priority="4" SpeedValue="32.00278" /><!-- 17, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="6" Priority="3" SpeedValue="31.82222" /><!-- 17, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="6" Priority="5" SpeedValue="31.54444" /><!-- 17, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="6" Priority="4" SpeedValue="27.37778" /><!-- 17, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="6" Priority="3" SpeedValue="27.37778" /><!-- 17, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="6" Priority="5" SpeedValue="32.18333" /><!-- 17, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="6" Priority="4" SpeedValue="32.00278" /><!-- 17, per:0.00025%, cnt:84 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="6" Priority="5" SpeedValue="32.18333" /><!-- 17, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="6" Priority="4" SpeedValue="32.00278" /><!-- 17, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="6" Priority="3" SpeedValue="31.82222" /><!-- 17, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="7" Priority="4" SpeedValue="27.37778" /><!-- 15, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="7" Priority="3" SpeedValue="27.37778" /><!-- 15, per:0.00004%, cnt:14 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="8" Priority="5" SpeedValue="31.62778" /><!-- 14, per:0.00065%, cnt:220 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="8" Priority="4" SpeedValue="31.44722" /><!-- 14, per:0.00106%, cnt:355 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="8" Priority="3" SpeedValue="31.26667" /><!-- 14, per:0.00063%, cnt:212 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="8" Priority="2" SpeedValue="31.08611" /><!-- 14, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="0" SubType="3" SpeedCategory="8" Priority="3" SpeedValue="31.26667" /><!-- 14, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="8" Priority="4" SpeedValue="31.44722" /><!-- 14, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="8" Priority="3" SpeedValue="31.26667" /><!-- 14, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="8" Priority="5" SpeedValue="31.54444" /><!-- 14, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="8" Priority="4" SpeedValue="27.37778" /><!-- 14, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="8" Priority="3" SpeedValue="25.75385" /><!-- 14, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="8" Priority="4" SpeedValue="31.44722" /><!-- 14, per:0.00008%, cnt:26 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="8" Priority="4" SpeedValue="31.44722" /><!-- 14, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="8" Priority="3" SpeedValue="31.26667" /><!-- 14, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="9" Priority="3" SpeedValue="24.75385" /><!-- 13, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="A" Priority="5" SpeedValue="31.07222" /><!-- 11, per:0.00014%, cnt:48 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="A" Priority="4" SpeedValue="30.89167" /><!-- 11, per:0.00046%, cnt:154 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="A" Priority="3" SpeedValue="30.71111" /><!-- 11, per:0.00010%, cnt:32 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="A" Priority="2" SpeedValue="30.53056" /><!-- 11, per:0.00017%, cnt:56 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="A" Priority="3" SpeedValue="30.71111" /><!-- 11, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="4" SpeedCategory="A" Priority="2" SpeedValue="30.53056" /><!-- 11, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="5" SpeedCategory="A" Priority="4" SpeedValue="27.37778" /><!-- 11, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="B" SpeedCategory="A" Priority="4" SpeedValue="30.89167" /><!-- 11, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="A" Priority="3" SpeedValue="30.71111" /><!-- 11, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="B" Priority="5" SpeedValue="30.79444" /><!-- 10, per:0.00011%, cnt:37 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="B" Priority="4" SpeedValue="30.61389" /><!-- 10, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="C" Priority="5" SpeedValue="30.51667" /><!-- 8, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="C" Priority="4" SpeedValue="30.33611" /><!-- 8, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="0" SubType="C" SpeedCategory="C" Priority="4" SpeedValue="30.43611" /><!-- 8, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="D" Priority="5" SpeedValue="29.96111" /><!-- 6, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="D" Priority="4" SpeedValue="29.78056" /><!-- 6, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="E" Priority="5" SpeedValue="29.40556" /><!-- 3, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="0" SubType="2" SpeedCategory="E" Priority="4" SpeedValue="29.22500" /><!-- 3, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="1" Priority="5" SpeedValue="31.87778" /><!-- 32, per:0.00420%, cnt:1413 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="1" Priority="4" SpeedValue="31.54444" /><!-- 32, per:0.08082%, cnt:27172 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="1" Priority="3" SpeedValue="31.14444" /><!-- 32, per:0.00384%, cnt:1291 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="1" Priority="2" SpeedValue="30.64444" /><!-- 32, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="1" Priority="1" SpeedValue="30.14444" /><!-- 32, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="1" Priority="5" SpeedValue="31.87778" /><!-- 32, per:0.01365%, cnt:4589 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="1" Priority="4" SpeedValue="31.54444" /><!-- 32, per:0.05689%, cnt:19128 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="1" Priority="3" SpeedValue="31.14444" /><!-- 32, per:0.00037%, cnt:125 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="1" Priority="4" SpeedValue="31.54444" /><!-- 32, per:0.00027%, cnt:90 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="1" Priority="3" SpeedValue="31.14444" /><!-- 32, per:0.00030%, cnt:101 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="1" Priority="2" SpeedValue="30.64444" /><!-- 32, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="1" Priority="1" SpeedValue="30.14444" /><!-- 32, per:0.00014%, cnt:47 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="1" Priority="5" SpeedValue="31.87778" /><!-- 32, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="1" Priority="4" SpeedValue="31.54444" /><!-- 32, per:0.00065%, cnt:219 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="1" Priority="3" SpeedValue="31.14444" /><!-- 32, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="1" Priority="5" SpeedValue="31.54444" /><!-- 32, per:0.00026%, cnt:89 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="1" Priority="4" SpeedValue="31.14444" /><!-- 32, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="1" Priority="3" SpeedValue="30.64444" /><!-- 32, per:0.00008%, cnt:26 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="1" Priority="2" SpeedValue="30.14444" /><!-- 32, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="2" SubType="C" SpeedCategory="1" Priority="5" SpeedValue="31.87778" /><!-- 32, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="2" SubType="C" SpeedCategory="1" Priority="4" SpeedValue="31.54444" /><!-- 32, per:0.00005%, cnt:18 -->   
+      <RoadCost RoadType="2" SubType="0" SpeedCategory="2" Priority="4" SpeedValue="29.73194" /><!-- 28, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="2" Priority="5" SpeedValue="30.62778" /><!-- 28, per:0.00254%, cnt:853 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="2" Priority="4" SpeedValue="29.73194" /><!-- 28, per:0.20333%, cnt:68363 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="2" Priority="3" SpeedValue="28.83611" /><!-- 28, per:0.01074%, cnt:3611 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="2" Priority="2" SpeedValue="27.94028" /><!-- 28, per:0.00015%, cnt:49 -->   
+      <RoadCost RoadType="2" SubType="1" SpeedCategory="2" Priority="1" SpeedValue="27.37778" /><!-- 28, per:0.00012%, cnt:40 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="2" Priority="5" SpeedValue="30.62778" /><!-- 28, per:0.01965%, cnt:6606 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="2" Priority="4" SpeedValue="29.73194" /><!-- 28, per:0.24346%, cnt:81853 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="2" Priority="3" SpeedValue="28.83611" /><!-- 28, per:0.00519%, cnt:1744 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="2" Priority="2" SpeedValue="27.94028" /><!-- 28, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="2" SubType="2" SpeedCategory="2" Priority="1" SpeedValue="27.37778" /><!-- 28, per:0.00005%, cnt:16 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="2" Priority="5" SpeedValue="30.62778" /><!-- 28, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="2" Priority="4" SpeedValue="29.73194" /><!-- 28, per:0.00129%, cnt:433 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="2" Priority="3" SpeedValue="28.83611" /><!-- 28, per:0.00112%, cnt:376 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="2" Priority="2" SpeedValue="27.94028" /><!-- 28, per:0.00056%, cnt:188 -->   
+      <RoadCost RoadType="2" SubType="3" SpeedCategory="2" Priority="1" SpeedValue="27.37778" /><!-- 28, per:0.00216%, cnt:726 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="2" Priority="5" SpeedValue="30.62778" /><!-- 28, per:0.00014%, cnt:48 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="2" Priority="4" SpeedValue="29.73194" /><!-- 28, per:0.00386%, cnt:1297 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="2" Priority="3" SpeedValue="28.83611" /><!-- 28, per:0.00028%, cnt:94 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="2" Priority="2" SpeedValue="27.94028" /><!-- 28, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="2" SubType="4" SpeedCategory="2" Priority="1" SpeedValue="27.37778" /><!-- 28, per:0.00004%, cnt:13 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="2" Priority="5" SpeedValue="31.54444" /><!-- 28, per:0.00332%, cnt:1116 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="2" Priority="4" SpeedValue="29.37778" /><!-- 28, per:0.00152%, cnt:510 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="2" Priority="3" SpeedValue="28.37778" /><!-- 28, per:0.00028%, cnt:95 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="2" Priority="2" SpeedValue="27.37778" /><!-- 28, per:0.00005%, cnt:18 -->   
+      <RoadCost RoadType="2" SubType="B" SpeedCategory="2" Priority="4" SpeedValue="29.73194" /><!-- 28, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="2" SubType="C" SpeedCategory="2" Priority="5" SpeedValue="30.62778" /><!-- 28, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="2" SubType="C" SpeedCategory="2" Priority="4" SpeedValue="29.73194" /><!-- 28, per:0.00035%, cnt:119 -->   
+      <RoadCost RoadType="2" SubType="C" SpeedCategory="2" Priority="3" SpeedValue="28.83611" /><!-- 28, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="3" Priority="5" SpeedValue="31.54444" /><!-- 25, per:0.00064%, cnt:214 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="3" Priority="4" SpeedValue="27.37778" /><!-- 25, per:0.00052%, cnt:176 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="3" Priority="3" SpeedValue="25.98462" /><!-- 25, per:0.00021%, cnt:72 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="3" Priority="2" SpeedValue="24.75385" /><!-- 25, per:0.00004%, cnt:13 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="3" Priority="1" SpeedValue="24.75385" /><!-- 25, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="4" Priority="5" SpeedValue="31.54444" /><!-- 22, per:0.00023%, cnt:77 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="4" Priority="4" SpeedValue="27.37778" /><!-- 22, per:0.00007%, cnt:23 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="4" Priority="3" SpeedValue="25.98462" /><!-- 22, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="5" Priority="5" SpeedValue="27.37778" /><!-- 19, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="5" Priority="4" SpeedValue="26.37778" /><!-- 19, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="5" Priority="3" SpeedValue="24.75385" /><!-- 19, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="5" Priority="1" SpeedValue="24.00000" /><!-- 19, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="6" Priority="4" SpeedValue="27.37778" /><!-- 17, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="6" Priority="3" SpeedValue="24.75385" /><!-- 17, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="6" Priority="1" SpeedValue="24.60000" /><!-- 17, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="7" Priority="4" SpeedValue="25.98462" /><!-- 15, per:0.00006%, cnt:21 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="7" Priority="3" SpeedValue="24.75385" /><!-- 15, per:0.00009%, cnt:31 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="7" Priority="2" SpeedValue="24.75385" /><!-- 15, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="2" SubType="5" SpeedCategory="7" Priority="1" SpeedValue="24.60000" /><!-- 15, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="1" Priority="5" SpeedValue="32.04444" /><!-- 32, per:0.00161%, cnt:540 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="1" Priority="4" SpeedValue="31.94444" /><!-- 32, per:0.00048%, cnt:162 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="1" Priority="3" SpeedValue="31.54444" /><!-- 32, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="1" Priority="2" SpeedValue="31.04444" /><!-- 32, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="2" Priority="5" SpeedValue="29.77778" /><!-- 28, per:0.00682%, cnt:2294 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="2" Priority="4" SpeedValue="28.77778" /><!-- 28, per:0.00560%, cnt:1884 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="2" Priority="3" SpeedValue="28.27778" /><!-- 28, per:0.00035%, cnt:116 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="2" Priority="2" SpeedValue="27.77778" /><!-- 28, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="2" Priority="1" SpeedValue="27.77778" /><!-- 28, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="3" Priority="5" SpeedValue="28.57639" /><!-- 25, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="3" Priority="4" SpeedValue="27.39583" /><!-- 25, per:0.00036%, cnt:121 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="3" Priority="3" SpeedValue="26.61528" /><!-- 25, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="3" Priority="2" SpeedValue="25.03472" /><!-- 25, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="3" Priority="5" SpeedValue="28.57639" /><!-- 25, per:0.01135%, cnt:3816 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="3" Priority="4" SpeedValue="27.39583" /><!-- 25, per:0.67204%, cnt:225949 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="3" Priority="3" SpeedValue="26.61528" /><!-- 25, per:0.03757%, cnt:12630 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="3" Priority="2" SpeedValue="25.03472" /><!-- 25, per:0.00742%, cnt:2495 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="3" Priority="1" SpeedValue="25.00000" /><!-- 25, per:0.00452%, cnt:1519 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="3" Priority="5" SpeedValue="28.57639" /><!-- 25, per:0.01375%, cnt:4623 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="3" Priority="4" SpeedValue="27.39583" /><!-- 25, per:0.38273%, cnt:128679 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="3" Priority="3" SpeedValue="26.61528" /><!-- 25, per:0.01936%, cnt:6509 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="3" Priority="2" SpeedValue="25.03472" /><!-- 25, per:0.00060%, cnt:203 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="3" Priority="1" SpeedValue="25.00000" /><!-- 25, per:0.00047%, cnt:159 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="3" Priority="5" SpeedValue="28.57639" /><!-- 25, per:0.00122%, cnt:410 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="3" Priority="4" SpeedValue="27.39583" /><!-- 25, per:0.00619%, cnt:2082 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="3" Priority="3" SpeedValue="26.61528" /><!-- 25, per:0.00338%, cnt:1138 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="3" Priority="2" SpeedValue="25.03472" /><!-- 25, per:0.00178%, cnt:600 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="3" Priority="1" SpeedValue="25.00000" /><!-- 25, per:0.00529%, cnt:1778 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="3" Priority="5" SpeedValue="28.57639" /><!-- 25, per:0.00042%, cnt:142 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="3" Priority="4" SpeedValue="27.39583" /><!-- 25, per:0.01787%, cnt:6007 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="3" Priority="3" SpeedValue="26.61528" /><!-- 25, per:0.00214%, cnt:719 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="3" Priority="2" SpeedValue="25.03472" /><!-- 25, per:0.00025%, cnt:83 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="3" Priority="1" SpeedValue="25.00000" /><!-- 25, per:0.00024%, cnt:81 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="3" Priority="5" SpeedValue="28.00000" /><!-- 25, per:0.01822%, cnt:6126 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="3" Priority="4" SpeedValue="27.00000" /><!-- 25, per:0.01247%, cnt:4194 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="3" Priority="3" SpeedValue="26.00000" /><!-- 25, per:0.00179%, cnt:601 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="3" Priority="2" SpeedValue="25.00000" /><!-- 25, per:0.00019%, cnt:65 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="3" Priority="1" SpeedValue="24.50000" /><!-- 25, per:0.00004%, cnt:14 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="3" Priority="4" SpeedValue="27.00000" /><!-- 25, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="3" Priority="3" SpeedValue="26.00000" /><!-- 25, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="3" Priority="5" SpeedValue="28.00000" /><!-- 25, per:0.00005%, cnt:18 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="3" Priority="4" SpeedValue="27.00000" /><!-- 25, per:0.00100%, cnt:335 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="3" Priority="3" SpeedValue="26.00000" /><!-- 25, per:0.00006%, cnt:21 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="3" Priority="1" SpeedValue="25.00000" /><!-- 25, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="4" Priority="5" SpeedValue="27.02083" /><!-- 22, per:0.00004%, cnt:13 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="4" Priority="4" SpeedValue="26.84028" /><!-- 22, per:0.00068%, cnt:227 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="4" Priority="3" SpeedValue="26.45972" /><!-- 22, per:0.00016%, cnt:55 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="4" Priority="5" SpeedValue="27.02083" /><!-- 22, per:0.00562%, cnt:1890 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="4" Priority="4" SpeedValue="26.84028" /><!-- 22, per:0.46326%, cnt:155753 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="4" Priority="3" SpeedValue="26.45972" /><!-- 22, per:0.10488%, cnt:35263 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="4" Priority="2" SpeedValue="24.47917" /><!-- 22, per:0.01599%, cnt:5375 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="4" Priority="1" SpeedValue="23.29861" /><!-- 22, per:0.01093%, cnt:3675 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="4" Priority="5" SpeedValue="27.02083" /><!-- 22, per:0.01160%, cnt:3899 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="4" Priority="4" SpeedValue="26.84028" /><!-- 22, per:0.51252%, cnt:172315 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="4" Priority="3" SpeedValue="26.55972" /><!-- 22, per:0.14654%, cnt:49270 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="4" Priority="2" SpeedValue="24.47917" /><!-- 22, per:0.00629%, cnt:2115 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="4" Priority="1" SpeedValue="23.29861" /><!-- 22, per:0.00172%, cnt:577 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="4" Priority="5" SpeedValue="27.02083" /><!-- 22, per:0.00210%, cnt:705 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="4" Priority="4" SpeedValue="26.84028" /><!-- 22, per:0.05340%, cnt:17953 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="4" Priority="3" SpeedValue="26.45972" /><!-- 22, per:0.00858%, cnt:2884 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="4" Priority="2" SpeedValue="24.47917" /><!-- 22, per:0.00318%, cnt:1068 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="4" Priority="1" SpeedValue="23.29861" /><!-- 22, per:0.00681%, cnt:2288 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="4" Priority="5" SpeedValue="27.02083" /><!-- 22, per:0.00065%, cnt:217 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="4" Priority="4" SpeedValue="26.84028" /><!-- 22, per:0.04080%, cnt:13718 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="4" Priority="3" SpeedValue="26.55972" /><!-- 22, per:0.01879%, cnt:6316 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="4" Priority="2" SpeedValue="24.47917" /><!-- 22, per:0.00153%, cnt:513 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="4" Priority="1" SpeedValue="23.29861" /><!-- 22, per:0.00130%, cnt:438 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="4" Priority="5" SpeedValue="26.50000" /><!-- 22, per:0.00918%, cnt:3085 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="4" Priority="4" SpeedValue="26.30342" /><!-- 22, per:0.03102%, cnt:10429 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="4" Priority="3" SpeedValue="25.22222" /><!-- 22, per:0.00307%, cnt:1031 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="4" Priority="2" SpeedValue="24.22222" /><!-- 22, per:0.00058%, cnt:194 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="4" Priority="1" SpeedValue="23.22222" /><!-- 22, per:0.00026%, cnt:86 -->   
+      <RoadCost RoadType="3" SubType="6" SpeedCategory="4" Priority="1" SpeedValue="23.29861" /><!-- 22, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="4" Priority="4" SpeedValue="26.84028" /><!-- 22, per:0.00007%, cnt:23 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="4" Priority="3" SpeedValue="26.45972" /><!-- 22, per:0.00010%, cnt:34 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="4" Priority="5" SpeedValue="27.02083" /><!-- 22, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="4" Priority="4" SpeedValue="26.84028" /><!-- 22, per:0.00110%, cnt:370 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="4" Priority="3" SpeedValue="26.45972" /><!-- 22, per:0.00027%, cnt:91 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="4" Priority="2" SpeedValue="24.47917" /><!-- 22, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="4" Priority="1" SpeedValue="23.29861" /><!-- 22, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="5" Priority="4" SpeedValue="26.10000" /><!-- 19, per:0.00007%, cnt:25 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="5" Priority="3" SpeedValue="24.30417" /><!-- 19, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="5" Priority="2" SpeedValue="23.92361" /><!-- 19, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="5" Priority="5" SpeedValue="26.20000" /><!-- 19, per:0.00167%, cnt:560 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="5" Priority="4" SpeedValue="26.00000" /><!-- 19, per:0.13726%, cnt:46149 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="5" Priority="3" SpeedValue="24.10417" /><!-- 19, per:0.06798%, cnt:22857 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="5" Priority="2" SpeedValue="23.92361" /><!-- 19, per:0.01258%, cnt:4228 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="5" Priority="1" SpeedValue="22.74306" /><!-- 19, per:0.00300%, cnt:1008 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="5" Priority="5" SpeedValue="26.26528" /><!-- 19, per:0.00252%, cnt:847 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="5" Priority="4" SpeedValue="26.00000" /><!-- 19, per:0.12658%, cnt:42559 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="5" Priority="3" SpeedValue="24.10417" /><!-- 19, per:0.08960%, cnt:30124 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="5" Priority="2" SpeedValue="23.92361" /><!-- 19, per:0.00627%, cnt:2109 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="5" Priority="1" SpeedValue="22.74306" /><!-- 19, per:0.00140%, cnt:470 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="5" Priority="5" SpeedValue="26.26528" /><!-- 19, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="5" Priority="4" SpeedValue="26.00000" /><!-- 19, per:0.00280%, cnt:943 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="5" Priority="3" SpeedValue="24.10417" /><!-- 19, per:0.00286%, cnt:962 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="5" Priority="2" SpeedValue="23.92361" /><!-- 19, per:0.00100%, cnt:336 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="5" Priority="1" SpeedValue="22.74306" /><!-- 19, per:0.00175%, cnt:587 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="5" Priority="5" SpeedValue="26.26528" /><!-- 19, per:0.00015%, cnt:49 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="5" Priority="4" SpeedValue="26.00000" /><!-- 19, per:0.01187%, cnt:3991 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="5" Priority="3" SpeedValue="24.10417" /><!-- 19, per:0.01110%, cnt:3731 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="5" Priority="2" SpeedValue="23.92361" /><!-- 19, per:0.00153%, cnt:513 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="5" Priority="1" SpeedValue="22.74306" /><!-- 19, per:0.00038%, cnt:128 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="5" Priority="5" SpeedValue="25.00000" /><!-- 19, per:0.00148%, cnt:496 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="5" Priority="4" SpeedValue="23.25000" /><!-- 19, per:0.00890%, cnt:2991 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="5" Priority="3" SpeedValue="21.70000" /><!-- 19, per:0.00254%, cnt:854 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="5" Priority="2" SpeedValue="21.00000" /><!-- 19, per:0.00034%, cnt:113 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="5" Priority="1" SpeedValue="20.00000" /><!-- 19, per:0.00021%, cnt:72 -->   
+      <RoadCost RoadType="3" SubType="6" SpeedCategory="5" Priority="1" SpeedValue="22.74306" /><!-- 19, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="5" Priority="4" SpeedValue="25.10000" /><!-- 19, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="5" Priority="3" SpeedValue="24.10417" /><!-- 19, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="5" Priority="4" SpeedValue="25.10000" /><!-- 19, per:0.00035%, cnt:119 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="5" Priority="3" SpeedValue="24.10417" /><!-- 19, per:0.00009%, cnt:30 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="5" Priority="2" SpeedValue="23.92361" /><!-- 19, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="5" Priority="1" SpeedValue="22.74306" /><!-- 19, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="6" Priority="4" SpeedValue="25.00000" /><!-- 17, per:0.00268%, cnt:900 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="6" Priority="3" SpeedValue="24.24861" /><!-- 17, per:0.00380%, cnt:1279 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="6" Priority="2" SpeedValue="23.36806" /><!-- 17, per:0.00003%, cnt:11 -->   
+      <RoadCost RoadType="3" SubType="0" SpeedCategory="6" Priority="1" SpeedValue="22.18750" /><!-- 17, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="6" Priority="5" SpeedValue="25.20972" /><!-- 17, per:0.00574%, cnt:1931 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="6" Priority="4" SpeedValue="25.00000" /><!-- 17, per:0.33665%, cnt:113187 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="6" Priority="3" SpeedValue="24.24861" /><!-- 17, per:1.12358%, cnt:377762 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="6" Priority="2" SpeedValue="23.36806" /><!-- 17, per:0.05486%, cnt:18446 -->   
+      <RoadCost RoadType="3" SubType="1" SpeedCategory="6" Priority="1" SpeedValue="22.18750" /><!-- 17, per:0.00999%, cnt:3358 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="6" Priority="5" SpeedValue="25.20972" /><!-- 17, per:0.00540%, cnt:1816 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="6" Priority="4" SpeedValue="25.00000" /><!-- 17, per:0.21858%, cnt:73490 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="6" Priority="3" SpeedValue="24.24861" /><!-- 17, per:0.45789%, cnt:153947 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="6" Priority="2" SpeedValue="23.36806" /><!-- 17, per:0.01548%, cnt:5206 -->   
+      <RoadCost RoadType="3" SubType="2" SpeedCategory="6" Priority="1" SpeedValue="22.18750" /><!-- 17, per:0.00174%, cnt:586 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="6" Priority="5" SpeedValue="25.20972" /><!-- 17, per:0.00073%, cnt:246 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="6" Priority="4" SpeedValue="25.00000" /><!-- 17, per:0.05157%, cnt:17337 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="6" Priority="3" SpeedValue="24.24861" /><!-- 17, per:0.03704%, cnt:12454 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="6" Priority="2" SpeedValue="23.36806" /><!-- 17, per:0.00194%, cnt:652 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="6" Priority="1" SpeedValue="22.18750" /><!-- 17, per:0.00270%, cnt:907 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="6" Priority="5" SpeedValue="25.20972" /><!-- 17, per:0.00054%, cnt:182 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="6" Priority="4" SpeedValue="25.00000" /><!-- 17, per:0.03152%, cnt:10596 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="6" Priority="3" SpeedValue="24.24861" /><!-- 17, per:0.06529%, cnt:21950 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="6" Priority="2" SpeedValue="23.36806" /><!-- 17, per:0.00380%, cnt:1277 -->   
+      <RoadCost RoadType="3" SubType="4" SpeedCategory="6" Priority="1" SpeedValue="22.18750" /><!-- 17, per:0.00140%, cnt:471 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="6" Priority="5" SpeedValue="24.00684" /><!-- 17, per:0.00146%, cnt:491 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="6" Priority="4" SpeedValue="22.50000" /><!-- 17, per:0.05370%, cnt:18055 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="6" Priority="3" SpeedValue="21.00000" /><!-- 17, per:0.00619%, cnt:2080 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="6" Priority="2" SpeedValue="20.00000" /><!-- 17, per:0.00047%, cnt:158 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="6" Priority="1" SpeedValue="18.00000" /><!-- 17, per:0.00063%, cnt:211 -->   
+      <RoadCost RoadType="3" SubType="6" SpeedCategory="6" Priority="1" SpeedValue="22.18750" /><!-- 17, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="6" Priority="4" SpeedValue="25.00000" /><!-- 17, per:0.00012%, cnt:41 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="6" Priority="3" SpeedValue="24.24861" /><!-- 17, per:0.00015%, cnt:50 -->   
+      <RoadCost RoadType="3" SubType="B" SpeedCategory="6" Priority="2" SpeedValue="23.36806" /><!-- 17, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="6" Priority="5" SpeedValue="25.20972" /><!-- 17, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="6" Priority="4" SpeedValue="25.00000" /><!-- 17, per:0.00050%, cnt:167 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="6" Priority="3" SpeedValue="24.24861" /><!-- 17, per:0.00201%, cnt:677 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="6" Priority="2" SpeedValue="23.36806" /><!-- 17, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="3" SubType="C" SpeedCategory="6" Priority="1" SpeedValue="22.18750" /><!-- 17, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="7" Priority="5" SpeedValue="25.63194" /><!-- 15, per:0.00006%, cnt:21 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="7" Priority="4" SpeedValue="24.00000" /><!-- 15, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="3" SubType="3" SpeedCategory="7" Priority="3" SpeedValue="23.27083" /><!-- 15, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="7" Priority="5" SpeedValue="23.30342" /><!-- 15, per:0.00044%, cnt:149 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="7" Priority="4" SpeedValue="21.45299" /><!-- 15, per:0.02117%, cnt:7117 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="7" Priority="3" SpeedValue="20.44444" /><!-- 15, per:0.00627%, cnt:2109 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="7" Priority="2" SpeedValue="16.66667" /><!-- 15, per:0.00037%, cnt:124 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="7" Priority="1" SpeedValue="15.37778" /><!-- 15, per:0.00040%, cnt:133 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="8" Priority="5" SpeedValue="22.30342" /><!-- 14, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="8" Priority="4" SpeedValue="20.45299" /><!-- 14, per:0.00007%, cnt:25 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="8" Priority="3" SpeedValue="18.67735" /><!-- 14, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="9" Priority="4" SpeedValue="20.82906" /><!-- 13, per:0.00007%, cnt:25 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="9" Priority="3" SpeedValue="18.67735" /><!-- 13, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="9" Priority="1" SpeedValue="15.50000" /><!-- 13, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="A" Priority="4" SpeedValue="19.60256" /><!-- 11, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="A" Priority="2" SpeedValue="14.97650" /><!-- 11, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="B" Priority="5" SpeedValue="21.52350" /><!-- 10, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="B" Priority="4" SpeedValue="19.60256" /><!-- 10, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="B" Priority="2" SpeedValue="13.17308" /><!-- 10, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="C" Priority="3" SpeedValue="15.94444" /><!-- 8, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="E" Priority="5" SpeedValue="19.60256" /><!-- 3, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="3" SubType="5" SpeedCategory="E" Priority="4" SpeedValue="17.75214" /><!-- 3, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="1" Priority="5" SpeedValue="31.94444" /><!-- 32, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="1" Priority="4" SpeedValue="31.54444" /><!-- 32, per:0.00010%, cnt:34 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="1" Priority="3" SpeedValue="32.94444" /><!-- 32, per:0.00006%, cnt:20 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="2" Priority="5" SpeedValue="28.77778" /><!-- 28, per:0.00013%, cnt:45 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="2" Priority="4" SpeedValue="28.27778" /><!-- 28, per:0.00098%, cnt:329 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="2" Priority="3" SpeedValue="27.77778" /><!-- 28, per:0.00053%, cnt:178 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="2" Priority="2" SpeedValue="27.07778" /><!-- 28, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="3" Priority="5" SpeedValue="26.00000" /><!-- 25, per:0.00013%, cnt:45 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="3" Priority="4" SpeedValue="25.50000" /><!-- 25, per:0.00236%, cnt:792 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="3" Priority="3" SpeedValue="25.00000" /><!-- 25, per:0.00133%, cnt:448 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="3" Priority="2" SpeedValue="24.50000" /><!-- 25, per:0.00004%, cnt:13 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="3" Priority="1" SpeedValue="24.00000" /><!-- 25, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="4" Priority="3" SpeedValue="22.52222" /><!-- 22, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="4" Priority="4" SpeedValue="24.19444" /><!-- 22, per:0.00045%, cnt:152 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="4" Priority="3" SpeedValue="22.52222" /><!-- 22, per:0.00367%, cnt:1235 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="4" Priority="2" SpeedValue="22.32222" /><!-- 22, per:0.00068%, cnt:230 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00017%, cnt:56 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="4" Priority="3" SpeedValue="22.52222" /><!-- 22, per:0.00197%, cnt:662 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="4" Priority="2" SpeedValue="22.22222" /><!-- 22, per:0.00014%, cnt:47 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="4" Priority="3" SpeedValue="22.52222" /><!-- 22, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="4" Priority="4" SpeedValue="24.19444" /><!-- 22, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="4" Priority="3" SpeedValue="22.52222" /><!-- 22, per:0.00057%, cnt:193 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="4" Priority="2" SpeedValue="22.32222" /><!-- 22, per:0.00005%, cnt:18 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="4" Priority="5" SpeedValue="23.60684" /><!-- 22, per:0.00009%, cnt:30 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="4" Priority="4" SpeedValue="23.00000" /><!-- 22, per:0.00429%, cnt:1444 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="4" Priority="3" SpeedValue="22.42222" /><!-- 22, per:0.00427%, cnt:1435 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="4" Priority="2" SpeedValue="22.32222" /><!-- 22, per:0.00027%, cnt:91 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="4" Priority="3" SpeedValue="22.22222" /><!-- 22, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="5" Priority="5" SpeedValue="22.70342" /><!-- 19, per:0.00006%, cnt:21 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="5" Priority="4" SpeedValue="21.45299" /><!-- 19, per:0.00170%, cnt:573 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="5" Priority="3" SpeedValue="20.24444" /><!-- 19, per:0.00229%, cnt:771 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="5" Priority="2" SpeedValue="19.74444" /><!-- 19, per:0.00005%, cnt:16 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="5" Priority="1" SpeedValue="19.44444" /><!-- 19, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="6" Priority="5" SpeedValue="22.30342" /><!-- 17, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="6" Priority="4" SpeedValue="21.05299" /><!-- 17, per:0.00483%, cnt:1623 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="6" Priority="3" SpeedValue="18.67735" /><!-- 17, per:0.01437%, cnt:4832 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="6" Priority="2" SpeedValue="17.06667" /><!-- 17, per:0.00019%, cnt:63 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="6" Priority="1" SpeedValue="16.66667" /><!-- 17, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="8" Priority="4" SpeedValue="20.27778" /><!-- 14, per:0.00048%, cnt:160 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="8" Priority="3" SpeedValue="18.20000" /><!-- 14, per:0.01120%, cnt:3767 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="8" Priority="2" SpeedValue="16.44444" /><!-- 14, per:0.00074%, cnt:249 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="8" Priority="1" SpeedValue="14.52778" /><!-- 14, per:0.00005%, cnt:16 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="8" Priority="5" SpeedValue="22.19444" /><!-- 14, per:0.00171%, cnt:574 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="8" Priority="4" SpeedValue="20.27778" /><!-- 14, per:0.14298%, cnt:48073 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="8" Priority="3" SpeedValue="19.20000" /><!-- 14, per:3.33836%, cnt:1122396 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="8" Priority="2" SpeedValue="16.44444" /><!-- 14, per:0.38259%, cnt:128630 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="8" Priority="1" SpeedValue="14.52778" /><!-- 14, per:0.04055%, cnt:13633 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="8" Priority="5" SpeedValue="22.19444" /><!-- 14, per:0.00149%, cnt:500 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="8" Priority="4" SpeedValue="20.27778" /><!-- 14, per:0.06887%, cnt:23156 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="8" Priority="3" SpeedValue="18.20000" /><!-- 14, per:1.15263%, cnt:387528 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="8" Priority="2" SpeedValue="16.44444" /><!-- 14, per:0.06530%, cnt:21953 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="8" Priority="1" SpeedValue="14.52778" /><!-- 14, per:0.00645%, cnt:2169 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="8" Priority="5" SpeedValue="22.19444" /><!-- 14, per:0.00008%, cnt:27 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="8" Priority="4" SpeedValue="20.27778" /><!-- 14, per:0.00960%, cnt:3226 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="8" Priority="3" SpeedValue="18.20000" /><!-- 14, per:0.10421%, cnt:35035 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="8" Priority="2" SpeedValue="16.44444" /><!-- 14, per:0.00466%, cnt:1568 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="8" Priority="1" SpeedValue="14.52778" /><!-- 14, per:0.00187%, cnt:629 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="8" Priority="5" SpeedValue="22.19444" /><!-- 14, per:0.00015%, cnt:51 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="8" Priority="4" SpeedValue="20.27778" /><!-- 14, per:0.01255%, cnt:4218 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="8" Priority="3" SpeedValue="19.20000" /><!-- 14, per:0.23435%, cnt:78790 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="8" Priority="2" SpeedValue="16.44444" /><!-- 14, per:0.01850%, cnt:6219 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="8" Priority="1" SpeedValue="14.52778" /><!-- 14, per:0.00425%, cnt:1428 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="8" Priority="5" SpeedValue="22.22222" /><!-- 14, per:0.00015%, cnt:49 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="8" Priority="4" SpeedValue="19.60256" /><!-- 14, per:0.00229%, cnt:770 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="8" Priority="3" SpeedValue="17.75214" /><!-- 14, per:0.00305%, cnt:1026 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="8" Priority="2" SpeedValue="14.13675" /><!-- 14, per:0.00049%, cnt:165 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="8" Priority="1" SpeedValue="14.00000" /><!-- 14, per:0.00030%, cnt:100 -->   
+      <RoadCost RoadType="4" SubType="6" SpeedCategory="8" Priority="1" SpeedValue="14.00000" /><!-- 14, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="8" Priority="4" SpeedValue="20.27778" /><!-- 14, per:0.00008%, cnt:28 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="8" Priority="3" SpeedValue="19.20000" /><!-- 14, per:0.00050%, cnt:169 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="8" Priority="2" SpeedValue="16.44444" /><!-- 14, per:0.00004%, cnt:13 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="8" Priority="1" SpeedValue="14.52778" /><!-- 14, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="8" Priority="5" SpeedValue="22.19444" /><!-- 14, per:0.00002%, cnt:8 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="8" Priority="4" SpeedValue="20.27778" /><!-- 14, per:0.00027%, cnt:91 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="8" Priority="3" SpeedValue="19.20000" /><!-- 14, per:0.00222%, cnt:745 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="8" Priority="2" SpeedValue="16.44444" /><!-- 14, per:0.00021%, cnt:71 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="8" Priority="1" SpeedValue="14.52778" /><!-- 14, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="9" Priority="5" SpeedValue="21.50000" /><!-- 13, per:0.00004%, cnt:13 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="9" Priority="4" SpeedValue="19.62500" /><!-- 13, per:0.00044%, cnt:147 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="9" Priority="3" SpeedValue="17.75000" /><!-- 13, per:0.00013%, cnt:44 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="9" Priority="2" SpeedValue="15.87500" /><!-- 13, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="9" Priority="1" SpeedValue="14.00000" /><!-- 13, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="9" Priority="5" SpeedValue="21.50000" /><!-- 13, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="9" Priority="3" SpeedValue="17.75000" /><!-- 13, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="9" Priority="1" SpeedValue="14.00000" /><!-- 13, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="9" Priority="5" SpeedValue="21.45299" /><!-- 13, per:0.00006%, cnt:20 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="9" Priority="4" SpeedValue="19.44444" /><!-- 13, per:0.00092%, cnt:308 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="9" Priority="3" SpeedValue="16.82692" /><!-- 13, per:0.00554%, cnt:1861 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="9" Priority="2" SpeedValue="14.05128" /><!-- 13, per:0.00019%, cnt:64 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="9" Priority="1" SpeedValue="12.50000" /><!-- 13, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="A" Priority="4" SpeedValue="18.97222" /><!-- 11, per:0.00057%, cnt:190 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="A" Priority="3" SpeedValue="17.13889" /><!-- 11, per:0.00127%, cnt:426 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="A" Priority="2" SpeedValue="15.30556" /><!-- 11, per:0.01269%, cnt:4267 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.00048%, cnt:162 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="A" Priority="5" SpeedValue="20.80556" /><!-- 11, per:0.00086%, cnt:289 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="A" Priority="4" SpeedValue="18.97222" /><!-- 11, per:0.07509%, cnt:25246 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="A" Priority="3" SpeedValue="17.13889" /><!-- 11, per:0.37713%, cnt:126795 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="A" Priority="2" SpeedValue="15.90556" /><!-- 11, per:5.02550%, cnt:1689630 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.09885%, cnt:33235 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="A" Priority="5" SpeedValue="20.80556" /><!-- 11, per:0.00053%, cnt:177 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="A" Priority="4" SpeedValue="18.97222" /><!-- 11, per:0.01698%, cnt:5709 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="A" Priority="3" SpeedValue="17.13889" /><!-- 11, per:0.06501%, cnt:21857 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="A" Priority="2" SpeedValue="15.30556" /><!-- 11, per:0.57914%, cnt:194715 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.01551%, cnt:5215 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="A" Priority="5" SpeedValue="20.80556" /><!-- 11, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="A" Priority="4" SpeedValue="18.97222" /><!-- 11, per:0.00419%, cnt:1408 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="A" Priority="3" SpeedValue="17.13889" /><!-- 11, per:0.00751%, cnt:2524 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="A" Priority="2" SpeedValue="15.30556" /><!-- 11, per:0.04733%, cnt:15913 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.00201%, cnt:675 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="A" Priority="5" SpeedValue="20.80556" /><!-- 11, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="A" Priority="4" SpeedValue="18.97222" /><!-- 11, per:0.00431%, cnt:1448 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="A" Priority="3" SpeedValue="17.13889" /><!-- 11, per:0.01807%, cnt:6074 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="A" Priority="2" SpeedValue="15.30556" /><!-- 11, per:0.21598%, cnt:72614 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.00724%, cnt:2433 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="A" Priority="5" SpeedValue="21.45299" /><!-- 11, per:0.00059%, cnt:199 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="A" Priority="4" SpeedValue="18.67735" /><!-- 11, per:0.03546%, cnt:11923 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="A" Priority="3" SpeedValue="16.66667" /><!-- 11, per:0.06972%, cnt:23442 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="A" Priority="2" SpeedValue="12.20940" /><!-- 11, per:0.00173%, cnt:582 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="A" Priority="1" SpeedValue="11.11111" /><!-- 11, per:0.00073%, cnt:246 -->   
+      <RoadCost RoadType="4" SubType="6" SpeedCategory="A" Priority="2" SpeedValue="15.30556" /><!-- 11, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="4" SubType="6" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="A" Priority="4" SpeedValue="18.97222" /><!-- 11, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="A" Priority="3" SpeedValue="17.13889" /><!-- 11, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="A" Priority="2" SpeedValue="15.30556" /><!-- 11, per:0.00022%, cnt:73 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="A" Priority="5" SpeedValue="20.80556" /><!-- 11, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="A" Priority="4" SpeedValue="18.97222" /><!-- 11, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="A" Priority="3" SpeedValue="17.13889" /><!-- 11, per:0.00021%, cnt:71 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="A" Priority="2" SpeedValue="15.30556" /><!-- 11, per:0.00115%, cnt:385 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="A" Priority="1" SpeedValue="13.47222" /><!-- 11, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="B" Priority="4" SpeedValue="18.31944" /><!-- 10, per:0.00015%, cnt:52 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="B" Priority="3" SpeedValue="16.52778" /><!-- 10, per:0.00019%, cnt:63 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="B" Priority="2" SpeedValue="14.73611" /><!-- 10, per:0.00014%, cnt:47 -->   
+      <RoadCost RoadType="4" SubType="0" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.06763%, cnt:22737 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="B" Priority="5" SpeedValue="20.11111" /><!-- 10, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="B" Priority="4" SpeedValue="18.31944" /><!-- 10, per:0.00415%, cnt:1395 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="B" Priority="3" SpeedValue="16.52778" /><!-- 10, per:0.01188%, cnt:3994 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="B" Priority="2" SpeedValue="14.73611" /><!-- 10, per:0.03096%, cnt:10410 -->   
+      <RoadCost RoadType="4" SubType="1" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:43.94876%, cnt:14776076 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="B" Priority="5" SpeedValue="20.11111" /><!-- 10, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="B" Priority="4" SpeedValue="18.31944" /><!-- 10, per:0.00094%, cnt:317 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="B" Priority="3" SpeedValue="16.52778" /><!-- 10, per:0.00292%, cnt:983 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="B" Priority="2" SpeedValue="14.73611" /><!-- 10, per:0.00250%, cnt:841 -->   
+      <RoadCost RoadType="4" SubType="2" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.82847%, cnt:278542 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="B" Priority="5" SpeedValue="20.11111" /><!-- 10, per:0.00024%, cnt:81 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="B" Priority="4" SpeedValue="18.31944" /><!-- 10, per:0.00367%, cnt:1233 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="B" Priority="3" SpeedValue="16.52778" /><!-- 10, per:0.00307%, cnt:1032 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="B" Priority="2" SpeedValue="14.73611" /><!-- 10, per:0.00182%, cnt:612 -->   
+      <RoadCost RoadType="4" SubType="3" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.09345%, cnt:31419 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="B" Priority="5" SpeedValue="20.11111" /><!-- 10, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="B" Priority="4" SpeedValue="18.31944" /><!-- 10, per:0.00099%, cnt:333 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="B" Priority="3" SpeedValue="16.52778" /><!-- 10, per:0.00395%, cnt:1328 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="B" Priority="2" SpeedValue="14.73611" /><!-- 10, per:0.00431%, cnt:1450 -->   
+      <RoadCost RoadType="4" SubType="4" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.87678%, cnt:294783 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="B" Priority="5" SpeedValue="19.72222" /><!-- 10, per:0.00040%, cnt:135 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="B" Priority="4" SpeedValue="17.83333" /><!-- 10, per:0.02829%, cnt:9513 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="B" Priority="3" SpeedValue="15.00000" /><!-- 10, per:0.22822%, cnt:76730 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="B" Priority="2" SpeedValue="11.24573" /><!-- 10, per:0.00832%, cnt:2797 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="B" Priority="1" SpeedValue= "9.72222" /><!-- 10, per:0.00136%, cnt:458 -->  
+      <RoadCost RoadType="4" SubType="6" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.00409%, cnt:1374 -->   
+      <RoadCost RoadType="4" SubType="7" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="B" Priority="4" SpeedValue="18.31944" /><!-- 10, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="B" Priority="3" SpeedValue="16.52778" /><!-- 10, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="4" SubType="B" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.00017%, cnt:58 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="B" Priority="4" SpeedValue="18.31944" /><!-- 10, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="B" Priority="2" SpeedValue="14.73611" /><!-- 10, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="4" SubType="C" SpeedCategory="B" Priority="1" SpeedValue="12.94444" /><!-- 10, per:0.00178%, cnt:598 -->   
+      <RoadCost RoadType="4" SubType="5" SpeedCategory="E" Priority="3" SpeedValue="12.20940" /><!-- 3, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="4" Priority="4" SpeedValue="25.38889" /><!-- 22, per:0.00012%, cnt:41 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="4" Priority="3" SpeedValue="22.22222" /><!-- 22, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="5" Priority="4" SpeedValue="23.22222" /><!-- 19, per:0.00014%, cnt:47 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="5" Priority="3" SpeedValue="20.22222" /><!-- 19, per:0.00026%, cnt:87 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="5" Priority="1" SpeedValue="19.44444" /><!-- 19, per:0.00005%, cnt:18 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="6" Priority="4" SpeedValue="21.05556" /><!-- 17, per:0.00010%, cnt:35 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="6" Priority="3" SpeedValue="18.30556" /><!-- 17, per:0.00059%, cnt:200 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="6" Priority="2" SpeedValue="16.66667" /><!-- 17, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="6" Priority="1" SpeedValue="16.66667" /><!-- 17, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="8" Priority="4" SpeedValue="18.88889" /><!-- 14, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="8" Priority="3" SpeedValue="16.38889" /><!-- 14, per:0.00062%, cnt:209 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="8" Priority="2" SpeedValue="14.72222" /><!-- 14, per:0.00093%, cnt:311 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="8" Priority="1" SpeedValue="13.88889" /><!-- 14, per:0.00124%, cnt:418 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="A" Priority="4" SpeedValue="16.72222" /><!-- 11, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="A" Priority="3" SpeedValue="14.47222" /><!-- 11, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="A" Priority="2" SpeedValue="12.97222" /><!-- 11, per:0.00103%, cnt:347 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="A" Priority="1" SpeedValue="11.11111" /><!-- 11, per:0.00051%, cnt:171 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="B" Priority="3" SpeedValue="13.51389" /><!-- 10, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="B" Priority="2" SpeedValue="12.09722" /><!-- 10, per:0.00006%, cnt:20 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="B" Priority="1" SpeedValue= "9.97222" /><!-- 10, per:0.04187%, cnt:14078 -->  
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="C" Priority="3" SpeedValue="12.55556" /><!-- 8, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="C" Priority="2" SpeedValue="11.22222" /><!-- 8, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="5" SubType="6" SpeedCategory="C" Priority="1" SpeedValue= "9.22222" /><!-- 8, per:0.01049%, cnt:3528 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="1" Priority="5" SpeedValue="31.94444" /><!-- 32, per:0.00288%, cnt:968 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="1" Priority="4" SpeedValue="31.94444" /><!-- 32, per:0.00002%, cnt:6 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="2" Priority="5" SpeedValue="28.77778" /><!-- 28, per:0.00123%, cnt:415 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="2" Priority="4" SpeedValue="28.77778" /><!-- 28, per:0.00013%, cnt:45 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="2" Priority="3" SpeedValue="27.77778" /><!-- 28, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="2" Priority="2" SpeedValue="27.77778" /><!-- 28, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="3" Priority="5" SpeedValue="25.00000" /><!-- 25, per:0.00016%, cnt:53 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="3" Priority="4" SpeedValue="25.00000" /><!-- 25, per:0.00022%, cnt:75 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="3" Priority="3" SpeedValue="25.00000" /><!-- 25, per:0.00006%, cnt:20 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="3" Priority="2" SpeedValue="25.00000" /><!-- 25, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="3" Priority="1" SpeedValue="25.00000" /><!-- 25, per:0.00004%, cnt:14 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="4" Priority="5" SpeedValue="23.30342" /><!-- 22, per:0.00008%, cnt:27 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="4" Priority="4" SpeedValue="22.22222" /><!-- 22, per:0.00042%, cnt:140 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="4" Priority="3" SpeedValue="22.22222" /><!-- 22, per:0.00018%, cnt:61 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="4" Priority="2" SpeedValue="22.22222" /><!-- 22, per:0.00017%, cnt:56 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="5" Priority="5" SpeedValue="22.22222" /><!-- 19, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="5" Priority="4" SpeedValue="19.72222" /><!-- 19, per:0.00010%, cnt:32 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="5" Priority="3" SpeedValue="20.44444" /><!-- 19, per:0.00004%, cnt:14 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="5" Priority="2" SpeedValue="20.44444" /><!-- 19, per:0.00011%, cnt:36 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="5" Priority="1" SpeedValue="19.44444" /><!-- 19, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="6" Priority="5" SpeedValue="22.21795" /><!-- 17, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="6" Priority="4" SpeedValue="19.60256" /><!-- 17, per:0.00022%, cnt:74 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="6" Priority="3" SpeedValue="16.82692" /><!-- 17, per:0.00039%, cnt:132 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="6" Priority="2" SpeedValue="16.66667" /><!-- 17, per:0.00013%, cnt:43 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="6" Priority="1" SpeedValue="16.66667" /><!-- 17, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="8" Priority="5" SpeedValue="20.82906" /><!-- 14, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="A" Priority="2" SpeedValue="11.11111" /><!-- 11, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="6" SubType="0" SpeedCategory="C" Priority="4" SpeedValue="13.88028" /><!-- 8, per:0.00005%, cnt:16 -->   
+      <RoadCost RoadType="6" SubType="0" SpeedCategory="C" Priority="3" SpeedValue="12.87667" /><!-- 8, per:0.00006%, cnt:21 -->   
+      <RoadCost RoadType="6" SubType="0" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="6" SubType="0" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.01580%, cnt:5313 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="C" Priority="5" SpeedValue="14.88389" /><!-- 8, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="C" Priority="4" SpeedValue="13.88028" /><!-- 8, per:0.00034%, cnt:113 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="C" Priority="3" SpeedValue="12.87667" /><!-- 8, per:0.00055%, cnt:186 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00145%, cnt:486 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:30.05083%, cnt:10103434 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="C" Priority="5" SpeedValue="14.88389" /><!-- 8, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="C" Priority="4" SpeedValue="13.88028" /><!-- 8, per:0.00012%, cnt:41 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="C" Priority="3" SpeedValue="12.87667" /><!-- 8, per:0.00023%, cnt:77 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00013%, cnt:44 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.16099%, cnt:54126 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="C" Priority="5" SpeedValue="14.88389" /><!-- 8, per:0.00008%, cnt:26 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="C" Priority="4" SpeedValue="13.88028" /><!-- 8, per:0.00300%, cnt:1009 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="C" Priority="3" SpeedValue="12.87667" /><!-- 8, per:0.01416%, cnt:4760 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00094%, cnt:316 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.04409%, cnt:14822 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="C" Priority="5" SpeedValue="14.88389" /><!-- 8, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="C" Priority="4" SpeedValue="13.88028" /><!-- 8, per:0.00123%, cnt:413 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="C" Priority="3" SpeedValue="12.87667" /><!-- 8, per:0.00412%, cnt:1385 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00239%, cnt:802 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.19716%, cnt:66287 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="C" Priority="5" SpeedValue="18.67735" /><!-- 8, per:0.00024%, cnt:81 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="C" Priority="4" SpeedValue="15.90171" /><!-- 8, per:0.01225%, cnt:4119 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="C" Priority="3" SpeedValue="12.16667" /><!-- 8, per:0.01920%, cnt:6456 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="C" Priority="2" SpeedValue= "9.38889" /><!-- 8, per:0.08575%, cnt:28829 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="C" Priority="1" SpeedValue= "8.33333" /><!-- 8, per:0.01490%, cnt:5008 -->  
+      <RoadCost RoadType="6" SubType="6" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="6" SubType="6" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.19391%, cnt:65194 -->   
+      <RoadCost RoadType="6" SubType="7" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.19117%, cnt:64272 -->   
+      <RoadCost RoadType="6" SubType="B" SpeedCategory="C" Priority="3" SpeedValue="12.87667" /><!-- 8, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="6" SubType="B" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.00009%, cnt:29 -->   
+      <RoadCost RoadType="6" SubType="C" SpeedCategory="C" Priority="4" SpeedValue="13.88028" /><!-- 8, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="6" SubType="C" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="6" SubType="C" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.00104%, cnt:351 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="D" Priority="4" SpeedValue="12.33861" /><!-- 6, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="D" Priority="3" SpeedValue="11.43222" /><!-- 6, per:0.00055%, cnt:186 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="D" Priority="2" SpeedValue="10.52583" /><!-- 6, per:0.00076%, cnt:254 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="D" Priority="1" SpeedValue= "9.61944" /><!-- 6, per:0.00021%, cnt:69 -->  
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="D" Priority="5" SpeedValue="13.24500" /><!-- 6, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="D" Priority="4" SpeedValue="12.33861" /><!-- 6, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="D" Priority="3" SpeedValue="11.43222" /><!-- 6, per:0.00021%, cnt:72 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="D" Priority="5" SpeedValue="13.24500" /><!-- 6, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="D" Priority="4" SpeedValue="12.33861" /><!-- 6, per:0.00119%, cnt:401 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="D" Priority="3" SpeedValue="11.43222" /><!-- 6, per:0.06066%, cnt:20393 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="D" Priority="2" SpeedValue="10.52583" /><!-- 6, per:0.00501%, cnt:1685 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="D" Priority="1" SpeedValue= "9.61944" /><!-- 6, per:0.00080%, cnt:269 -->  
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="D" Priority="4" SpeedValue="12.33861" /><!-- 6, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="D" Priority="3" SpeedValue="11.43222" /><!-- 6, per:0.00052%, cnt:175 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="D" Priority="2" SpeedValue="10.52583" /><!-- 6, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="D" Priority="1" SpeedValue= "9.61944" /><!-- 6, per:0.00014%, cnt:47 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="D" Priority="5" SpeedValue="17.83333" /><!-- 6, per:0.00001%, cnt:5 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="D" Priority="4" SpeedValue="14.97650" /><!-- 6, per:0.00063%, cnt:213 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="D" Priority="3" SpeedValue="11.24573" /><!-- 6, per:0.00161%, cnt:540 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="D" Priority="2" SpeedValue= "8.35470" /><!-- 6, per:0.00107%, cnt:359 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="D" Priority="1" SpeedValue= "5.55556" /><!-- 6, per:0.06439%, cnt:21647 -->  
+      <RoadCost RoadType="6" SubType="6" SpeedCategory="D" Priority="1" SpeedValue= "9.61944" /><!-- 6, per:0.00001%, cnt:2 -->  
+      <RoadCost RoadType="6" SubType="7" SpeedCategory="D" Priority="1" SpeedValue= "9.61944" /><!-- 6, per:0.00000%, cnt:1 -->  
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="E" Priority="4" SpeedValue="10.79694" /><!-- 3, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="E" Priority="3" SpeedValue= "9.98778" /><!-- 3, per:0.00001%, cnt:3 -->  
+      <RoadCost RoadType="6" SubType="1" SpeedCategory="E" Priority="1" SpeedValue= "8.36944" /><!-- 3, per:0.00009%, cnt:29 -->  
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="E" Priority="5" SpeedValue="11.60611" /><!-- 3, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="E" Priority="4" SpeedValue="10.79694" /><!-- 3, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="6" SubType="2" SpeedCategory="E" Priority="1" SpeedValue= "8.36944" /><!-- 3, per:0.00001%, cnt:2 -->  
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="E" Priority="5" SpeedValue="11.60611" /><!-- 3, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="E" Priority="4" SpeedValue="10.79694" /><!-- 3, per:0.00021%, cnt:72 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="E" Priority="3" SpeedValue= "9.98778" /><!-- 3, per:0.00486%, cnt:1634 -->  
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="E" Priority="2" SpeedValue= "9.17861" /><!-- 3, per:0.06395%, cnt:21500 -->  
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="E" Priority="1" SpeedValue= "8.36944" /><!-- 3, per:0.00244%, cnt:822 -->  
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="E" Priority="4" SpeedValue="10.79694" /><!-- 3, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="E" Priority="3" SpeedValue= "9.98778" /><!-- 3, per:0.00006%, cnt:19 -->  
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="E" Priority="2" SpeedValue= "9.17861" /><!-- 3, per:0.00047%, cnt:158 -->  
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="E" Priority="1" SpeedValue= "8.36944" /><!-- 3, per:0.00002%, cnt:6 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="E" Priority="5" SpeedValue="16.82692" /><!-- 3, per:0.00006%, cnt:19 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="E" Priority="4" SpeedValue="14.05556" /><!-- 3, per:0.00014%, cnt:48 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="E" Priority="3" SpeedValue="10.28205" /><!-- 3, per:0.00007%, cnt:22 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="E" Priority="2" SpeedValue= "8.35470" /><!-- 3, per:0.00001%, cnt:2 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="E" Priority="1" SpeedValue= "4.46581" /><!-- 3, per:0.00001%, cnt:4 -->  
+      <RoadCost RoadType="6" SubType="6" SpeedCategory="E" Priority="1" SpeedValue= "8.36944" /><!-- 3, per:0.00001%, cnt:4 -->  
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="F" Priority="5" SpeedValue="10.78667" /><!-- 1, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="F" Priority="4" SpeedValue="10.02611" /><!-- 1, per:0.00009%, cnt:30 -->   
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="F" Priority="3" SpeedValue= "9.26556" /><!-- 1, per:0.00080%, cnt:269 -->  
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="F" Priority="2" SpeedValue= "8.50500" /><!-- 1, per:0.00090%, cnt:304 -->  
+      <RoadCost RoadType="6" SubType="3" SpeedCategory="F" Priority="1" SpeedValue= "7.74444" /><!-- 1, per:0.14535%, cnt:48868 -->  
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="F" Priority="4" SpeedValue="10.02611" /><!-- 1, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="F" Priority="3" SpeedValue= "9.26556" /><!-- 1, per:0.00001%, cnt:4 -->  
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="F" Priority="2" SpeedValue= "8.50500" /><!-- 1, per:0.00002%, cnt:8 -->  
+      <RoadCost RoadType="6" SubType="4" SpeedCategory="F" Priority="1" SpeedValue= "7.74444" /><!-- 1, per:0.00090%, cnt:304 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="F" Priority="4" SpeedValue="13.11111" /><!-- 1, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="F" Priority="3" SpeedValue="10.27778" /><!-- 1, per:0.00005%, cnt:17 -->   
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="F" Priority="2" SpeedValue= "6.42735" /><!-- 1, per:0.00004%, cnt:15 -->  
+      <RoadCost RoadType="6" SubType="5" SpeedCategory="F" Priority="1" SpeedValue= "3.48291" /><!-- 1, per:0.00391%, cnt:1316 -->  
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="2" Priority="1" SpeedValue="27.77778" /><!-- 28, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="3" Priority="2" SpeedValue="25.00000" /><!-- 25, per:0.00021%, cnt:70 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="3" Priority="1" SpeedValue="25.00000" /><!-- 25, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="3" Priority="4" SpeedValue="25.00000" /><!-- 25, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="4" Priority="2" SpeedValue="22.22222" /><!-- 22, per:0.00003%, cnt:10 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00007%, cnt:23 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="4" Priority="1" SpeedValue="22.22222" /><!-- 22, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="5" Priority="1" SpeedValue="19.44444" /><!-- 19, per:0.00001%, cnt:4 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="6" Priority="1" SpeedValue="16.66667" /><!-- 17, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="6" Priority="2" SpeedValue="16.66667" /><!-- 17, per:0.00004%, cnt:12 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="6" Priority="1" SpeedValue="16.66667" /><!-- 17, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="6" Priority="1" SpeedValue="16.66667" /><!-- 17, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="6" Priority="2" SpeedValue="16.66667" /><!-- 17, per:0.00001%, cnt:2 -->   
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="6" Priority="1" SpeedValue="16.66667" /><!-- 17, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="8" Priority="2" SpeedValue="14.56750" /><!-- 14, per:0.00046%, cnt:153 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="8" Priority="1" SpeedValue="13.88889" /><!-- 14, per:0.00033%, cnt:112 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="8" Priority="2" SpeedValue="14.56750" /><!-- 14, per:0.00037%, cnt:124 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="8" Priority="1" SpeedValue="13.88889" /><!-- 14, per:0.00026%, cnt:89 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="8" Priority="2" SpeedValue="14.56750" /><!-- 14, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="8" Priority="1" SpeedValue="13.88889" /><!-- 14, per:0.00002%, cnt:7 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="8" Priority="2" SpeedValue="14.56750" /><!-- 14, per:0.00007%, cnt:23 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="8" Priority="1" SpeedValue="13.88889" /><!-- 14, per:0.00003%, cnt:9 -->   
+      <RoadCost RoadType="7" SubType="0" SpeedCategory="A" Priority="2" SpeedValue="13.22028" /><!-- 11, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="7" SubType="0" SpeedCategory="A" Priority="1" SpeedValue="12.11944" /><!-- 11, per:0.00012%, cnt:41 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="A" Priority="2" SpeedValue="13.22028" /><!-- 11, per:0.00225%, cnt:757 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="A" Priority="1" SpeedValue="12.11944" /><!-- 11, per:0.00717%, cnt:2409 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="A" Priority="2" SpeedValue="13.22028" /><!-- 11, per:0.00189%, cnt:636 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="A" Priority="1" SpeedValue="12.11944" /><!-- 11, per:0.00155%, cnt:520 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="A" Priority="2" SpeedValue="13.22028" /><!-- 11, per:0.00010%, cnt:34 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="A" Priority="1" SpeedValue="12.11944" /><!-- 11, per:0.00008%, cnt:26 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="A" Priority="2" SpeedValue="13.22028" /><!-- 11, per:0.00041%, cnt:137 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="A" Priority="1" SpeedValue="12.11944" /><!-- 11, per:0.00033%, cnt:110 -->   
+      <RoadCost RoadType="7" SubType="6" SpeedCategory="A" Priority="1" SpeedValue="12.11944" /><!-- 11, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="7" SubType="0" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.00059%, cnt:198 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.06462%, cnt:21726 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.00635%, cnt:2135 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.00062%, cnt:209 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.00198%, cnt:665 -->   
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="B" Priority="2" SpeedValue="10.28205" /><!-- 10, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="B" Priority="1" SpeedValue= "9.72222" /><!-- 10, per:0.00000%, cnt:1 -->  
+      <RoadCost RoadType="7" SubType="6" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.00007%, cnt:23 -->   
+      <RoadCost RoadType="7" SubType="B" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="7" SubType="C" SpeedCategory="B" Priority="1" SpeedValue="11.49444" /><!-- 10, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="7" SubType="0" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.01043%, cnt:3507 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00029%, cnt:98 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:1.93531%, cnt:650672 -->   
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.10774%, cnt:36225 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.01224%, cnt:4116 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="C" Priority="2" SpeedValue="11.87306" /><!-- 8, per:0.00007%, cnt:24 -->   
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.03584%, cnt:12049 -->   
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="C" Priority="2" SpeedValue="10.38889" /><!-- 8, per:0.00019%, cnt:63 -->  
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="C" Priority="1" SpeedValue="10.33333" /><!-- 8, per:0.00017%, cnt:57 -->  
+      <RoadCost RoadType="7" SubType="6" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.01879%, cnt:6316 -->   
+      <RoadCost RoadType="7" SubType="7" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.00791%, cnt:2659 -->   
+      <RoadCost RoadType="7" SubType="B" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.00004%, cnt:15 -->   
+      <RoadCost RoadType="7" SubType="C" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.00011%, cnt:37 -->   
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="D" Priority="1" SpeedValue= "7.61944" /><!-- 6, per:0.00007%, cnt:23 -->  
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="D" Priority="2" SpeedValue= "9.52583" /><!-- 6, per:0.00001%, cnt:3 -->   
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="D" Priority="1" SpeedValue= "7.61944" /><!-- 6, per:0.00002%, cnt:8 -->  
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="D" Priority="1" SpeedValue= "7.55556" /><!-- 6, per:0.00004%, cnt:12 -->  
+      <RoadCost RoadType="7" SubType="1" SpeedCategory="E" Priority="1" SpeedValue= "6.36944" /><!-- 3, per:0.00004%, cnt:14 -->  
+      <RoadCost RoadType="7" SubType="2" SpeedCategory="E" Priority="1" SpeedValue= "6.36944" /><!-- 3, per:0.00001%, cnt:2 -->  
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="E" Priority="2" SpeedValue= "7.17861" /><!-- 3, per:0.00011%, cnt:38 -->  
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="E" Priority="1" SpeedValue= "6.36944" /><!-- 3, per:0.00010%, cnt:34 -->  
+      <RoadCost RoadType="7" SubType="4" SpeedCategory="E" Priority="2" SpeedValue= "7.17861" /><!-- 3, per:0.00001%, cnt:2 -->  
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="F" Priority="2" SpeedValue= "5.50500" /><!-- 1, per:0.00001%, cnt:3 -->  
+      <RoadCost RoadType="7" SubType="3" SpeedCategory="F" Priority="1" SpeedValue= "3.74444" /><!-- 1, per:0.00467%, cnt:1570 -->  
+      <RoadCost RoadType="7" SubType="5" SpeedCategory="F" Priority="1" SpeedValue= "3.48291" /><!-- 1, per:0.00067%, cnt:225 -->  
+      <RoadCost RoadType="8" SubType="1" SpeedCategory="C" Priority="1" SpeedValue="10.86944" /><!-- 8, per:0.00019%, cnt:64 -->   
+      <RoadCost RoadType="9" SubType="2" SpeedCategory="3" Priority="4" SpeedValue="25.00000" /><!-- 25, per:0.00025%, cnt:84 -->   
+      <RoadCost RoadType="9" SubType="1" SpeedCategory="A" Priority="2" SpeedValue="13.22028" /><!-- 11, per:0.00000%, cnt:1 -->   
+      <RoadCost RoadType="A" SubType="1" SpeedCategory="8" Priority="5" SpeedValue="18.16167" /><!-- 14, per:0.00008%, cnt:28 -->   
+      <RoadCost RoadType="A" SubType="1" SpeedCategory="8" Priority="4" SpeedValue="16.96361" /><!-- 14, per:0.00021%, cnt:70 -->   
+      <RoadCost RoadType="A" SubType="1" SpeedCategory="8" Priority="3" SpeedValue="15.76556" /><!-- 14, per:0.00076%, cnt:256 -->   
+      <RoadCost RoadType="A" SubType="1" SpeedCategory="8" Priority="2" SpeedValue="14.56750" /><!-- 14, per:0.00078%, cnt:262 -->   
+      <RoadCost RoadType="A" SubType="1" SpeedCategory="8" Priority="1" SpeedValue="13.88889" /><!-- 14, per:0.00093%, cnt:313 -->   
+      <!-- END, Fri Aug 28 22:41:37 CST 2009 -->
+
+      <!-- comment this, tuning ferry by ferry cost below 
+      <RoadCost RoadType="A" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="1" />
+      <RoadCost RoadType="B" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="12" />
+      <RoadCost RoadType="C" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="1" />
+      -->
+      
+      <!-- Avoid service road, Aug 8, 2009 Cao Y.B. -->
+      <RoadCost RoadType="*" SubType="6" SpeedCategory="*" Priority="*" SpeedValue="0.75*" />
+      <RoadCost RoadType="*" SubType="7" SpeedCategory="*" Priority="*" SpeedValue="0.75*" />
+
+      <!-- Non-navigable road -->
+      <RoadCost RoadType="7" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="1" /><!-- private -->
+      <RoadCost RoadType="9" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="1" /><!-- non navigable -->
+      <RoadCost RoadType="D" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="1" /><!-- carpool -->
+    </RoadCost>
+
+    <JunctionCost Value="0" />
+    
+    <!-- The additional cost that change from highway to ramp or change from ramp to highway -->
+    <HighwayRampCost Value = "2"/>
+
+		<HighwayChangeCost Value="10" />
+		<SingleUTurnExtratCost Value="77"/>
+		<SmallroadTurnCostFactor Value="0.1" />
+		
+		<PrivateRoadEnterCost Value="180" />
+		
+		<HighwayTurnCostFactor Value="1.0" />
+		
+		<RestrictionCost Value="180" />
+		
+		<PromoteLevelFactor Value="1.2" />
+                
+    </RouteStyle>
+    
+    <RouteStyle Dataset="TeleAtlas" Country="US" StyleName="SHORTEST"  Version="0001" StyleValue="1" Descript="">
+
+        <!-- Following lines are used by engine -->
+		<Promote>
+			<Level0 MinValue="20" MaxValue="70" />
+			<Level1 MinValue="30" MaxValue="70" />
+			<Level2 MinValue="30" MaxValue="70" />
+			<Level3 MinValue="30" MaxValue="70" />
+			<Level4 MinValue="30" MaxValue="70" />
+
+			<!--
+				Different distance route class have different max promoting level
+				.Unit is meter
+			-->
+			<MaxDistLevel0 Value="5000" />
+			<MaxDistLevel1 Value="50000" />
+			<MaxDistLevel2 Value="300000" />
+			<MaxDistLevel3 Value="2000000" />
+		</Promote>
+		<Heuristic>
+			<!--
+				100(%) is equivalent to the usual A* algorithm. Greater value means
+				more accelerated exploration
+			-->
+			<FactorPercent Value="105" />
+
+			<PriorityDelta Value="0" />
+
+			<!-- Estimate speed used by heuristic function. Unit is m/s  -->
+			<HeuristicSpeed Value="14" />
+
+			<!-- Different priority have different heuristic factor -->
+			<PriorityFactor0 Value="0" />
+			<PriorityFactor1 Value="0" />
+			<PriorityFactor2 Value="0" />
+			<PriorityFactor3 Value="0" />
+			<PriorityFactor4 Value="0" />
+
+			<!-- Different speed category has different speed. It is a factor -->
+			<SpeedFactor0 Value="0" />
+			<SpeedFactor1 Value="0" />
+			<SpeedFactor2 Value="0" />
+			<SpeedFactor3 Value="0" />
+			<SpeedFactor4 Value="0" />
+		</Heuristic>
+
+		<!-- Turn cost module, It will be read by txt order, unit is second -->
+		<TurnCost>
+			<TurnCost0 Value="0" />
+			<TurnCost1 Value="0" />
+			<TurnCost2 Value="2" />
+			<TurnCost3 Value="2" />
+			<TurnCost4 Value="2" />
+			<TurnCost5 Value="2" />
+			<TurnCost6 Value="2" />
+			<TurnCost7 Value="2" />
+			<TurnCost8 Value="2" />
+			<TurnCost9 Value="2" />
+			<TurnCost10 Value="2" />
+			<TurnCost11 Value="2" />
+			<TurnCost12 Value="2" />
+			<TurnCost13 Value="2" />
+			<TurnCost14 Value="2" />
+			<TurnCost15 Value="0" />
+		</TurnCost>
+		<RouteMethod Value="1024" />
+		
+		<!-- Following lines are used by call back function -->
+    <!-- Use different Heuristic speed when direct distance is different.Unit of DistLessThan is Km, unit of SpeedValue is m/s  -->
+    <DistHeuristic>
+       <DistHeuristic0 DistLessThan="1000" SpeedValue="17" />
+       <DistHeuristic0 DistLessThan="2000" SpeedValue="16" />
+       <DistHeuristic0 DistLessThan="3000" SpeedValue="15" />
+    </DistHeuristic>
+
+		<!-- Following lines are used by call back function -->
+		<RoadUsage>
+			<!--
+				Determin which road type is navigable. Default all roads are
+				navigable
+			-->
+			<RoadUsage0 RoadType="*" SubType="*" Navigable="true" />
+			<RoadUsage1 RoadType="8" SubType="*" Navigable="false" />
+			<RoadUsage2 RoadType="9" SubType="*" Navigable="false" />
+			<RoadUsage RoadType="E" SubType="*" Navigable="false" />
+		</RoadUsage>
+
+		<RoadCost>
+			<!--
+				Determin speed value by road type and speed category, unit of
+				SpeedValue is m/s
+			-->
+			<RoadCost0 RoadType="*" SpeedCategory="*" SpeedValue="17" />
+			<RoadCost0 RoadType="6" SpeedCategory="*" SpeedValue="16" /><!--very low speed road-->
+			<RoadCost1 RoadType="7" SpeedCategory="*" SpeedValue="1" /><!--private road-->
+			<RoadCost RoadType="*" SubType="5" SpeedCategory="*" Priority="*" SpeedValue="16" /><!--ramp-->
+			<RoadCost RoadType="*" SubType="6" SpeedCategory="*" Priority="*" SpeedValue="16" /><!--service road alongside a main road-->
+		</RoadCost>
+
+		<!-- The unit of JunctionCost is second. -->
+		<JunctionCost Value="0" />
+		
+		<!-- The additional cost that change from highway to ramp or change from ramp to highway -->
+    <HighwayRampCost Value = "2"/>
+    
+		<!--
+			The additional cost that change from local street to highway or
+			change from highway to local street
+		-->
+		<HighwayChangeCost Value="10" />
+		<SingleUTurnExtratCost Value="80"/>
+		<!-- Additional cost for enter Private Road -->
+		<PrivateRoadEnterCost Value="180" />
+
+		<!--
+			Factor of turn cost on highway, since there is no traffic light for
+			highway turning
+		-->
+		<HighwayTurnCostFactor Value="0.9" />
+		
+		<SmallroadTurnCostFactor Value="0.1" />
+
+		<!--
+			Cost of entering private area, for the restriction type 5/6, unit in
+			second
+		-->
+		<RestrictionCost Value="180" />
+		
+		<PromoteLevelFactor Value="1.4" />
+
+    </RouteStyle>
+
+</RCMS>

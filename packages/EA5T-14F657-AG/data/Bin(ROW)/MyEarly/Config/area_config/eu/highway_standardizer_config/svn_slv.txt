@@ -1,0 +1,6 @@
+[separators]
+/:.: :\:-:'
+[highways]
+A
+E
+H

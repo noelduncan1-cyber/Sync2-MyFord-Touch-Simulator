@@ -1,0 +1,305 @@
+﻿102003	please proceed to the highlighted route
+102004	and then the route guidance will start.
+102006	make a u-turn.
+102007	off route.
+102008	route guidance is now finished.
+102012	and then
+102013	the route guidance will start now.
+102014	you have arrived
+102015	at your destination.
+102016	at your waypoint.
+102017	caution
+102018	ferry crossing ahead.
+102019	your destination
+102020	is ahead.
+102021	your waypoint
+102023	on the right.
+102025	is ahead
+102026	on the left.
+102027	there is a ferry
+102028	crossing.
+102029	crossing ahead.
+102030	on the current road
+102031	to your destination.
+102032	to your waypoint.
+102033	to the roundabout.
+102034	on the current road.
+102035	turn right
+102037	turn left
+102038	make a
+102039	slight
+102040	right
+102042	left
+102043	sharp
+102044	continue driving straight.
+102047	turn right.
+102048	turn left.
+102049	turn.
+102050	enter the roundabout and
+102051	take
+102052	exit.
+102054	the first
+102055	the second
+102056	the third
+102057	the fourth
+102058	the fifth
+102059	the sixth
+102060	the seventh
+102061	the eighth
+102062	the ninth
+102063	the tenth
+102064	the eleventh
+102065	the twelfth
+102066	the indicated
+102067	exit
+102068	proceed
+102074	proceed on the
+102075	onto
+102076	on the
+102078	continue
+102084	onto exit
+102085	onto the exit.
+102086	at the next exit.
+102087	at the second exit.
+102088	at the third exit.
+102089	at the indicated exit.
+102092	turn
+102093	continue driving straight
+102094	keep right
+102095	keep left
+102096	the route calculation failed. 
+102098	calculating route.
+102099	unable to provide a route to your destination or waypoint since it is too near your current location.
+102100	please refer to the map.
+102101	in
+102102	prepare to
+102103	proceed on the current road.
+102104	take the 
+102105	ahead.
+102107	at exit
+102108	at the exit
+102109	at the exit.
+102110	if possible.
+102111	indicated exit
+102112	is located on a road with
+102113	make a u-turn
+102114	now
+102115	now.
+102116	onto the
+102117	onto the exit
+102150	ten meters
+102151	twenty meters
+102152	thirty meters
+102153	forty meters
+102154	fifty meters
+102155	one hundred meters
+102156	one hundred fifty meters
+102157	two hundred meters
+102158	three hundred meters
+102159	four hundred meters
+102160	five hundred meters
+102161	six hundred meters
+102162	seven hundred meters
+102163	eight hundred meters
+102164	nine hundred meters
+102165	one point one kilometers
+102166	one point two kilometers
+102167	one point three kilometers
+102168	one point four kilometers
+102169	one point five kilometers
+102170	one kilometer
+102171	one and a half kilometers
+102172	two kilometers
+102173	three kilometers
+102174	four kilometers
+102175	five kilometers
+102176	six kilometers
+102177	seven kilometers
+102178	eight kilometers
+102179	nine kilometers
+102180	ten kilometers
+102181	one tenth of a mile
+102182	two tenths of a mile
+102183	three tenths of a mile
+102184	four tenths of a mile
+102185	one half mile
+102186	six tenths of a mile
+102187	seven tenths of a mile
+102188	eight tenths of a mile
+102189	nine tenths of a mile
+102190	one quarter mile
+102191	one mile
+102192	one and a quarter miles
+102193	one and a half miles
+102194	two miles
+102195	three miles
+102196	four miles
+102197	five miles
+102198	A 
+102199	B 
+102200	C 
+102201	D 
+102202	E 
+102203	F 
+102204	G 
+102205	H 
+102206	I 
+102207	J 
+102208	K 
+102209	L 
+102210	M 
+102211	N 
+102212	O 
+102213	P 
+102214	Q 
+102215	R 
+102216	S
+102217	T 
+102218	U 
+102219	V 
+102220	W 
+102221	X 
+102222	Y 
+102223	Z 
+102224	A.
+102225	B.
+102226	C.
+102227	D.
+102228	E.
+102229	F.
+102230	G.
+102231	H.
+102232	I.
+102233	J.
+102234	K.
+102235	L.
+102236	M.
+102237	N.
+102238	O.
+102239	P.
+102240	Q.
+102241	R.
+102242	S.
+102243	T.
+102244	U.
+102245	V.
+102246	W.
+102247	X.
+102248	Y.
+102249	Z.
+102300	ten yards
+102301	twenty yards
+102302	thirty yards
+102303	forty yards
+102304	fifty yards
+102305	one hundred yards
+102308	east.
+102309	north.
+102310	south.
+102311	west.
+102312	northeast.
+102313	northwest.
+102314	southeast.
+102315	southwest.
+102431	within
+102432	a larger facility
+102435	no vehicle access.
+102436	restricted access.
+102437	obey traffic laws, be alert and use voice commands while driving.
+102441	system rerouting due to traffic.
+102500	zero.
+102501	one.
+102502	two.
+102503	three.
+102504	four.
+102505	five.
+102506	six.
+102507	seven.
+102508	eight.
+102509	nine.
+102510	ten.
+102511	eleven.
+102512	twelve.
+102513	thirteen.
+102514	fourteen.
+102515	fifteen.
+102516	sixteen.
+102517	seventeen.
+102518	eighteen.
+102519	nineteen.
+102520	twenty.
+102521	thirty.
+102522	forty.
+102523	fifty.
+102524	sixty.
+102525	seventy.
+102526	eighty.
+102527	ninety.
+102528	one hundred.
+102529	two hundred.
+102530	three hundred.
+102531	four hundred.
+102532	five hundred.
+102533	six hundred.
+102534	seven hundred.
+102535	eight hundred.
+102536	nine hundred.
+102537	one thousand.
+102538	two thousand.
+102539	three thousand.
+102540	four thousand.
+102541	five thousand.
+102542	six thousand.
+102543	seven thousand.
+102544	eight thousand.
+102545	nine thousand.
+102546	zero
+102547	one
+102548	two
+102549	three
+102550	four
+102551	five
+102552	six
+102553	seven
+102554	eight
+102555	nine
+102556	ten
+102557	eleven
+102558	twelve
+102559	thirteen
+102560	fourteen
+102561	fifteen
+102562	sixteen
+102563	seventeen
+102564	eighteen
+102565	nineteen
+102566	twenty
+102567	thirty
+102568	forty
+102569	fifty
+102570	sixty
+102571	seventy
+102572	eighty
+102573	ninety
+102574	one hundred
+102575	two hundred
+102576	three hundred
+102577	four hundred
+102578	five hundred
+102579	six hundred
+102580	seven hundred
+102581	eight hundred
+102582	nine hundred
+102583	one thousand
+102584	two thousand
+102585	three thousand
+102586	four thousand
+102587	five thousand
+102588	six thousand
+102589	seven thousand
+102590	eight thousand
+102591	nine thousand
+102700	towards
+102701	at
+102702	the exit
+102703	and

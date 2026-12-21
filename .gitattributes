@@ -1,0 +1,34 @@
+# Keep source/test text LF on every platform. Windows CRLF checkout
+# broke byte-identity and source-regex tests in CI (cd-detect,
+# indexing) even though the code was unchanged.
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.as text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.ps1 text eol=lf
+*.sh text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
+# Batch files stay CRLF for cmd.exe.
+*.bat text eol=crlf
+# Binary assets: never touch line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.swf binary
+*.webm binary
+*.mp4 binary
+*.wav binary
+*.mp3 binary
+*.zip binary
+*.ttf binary
+*.bmp binary
+*.db binary

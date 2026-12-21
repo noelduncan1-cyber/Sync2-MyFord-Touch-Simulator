@@ -175,9 +175,13 @@ ok(parseHelperStatus('"@{drives=System.Object[]; tocDrive=G:}"') === null,
 const embedded = embeddedHelperSource();
 ok(crypto.createHash('sha256').update(embedded).digest('hex') ===
    HELPER_SOURCE_SHA256, 'embedded helper hashes to HELPER_SOURCE_SHA256');
-ok(embedded.equals(fs.readFileSync(
-     new URL('../cd/cd-helper.ps1', import.meta.url))),
-   'embedded helper byte-identical to cd/cd-helper.ps1 in repo');
+// Compare modulo line endings: a Windows CRLF checkout must not fail
+// this even though .gitattributes pins the file to LF.
+const helperFileLf = Buffer.from(
+  fs.readFileSync(new URL('../cd/cd-helper.ps1', import.meta.url), 'utf8')
+    .replace(/\r\n/g, '\n'), 'utf8');
+ok(embedded.equals(helperFileLf),
+   'embedded helper identical to cd/cd-helper.ps1 in repo (LF-normalised)');
 const mdir = fs.mkdtempSync(path.join(os.tmpdir(), 'sync2-cd-embed-'));
 const mpath = materializeHelper(mdir);
 ok(path.basename(mpath) ===

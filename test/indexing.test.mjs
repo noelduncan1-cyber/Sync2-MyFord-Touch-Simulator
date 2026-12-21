@@ -15,10 +15,13 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const app = readFileSync(join(here, '..', 'public', 'app.js'), 'utf8');
+// Normalise CRLF: Windows checkout line endings must not break the
+// source-shape assertions below (.gitattributes also pins LF).
+const readLf = p => readFileSync(p, 'utf8').replace(/\r\n/g, '\n');
+const app = readLf(join(here, '..', 'public', 'app.js'));
 const asDir = join(here, '..', 'src', 'bootstrap');
-const bootstrap = readFileSync(join(asDir, 'Bootstrap.as'), 'utf8');
-const mediaUtil = readFileSync(join(asDir, 'MediaUtil.as'), 'utf8');
+const bootstrap = readLf(join(asDir, 'Bootstrap.as'));
+const mediaUtil = readLf(join(asDir, 'MediaUtil.as'));
 
 // Transient arbitration forwards ALL content (indexing device /
 // complete), not just volume, and expires finite durations.

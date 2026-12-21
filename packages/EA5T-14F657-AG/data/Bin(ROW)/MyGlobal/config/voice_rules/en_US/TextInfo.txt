@@ -1,0 +1,440 @@
+﻿102002	proceed on the current road
+102003	please proceed to the highlighted route,
+102004	and then the route guidance will start
+102005	proceed to the highlighted route
+102006	make a legal u-turn
+102007	off route
+102008	route guidance is now finished
+102009	no route active
+102010	enter destination
+102011	entering an avoid area
+102012	and then
+102013	the route guidance will start now
+102014	you have arrived
+102015	at your destination
+102016	at your waypoint
+102017	caution
+102018	ferry crossing ahead
+102019	your destination
+102020	is ahead
+102021	your waypoint
+102022	at your destination
+102023	on the right
+102024	at your waypoint
+102025	is ahead
+102026	on the left
+102027	there is a ferry
+102028	crossing
+102029	crossing ahead
+102030	on the current road
+102031	to your destination
+102032	to your waypoint
+102033	to the traffic circle
+102034	on the current road
+102035	turn right
+102036	ahead
+102037	turn left
+102038	make a
+102039	slight
+102040	right
+102041	turn ahead
+102042	left
+102043	sharp
+102044	continue driving straight
+102045	keep right
+102046	keep left
+102047	turn right
+102048	turn left
+102049	turn
+102050	enter the traffic circle and
+102051	take
+102052	exit
+102053	the next
+102054	the first
+102055	the second
+102056	the third
+102057	the fourth
+102058	the fifth
+102059	the sixth
+102060	the seventh
+102061	the eighth
+102062	the ninth
+102063	the tenth
+102064	the eleventh
+102065	the twelfth
+102066	the indicated
+102067	exit
+102068	proceed
+102069	the route to your waypoint
+102070	the route to your destination
+102071	turn by turn guidance will not be provided for these areas
+102072	on the way to your destination
+102073	on the way to your waypoint
+102074	proceed on
+102075	onto
+102076	on
+102077	to
+102078	continue on
+102079	alternate route available
+102080	the H O V lane
+102081	onto
+102082	continue onto
+102083	to exit
+102084	onto exit
+102085	onto the exit
+102086	onto the next exit
+102087	onto the second exit
+102088	onto the third exit
+102089	onto the indicated exit
+102090	turn right
+102091	turn left
+102092	turn
+102093	continue driving straight
+102094	keep right
+102095	keep left
+102096	the route calculation failed
+102097	guidance has been cancelled
+102098	calculating route
+102099	unable to provide a route to your destination or waypoint since it is too near your current location
+102100	please refer to the map
+102101	in twenty meters
+102102	in fifty meters
+102103	in one hundred meters
+102104	in one hundred fifty meters
+102105	in two hundred meters
+102106	in three hundred meters
+102107	in four hundred meters
+102108	in five hundred meters
+102109	in six hundred meters
+102110	in seven hundred meters
+102111	in eight hundred meters
+102112	in nine hundred meters
+102113	in eleven hundred meters
+102114	in twelve hundred meters
+102115	in thirteen hundred meters
+102116	in fourteen hundred meters
+102117	in one kilometer
+102118	in one and a half kilometers
+102119	in two kilometers
+102120	in three kilometers
+102121	in four kilometers
+102122	in five kilometers
+102123	in six kilometers
+102124	in seven kilometers
+102125	in eight kilometers
+102126	in nine kilometers
+102127	in ten kilometers
+102128	in fifty feet
+102129	in one hundred feet
+102130	in two hundred feet
+102131	in three hundred feet
+102132	in four hundred feet
+102133	in one tenth of a mile
+102134	in two tenths of a mile
+102135	in three tenths of a mile
+102136	in four tenths of a mile
+102137	in one half mile
+102138	in six tenths of a mile
+102139	in seven tenths of a mile
+102140	in eight tenths of a mile
+102141	in nine tenths of a mile
+102142	in one quarter mile
+102143	in one mile
+102144	in one and a quarter miles
+102145	in one and a half miles
+102146	in two miles
+102147	in three miles
+102148	in four miles
+102149	in five miles
+102150	twenty meters
+102151	fifty meters
+102152	one hundred meters
+102153	one hundred fifty meters
+102154	two hundred meters
+102155	three hundred meters
+102156	four hundred meters
+102157	five hundred meters
+102158	six hundred meters
+102159	seven hundred meters
+102160	eight hundred meters
+102161	nine hundred meters
+102162	eleven hundred meters
+102163	twelve hundred meters
+102164	thirteen hundred meters
+102165	fourteen hundred meters
+102166	one kilometer
+102167	one and a half kilometers
+102168	two kilometers
+102169	three kilometers
+102170	four kilometers
+102171	five kilometers
+102172	six kilometers
+102173	seven kilometers
+102174	eight kilometers
+102175	nine kilometers
+102176	ten kilometers
+102177	fifty feet
+102178	one hundred feet
+102179	two hundred feet
+102180	three hundred feet
+102181	four hundred feet
+102182	one tenth of a mile
+102183	two tenths of a mile
+102184	three tenths of a mile
+102185	four tenths of a mile
+102186	one half mile
+102187	six tenths of a mile
+102188	seven tenths of a mile
+102189	eight tenths of a mile
+102190	nine tenths of a mile
+102191	one quarter mile
+102192	one mile
+102193	one and a quarter miles
+102194	one and a half miles
+102195	two miles
+102196	three miles
+102197	four miles
+102198	five miles
+102199	A
+102200	B
+102201	C
+102202	D
+102203	E
+102204	F
+102205	G
+102206	H
+102207	I
+102208	J
+102209	K
+102210	L
+102211	M
+102212	N
+102213	O
+102214	P
+102215	Q
+102216	R
+102217	S
+102218	T
+102219	U
+102220	V
+102221	W
+102222	X
+102223	Y
+102224	Z
+102225	A
+102226	B
+102227	C
+102228	D
+102229	E
+102230	F
+102231	G
+102232	H
+102233	I
+102234	J
+102235	K
+102236	L
+102237	M
+102238	N
+102239	O
+102240	P
+102241	Q
+102242	R
+102243	S
+102244	T
+102245	U
+102246	V
+102247	W
+102248	X
+102249	Y
+102250	Z
+102251	U S
+102252	A U T
+102253	H W Y
+102254	C A
+102255	N V
+102256	A Z
+102257	O R
+102258	C O
+102259	I D
+102260	W A
+102261	M T
+102262	W Y
+102263	N M
+102264	U T 
+102265	T X
+102266	I A
+102267	M O
+102268	M N
+102269	N E
+102270	K S
+102271	N D
+102272	S D
+102273	I L
+102274	W I
+102275	A R
+102276	O K
+102277	L A
+102278	M S
+102279	T N
+102280	I N
+102281	O H
+102282	K Y
+102283	P A
+102284	M D
+102285	W V
+102286	C T
+102287	V T
+102288	M E
+102289	R I
+102290	V A
+102291	D C
+102292	N C
+102293	A L
+102294	S C
+102295	G A
+102296	R T
+102297	S R
+102298	C R
+102299	P R
+102300	F M
+102301	R M
+102302	N F
+102303	B I A
+102304	B L M
+102305	A K
+102306	H I
+102307	I H
+102308	east
+102309	north
+102310	south
+102311	west
+102312	northeast
+102313	northwest
+102314	southeast
+102315	southwest
+102316	0
+102317	1
+102318	2
+102319	3
+102320	4
+102321	5
+102322	6
+102323	7
+102324	8
+102325	9
+102326	10
+102327	11
+102328	12
+102329	13
+102330	14
+102331	15
+102332	16
+102333	17
+102334	18
+102335	19
+102336	20
+102337	30
+102338	40
+102339	50
+102340	60
+102341	70
+102342	80
+102343	90
+102344	100
+102345	200
+102346	300
+102347	400
+102348	500
+102349	600
+102350	700
+102351	800
+102352	900
+102353	1000
+102354	2000
+102355	3000
+102356	4000
+102357	5000
+102358	6000
+102359	7000
+102360	8000
+102361	9000
+102362	01
+102363	02
+102364	03
+102365	04
+102366	05
+102367	06
+102368	07
+102369	08
+102370	09
+102371	0
+102372	1
+102373	2
+102374	3
+102375	4
+102376	5
+102377	6
+102378	7
+102379	8
+102380	9
+102381	10
+102382	11
+102383	12
+102384	13
+102385	14
+102386	15
+102387	16
+102388	17
+102389	18
+102390	19
+102391	20
+102392	30
+102393	40
+102394	50
+102395	60
+102396	70
+102397	80
+102398	90
+102399	100
+102400	200
+102401	300
+102402	400
+102403	500
+102404	600
+102405	700
+102406	800
+102407	900
+102408	1000
+102409	2000
+102410	3000
+102411	4000
+102412	5000
+102413	6000
+102414	7000
+102415	8000
+102416	9000
+102417	01
+102418	02
+102419	03
+102420	04
+102421	05
+102422	06
+102423	07
+102424	08
+102425	09
+102426	M E X
+102427	C S
+102428	P R
+102429	with
+102430	with caution
+102431	within
+102432	a larger facility
+102433	is located on a road with
+102434	please refer to the map
+102435	no vehicle access
+102436	restricted access
+102437	obey traffic laws, be alert, and use voice commands while driving
+102438	incomplete map data area
+102439	follow with caution
+102440	entering incomplete map data area
+102441	system rerouting due to traffic

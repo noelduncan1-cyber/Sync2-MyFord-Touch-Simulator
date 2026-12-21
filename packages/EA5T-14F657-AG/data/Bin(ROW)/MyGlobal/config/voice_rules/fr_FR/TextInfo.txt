@@ -1,0 +1,369 @@
+﻿102003	veuillez vous rendre sur la route marquée -
+102004	et ensuite le guidage commencera.
+102006	faire demi-tour.
+102007	hors de l'itinéraire calculé.
+102008	le guidage est terminé.
+102012	et ensuite -
+102013	le guidage commence maintenant.
+102014	vous avez atteint -
+102017	attention -
+102018	l'entrée de ferry -
+102019	votre destination -
+102020	se trouve devant vous.
+102021	votre escale -
+102023	se trouvant sur le côté droit.
+102025	vous allez atteindre -
+102026	se trouvant sur le côté gauche.
+102027	entrée de ferry.
+102031	jusqu'à votre destination.
+102032	jusqu'à votre escale.
+102033	jusqu'au rond-point.
+102034	jusqu'à la -
+102035	tourner à droite -
+102037	tourner à gauche -
+102039	légèrement -
+102040	à droite -
+102042	à gauche -
+102043	completement -
+102044	continuer tout droit.
+102047	tourner à droite.
+102048	tourner à gauche.
+102050	dans le rond-point et -
+102051	prendre -
+102052	la sortie.
+102054	la première -
+102055	la deuxième  -
+102056	la troisième -
+102057	la quatrième -
+102058	la cinquième -
+102059	la sixième -
+102060	la septième -
+102061	la huitième -
+102062	la neuvième -
+102063	la dixième -
+102064	la onzième -
+102065	la douzième -
+102067	la sortie -
+102068	suivre la -
+102074	suivre la route pendant -
+102075	sur -
+102076	sur la -
+102078	continuer à suivre la -
+102085	sur la sortie.
+102086	à la prochaine sortie.
+102087	à la deuxième sortie.
+102088	à la troisième sortie.
+102089	à la sortie indiquée.
+102092	tourner -
+102093	continuer tout droit -
+102094	tenir votre droite -
+102095	tenir votre gauche -
+102096	aucun itinéraire n'a pu être calculé.
+102098	calcul de l'itinéraire en cours.
+102099	aucun itinéraire n'a pu être calculé car votre destination ou votre escale se trouve trop près de votre emplacement actuel.
+102100	consultez la carte.
+102101	dans -
+102103	suivre la route actuelle -
+102108	à la sortie -  
+102109	à la sortie.
+102111	la sortie indiquée -
+102112	se trouve dans une zone -
+102114	maintenant -
+102117	sur la sortie -
+102118	et faire ensuite demi-tour.
+102119	dès que possible.
+102120	ensuite -
+102121	votre destination.
+102122	votre escale.
+102123	et vous avez ensuite atteint -
+102125	à droite.
+102126	votre droite -
+102127	à gauche.
+102128	votre gauche -
+102129	entrer -
+102130	et entrer ensuite -
+102131	pour entrer -
+102132	et prendre -
+102133	pour quitter le rond-point.
+102134	quitter le rond-point -
+102135	pendant -
+102137	et tourner ensuite -
+102138	et continuer ensuite tout droit -
+102139	et continuer ensuite tout droit.
+102140	et tenir ensuite -
+102142	sortie.
+102143	faire demi-tour -
+102150	dix mètres -
+102151	vingt mètres -
+102152	trente mètres -
+102153	quarante mètres -
+102154	cinquante mètres -
+102155	cent mètres -
+102156	cent cinquante mètres -
+102157	deux cents mètres -
+102158	trois cents mètres -
+102159	quatre cents mètres -
+102160	cinq cents mètres -
+102161	six cents mètres -
+102162	sept cents mètres -
+102163	huit cents mètres -
+102164	neuf cents mètres -
+102165	un kilomètre cent -
+102166	un kilomètre deux cents -
+102167	un kilomètre trois cents -
+102168	un kilomètre quatre cents -
+102169	un kilomètre cinq cents -
+102170	un kilomètre -
+102172	deux kilomètres -
+102173	trois kilomètres -
+102174	quatre kilomètres -
+102175	cinq kilomètres -
+102176	six kilomètres -
+102177	sept kilomètres -
+102178	huit kilomètres -
+102179	neuf kilomètres -
+102180	dix kilomètres -
+102181	un dixième de mille -
+102182	deux dixièmes de mille -
+102183	trois dixièmes de mille -
+102184	quatre dixièmes de mille -
+102185	un demi-mille -
+102186	six dixièmes de mille -
+102187	sept dixièmes de mille -
+102188	huit dixièmes de mille -
+102189	neuf dixièmes de mille -
+102190	un quart de mille -
+102191	un mille -
+102192	un mille et quart -
+102193	un mille et demi -
+102194	deux milles -
+102195	trois milles -
+102196	quatre milles -
+102197	cinq milles -
+102198	A - 
+102199	B - 
+102200	C - 
+102201	D - 
+102202	E - 
+102203	F - 
+102204	G - 
+102205	H - 
+102206	I - 
+102207	J - 
+102208	K - 
+102209	L - 
+102210	M - 
+102211	N - 
+102212	O - 
+102213	P - 
+102214	Q - 
+102215	R - 
+102216	S. 
+102217	T - 
+102218	U - 
+102219	V - 
+102220	W - 
+102221	X - 
+102222	Y - 
+102223	Z - 
+102224	A.
+102225	B.
+102226	C.
+102227	D.
+102228	E.
+102229	F.
+102230	G.
+102231	H.
+102232	I.
+102233	J.
+102234	K.
+102235	L.
+102236	M.
+102237	N.
+102238	O.
+102239	P.
+102240	Q.
+102241	R.
+102242	S.
+102243	T.
+102244	U.
+102245	V.
+102246	W.
+102247	X.
+102248	Y.
+102249	Z.
+102300	dix yards -
+102301	vingt yards -
+102302	trente yards -
+102303	quarante yards -
+102304	cinquante yards -
+102305	cent yards -
+102308	est.
+102309	nord.
+102310	sud.
+102311	ouest.
+102312	nord-est.
+102313	nord-ouest.
+102314	sud-est.
+102315	sud-ouest.
+102400	zéro.
+102401	un.
+102402	deux.
+102403	trois.
+102404	quatre.
+102405	cinq.
+102406	six.
+102407	sept.
+102408	huit.
+102409	neuf.
+102410	dix.
+102411	onze.
+102412	douze.
+102413	treize.
+102414	quatorze.
+102415	quinze.
+102416	seize.
+102417	dix-sept.
+102418	dix-huit.
+102419	dix-neuf.
+102431	au sein de -
+102432	au sein d'un grand lotissement -
+102435	interdite à la circulation.
+102436	d'accès limité.
+102437	observez le code de la route, soyez attentifs et utilisez le guidage vocal pendant la conduite.
+102441	nouveau calcul d'itinéraire en raison de problèmes de circulation.
+102500	zéro -
+102501	un -
+102502	deux -
+102503	trois -
+102504	quatre -
+102505	cinq -
+102506	six -
+102507	sept -
+102508	huit -
+102509	neuf -
+102510	dix -
+102511	onze -
+102512	douze -
+102513	treize -
+102514	quatorze -
+102515	quinze -
+102516	seize -
+102517	dix-sept -
+102518	dix-huit -
+102519	dix-neuf -
+102520	vingt.
+102521	vingt-et-un.
+102528	vingt-huit.
+102530	trente.
+102531	trente-et-un.
+102538	trente-huit.
+102540	quarante.
+102541	quarante-et-un.
+102548	quarante-huit.
+102550	cinquante.
+102551	cinquante-et-un.
+102558	cinquante-huit.
+102560	soixante.
+102561	soixante-et-un.
+102568	soixante-huit.
+102570	soixante-dix.
+102571	soixante-et-onze.
+102572	soixante-douze.
+102573	soixante-treize.
+102574	soixante-quatorze.
+102575	soixante-quinze.
+102576	soixante-seize.
+102577	soixante-dix-sept.
+102578	soixante-dix-huit.
+102579	soixante-dix-neuf.
+102580	quatre-vingt.
+102581	quatre-vingt-un
+102588	quatre-vingt-huit.
+102590	quatre-vingt-dix.
+102591	quatre-vingt-onze.
+102592	quatre-vingt-douze.
+102593	quatre-vingt-treize.
+102594	quatre-vingt-quatorze.
+102595	quatre-vingt-quinze.
+102596	quatre-vingt-seize.
+102597	quatre-vingt-dix-sept.
+102598	quatre-vingt-dix-huit.
+102599	quatre-vingt-dix-neuf.
+102602	vingt -
+102603	trente -
+102604	quarante -
+102605	cinquante -
+102606	soixante -
+102607	soixante-dix -
+102608	quatre-vingts -
+102609	quatre-vingt-dix -
+102611	cent -
+102612	deux cents -
+102613	trois cents -
+102614	quatre cents -
+102615	cinq cents -
+102616	six cents -
+102617	sept cents -
+102618	huit cents -
+102619	neuf cents -
+102621	cent.
+102622	deux cents.
+102623	trois cents.
+102624	quatre cents.
+102625	cinq cents.
+102626	six cents.
+102627	sept cents.
+102628	huit cents.
+102629	neuf cents.
+102631	mille -
+102632	deux mille -
+102633	trois mille -
+102634	quatre mille -
+102635	cinq mille -
+102636	six mille -
+102637	sept mille -
+102638	huit mille -
+102639	neuf mille -
+102641	mille.
+102642	deux mille.
+102643	trois mille.
+102644	quatre mille.
+102645	cinq mille.
+102646	six mille.
+102647	sept mille.
+102648	huit mille.
+102649	neuf mille.
+102650	tenir votre droite.
+102651	tenir votre gauche.
+102700	en direction -
+102721	vingt-et-un -
+102728	vingt-huit -
+102731	trente-et-un -
+102738	trente-huit -
+102741	quarante-et-un -
+102748	quarante-huit -
+102751	cinquante-et-un -
+102758	cinquante-huit -
+102761	soixante-et-un -
+102768	soixante-huit -
+102771	soixante-et-onze -
+102772	soixante-douze -
+102773	soixante-treize -
+102774	soixante-quatorze.
+102775	soixante-quinze -
+102776	soixante-seize -
+102777	soixante-dix-sept -
+102778	soixante-dix-huit -
+102779	soixante-dix-neuf -
+102781	quatre-vingt-un -
+102788	quatre-vingt-huit -
+102791	quatre-vingt-onze -
+102792	quatre-vingt-douze -
+102793	quatre-vingt-treize -
+102794	quatre-vingt-quatorze -
+102795	quatre-vingt-quinze -
+102796	quatre-vingt-seize -
+102797	quatre-vingt-dix-sept -
+102798	quatre-vingt-dix-huit -
+102799	quatre-vingt-dix-neuf -

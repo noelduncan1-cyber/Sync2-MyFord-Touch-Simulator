@@ -1,0 +1,339 @@
+﻿102003	Cominciare a seguire il percorso evidenziato.
+102004	La navigazione guidata verrà avviata automaticamente.
+102006	 eseguire un'inversione a U.
+102007	Avete abbandonato il percorso elaborato.
+102008	Fine navigazione.
+102012	poi -
+102013	Navigazione guidata in avvio.
+102017	Attenzione.
+102018	un punto di traghettamento.
+102019	La vostra destinazione -
+102021	La vostra destinazione intermedia - 
+102023	sulla destra.
+102025	 è a breve distanza -
+102026	sulla sinistra.
+102027	 passagio di traghetto.
+102031	fino a giungere a destinazione .
+102032	fino a raggiungere la destinazione intermedia.
+102033	fino a raggiungere la rotonda.
+102035	svoltare a destra -
+102037	svoltare a sinistra -
+102039	leggermente -
+102040	a destra -
+102042	a sinistra -
+102043	tutto -
+102044	proseguire diritto.
+102047	svoltare a destra.
+102048	svoltare a sinistra.
+102050	entrare nella rotonda -
+102051	prendere -
+102052	questa uscita.
+102054	Prima -
+102055	Seconda -
+102056	Terza -
+102057	Quarta -
+102058	Quinta -
+102059	Sesta -
+102060	Settima -
+102061	Ottava -
+102062	Nona -
+102063	Decima -
+102064	Undicesima -
+102065	Dodicesima -
+102067	uscita -
+102068	Proseguire -
+102076	e imboccare la - 
+102085	l'uscita.
+102086	alla prossima uscita.
+102087	alla seconda uscita.
+102088	alla terza uscita.
+102089	all'uscita indicata.
+102092	svoltare -
+102093	proseguire diritto -
+102094	mantenersi sulla destra -
+102095	mantenersi sulla sinistra -
+102096	Elaborazione del percorso non riuscita.
+102098	Elaborazione del percorso.
+102099	Impossibile elaborare il percorso: il punto intermedio o la destinazione selezionata risultano troppo vicini al punto di partenza.
+102100	Consultare la cartina stradale.
+102101	Tra -
+102111	l'uscita indicata -
+102112	si trova in una strada -
+102119	Se possibile -
+102120	Tra poco -
+102121	la vostra destinazione.
+102122	la vostra destinazione intermedia.
+102125	a destra.
+102127	a sinistra.
+102135	per -
+102142	uscita.
+102150	dieci metri -
+102151	venti metri -
+102152	trenta metri -
+102153	quaranta metri -
+102154	cinquanta metri -
+102155	cento metri -
+102156	centocinquanta metri -
+102157	duecento metri -
+102158	trecento metri -
+102159	quattrocento metri -
+102160	cinquecento metri -
+102161	seicento metri -
+102162	settecento metri -
+102163	ottocento metri -
+102164	novecento metri -
+102165	un chilometro e cento metri -
+102166	un chilometro e duecento metri -
+102167	un chilometro e trecento metri -
+102168	un chilometro e quattrocento metri -
+102169	un chilometro e cinquecento metri -
+102170	un chilometro -
+102172	due chilometri -
+102173	tre chilometri -
+102174	quattro chilometri -
+102175	cinque chilometri -
+102176	sei chilometri -
+102177	sette chilometri -
+102178	otto chilometri -
+102179	nove chilometri -
+102180	dieci chilometri -
+102181	un decimo di miglio -
+102182	due decimi di miglio -
+102183	tre decimi di miglio -
+102184	quattro decimi di miglio -
+102185	mezzo miglio -
+102186	sei decimi di miglio -
+102187	sette decimi di miglio -
+102188	otto decimi di miglio -
+102189	nove decimi di miglio -
+102190	un quarto di miglio -
+102191	un miglio -
+102192	un miglio e un quarto -
+102193	un miglio e mezzo -
+102194	due miglia -
+102195	tre miglia -
+102196	quattro miglia -
+102197	cinque miglia -
+102198	A - 
+102199	B - 
+102200	C - 
+102201	D - 
+102202	E - 
+102203	F - 
+102204	G - 
+102205	H - 
+102206	I - 
+102207	J - 
+102208	K - 
+102209	L - 
+102210	M - 
+102211	N - 
+102212	O - 
+102213	P - 
+102214	Q - 
+102215	R - 
+102216	S. 
+102217	T - 
+102218	U - 
+102219	V - 
+102220	W - 
+102221	X - 
+102222	Y - 
+102223	Z - 
+102224	A.
+102225	B.
+102226	C.
+102227	D.
+102228	E.
+102229	F.
+102230	G.
+102231	H.
+102232	I.
+102233	J.
+102234	K.
+102235	L.
+102236	M.
+102237	N.
+102238	O.
+102239	P.
+102240	Q.
+102241	R.
+102242	S.
+102243	T.
+102244	U.
+102245	V.
+102246	W.
+102247	X.
+102248	Y.
+102249	Z.
+102300	dieci iarde -
+102301	venti iarde -
+102302	trenta iarde -
+102303	quaranta iarde -
+102304	cinquanta iarde -
+102305	cento iarde -
+102308	est.
+102309	Nord
+102310	sud.
+102311	ovest.
+102312	nord-est.
+102313	nord-ovest.
+102314	sud-est.
+102315	sud-ovest.
+102400	Zero.
+102401	Uno.
+102402	Due.
+102403	Tre.
+102404	Quattro.
+102405	Cinque.
+102406	Sei.
+102407	Sette.
+102408	Otto.
+102409	Nove.
+102410	Dieci.
+102411	Undici.
+102412	Dodici.
+102413	Tredici.
+102414	Quattordici.
+102415	Quindici.
+102416	Sedici.
+102417	Diciassette.
+102418	Diciotto.
+102419	Diciannove.
+102431	all'interno di -
+102432	all'interno di una struttura più ampia -
+102435	non aperta al traffico.
+102436	a traffico limitato. 
+102437	Rispettare il codice della strada, guidare con prudenza ed utilizzarei comandi vocali durante la guida.
+102441	Traffico eccessivo: ricalcolo percorso.
+102500	Zero -
+102501	Uno -
+102502	Due -
+102503	Tre -
+102504	Quattro -
+102505	Cinque -
+102506	Sei -
+102507	Sette -
+102508	Otto -
+102509	Nove -
+102510	Dieci -
+102511	Undici -
+102512	Dodici -
+102513	Tredici -
+102514	Quattordici -
+102515	Quindici -
+102516	Sedici -
+102517	Diciassette -
+102518	Diciotto -
+102519	Diciannove -
+102520	Venti.
+102521	Ventuno.
+102528	Ventotto.
+102530	Trenta.
+102531	Trentuno.
+102538	Trentotto.
+102540	Quaranta.
+102541	Quarantuno.
+102548	Quarantotto.
+102550	Cinquanta.
+102551	Cinquantuno.
+102558	Cinquantotto.
+102560	Sessanta.
+102561	Sessantuno.
+102568	Sessantotto.
+102570	Settanta.
+102571	Settantuno.
+102578	Settantotto.
+102580	Ottanta.
+102581	Ottantuno.
+102588	Ottantotto.
+102590	Novanta.
+102591	Novantuno.
+102598	Novantotto.
+102602	Venti -
+102603	Trenta -
+102604	Quaranta -
+102605	Cinquanta -
+102606	Sessanta -
+102607	Settanta -
+102608	Ottanta -
+102609	Novanta -
+102611	Cento -
+102612	Duecento -
+102613	Trecento -
+102614	Quattrocento -
+102615	Cinquecento -
+102616	Seicento -
+102617	Settecento -
+102618	Ottocento -
+102619	Novecento -
+102621	Cento.
+102622	Duecento.
+102623	Trecento.
+102624	Quattrocento.
+102625	Cinquecento.
+102626	Seicento.
+102627	Settecento.
+102628	Ottocento.
+102629	Novecento.
+102630	Mille -
+102632	Duemila -
+102633	Tremila -
+102634	Quattromila -
+102635	Cinquemila -
+102636	Seimila -
+102637	Settemila -
+102638	Ottomila -
+102639	Novemila -
+102640	Mille.
+102642	Duemila.
+102643	Tremila.
+102644	Quattromila.
+102645	Cinquemila.
+102646	Seimila.
+102647	Settemila.
+102648	Ottomila.
+102649	Novemila.
+102700	in direzione -
+102721	Ventuno -
+102728	Ventotto -
+102731	Trentuno -
+102738	Trentotto -
+102741	Quarantuno -
+102748	Quarantotto -
+102751	Cinquantuno -
+102758	Cinquantotto -
+102761	Sessantuno -
+102768	Sessantotto -
+102771	Settantuno -
+102778	Settantotto -
+102781	Ottantuno -
+102788	Ottantotto -
+102791	Novantuno -
+102798	Novantotto -
+102900	la destinazione selezionata.
+102901	La destinazione selezionata -
+102902	Proseguire su questa strada.
+102903	 traghetto a breve distanza.
+102904	e prendere la -
+102905	prendere la -
+102906	 fino ad imboccare -
+102907	 fino ad imboccare la -
+102908	sulla -
+102909	all'uscita -
+102910	l'uscita -
+102911	e imboccare -
+102912	 è a breve distanza.
+102913	Avrete raggiunto - 
+102914	all'interno di una struttura più ampia.
+102915	su -
+102916	 eseguire un'inversione a U -
+102917	l'uscita indicata.
+102918	uscita -
+102919	mantenersi sulla destra.
+102920	mantenersi sulla sinistra.
+102921	Proseguire su questa strada -
+102922	all'uscita.
+102923	Adesso - 
+102924	traghetto a breve distanza -
+102925  questa uscita -

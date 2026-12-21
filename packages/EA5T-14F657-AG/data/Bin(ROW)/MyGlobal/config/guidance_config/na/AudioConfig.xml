@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- whether Prompts (Wolverine) or TTS string (Logan)
+     Prompts or TTS -->
+<GuidanceType value="Prompts" />
+
+<!-- Whether name uses phoneme or orthography -->
+<AddressNameType value="Phoneme" />
+
+<!-- It is an estimated value for single prompt unit (like [102956]) lasting time (Millisecond), default value is 0 -->
+<EstimatedSinglePromptUnitTime value="1000" />
+
+<!-- It is an Silent Prompt Unit added in the front of the guidance prompt. Candidate "pause50","pause100","pause150","pause200" -->
+<SilentPrompt value="pause150" />
+
+<Phoneme>
+    <EscapePrefix prefix="\x1b/+" />
+    <EscapeSuffix suffix="\x1b/+" />
+
+    <!-- phoneme tag format, '[LNG=NT-%s]' or '[LNG=%s]' or empty -->
+    <PhonemeTagFormat format="[LNG=NT-%s]" />
+
+    <!-- slot prefix and postfix for wolverine, can be <TTS<slot>> or <TTS<slot2>>, '2' is the index of tts slot -->
+    <SlotGeneralFormat format="<TTS<slot%d>>" />
+    <SlotStreetFormat format="<STREETTTS<slot%d>>" />
+    <SlotCityFormat format="<CITYTTS<slot%d>>" />
+
+    <LanguagePriority>
+        <ENG priority="ENU" />
+        <FRE priority="FRC" />
+        <SPA priority="SPM" />
+    </LanguagePriority>
+</Phoneme>
+
+<RulePath>
+    <default                path="en_US" />
+    <NORTH_AMERICAN         path="en_US" />
+    <CANADIAN_FRENCH        path="fr_CA" />
+    <MEXICAN_SPANISH        path="es_MX" />
+</RulePath>
+
+<Switches>
+    <RepeatWithTone value="false" />
+    <Repeat3rdGuidance value="false" />
+    <PlayObeyLawGuidance value="true" />
+    <DistinguishRoundaboutType value="false" />
+    <AlwaysParseNumber value="true" />
+    <PreferSignpost value="true" />
+</Switches>
+
+<ThirdGuidanceBehaviour>
+    <!-- In Wolverine Project, 3rd guidance only have 2 behaviours, "Tone" or "Voice", NEVER both,
+         If user chooses "tone + voice", for the below turn types, 3rd guidance should only play "voice", 
+         for else, only "double tone" needed -->
+    
+    <!-- TurnTypeOnlyVoice value = "EFERRY_ENTER(32);EDESTINATION_LEFT(36);EDESTINATION_AHEAD(37);
+                                    EDESTINATION_RIGHT(38);EWAYPOINT_LEFT(33);EWAYPOINT_AHEAD(34);EWAYPOINT_RIGHT(35)" -->
+    <TurnTypeOnlyVoice value = "32;36;37;38;33;34;35" />
+</ThirdGuidanceBehaviour>

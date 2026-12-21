@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Services>
+    <Routing>
+        <RoutingHardAvoid enable="true"/>
+		    <ODRadiusFactor value="1.0,1.3,1.6,1.9,2.2,2.5,2.8,3.1,3.6,4.1,4.6,5.1,5.6,6.1,6.6,7.1,7.6,8.1,13.1,18.1,23.1,28.1,33.1,38.1,43.1,48.1,53.1,58.1,108.1,200.0,300.0,400.0"/>
+    </Routing>
+    <Traffic>
+        <IncidentDisplay name="from_begin" />
+    </Traffic>
+    <DynamicSpeed>
+        <TmdbCache fileCacheSize="512000" spatialIndexCacheSize="512000" attrIndexCacheSize="512000" />
+        <EdgePatternDataCache fileCacheSize="256" />
+    </DynamicSpeed>
+</Services>
+

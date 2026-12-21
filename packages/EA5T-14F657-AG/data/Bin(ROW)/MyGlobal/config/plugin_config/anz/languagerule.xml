@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<language>
+    <ExtendLanguage PreferenceCode="28" MappingLanguage="ANZ-ENG"/>
+    <ExtendLanguage PreferenceCode="3" MappingLanguage="UK-ENG"/>
+    <ExtendLanguage PreferenceCode="0" MappingLanguage="UK-ENG"/>
+</language>

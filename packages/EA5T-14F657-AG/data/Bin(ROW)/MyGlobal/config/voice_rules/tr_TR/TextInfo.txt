@@ -1,0 +1,337 @@
+﻿89100	[single tone]
+89101	[double tone]
+102003	lütfen vurgulanmış rotadan ilerleyin - 
+102004	ve ardından rota belirleme başlayacaktır.
+102006	U dönüşü yapın.
+102007	rota dışı.
+102008	rota belirleme işlemi bitirildi.
+102012	ve ardından
+102013	rota belirleme başlayacaktır.
+102014	ulaştınız.
+102015	varış noktanızda - 
+102016	ara noktanızda - 
+102017	dikkat -
+102018	feribotla geçiş ileride.
+102019	varış noktanız -
+102020	ileride.
+102021	ara noktanız -
+102023	sağda - 
+102025	ileride -
+102026	solda - 
+102027	feribotla - 
+102028	geçiş.
+102029	geçiş ileride.
+102030	mevcut yol üzerinde - 
+102031	varış noktanıza.
+102032	ara noktanıza.
+102033	kavşağa.
+102034	mevcut yol üzerinde.
+102035	sağa dönün -
+102037	sola dönün -
+102038	yapın -
+102039	hafif -
+102040	sağ -
+102042	sol -
+102043	keskin -
+102044	düz sürmeye devam edin.
+102047	sağa dönün.
+102048	sola dönün.
+102049	dönün.
+102050	kavşağa girmeye hazırlanın ve -
+102052	çıkışı.
+102054	birinci -
+102055	ikinci -
+102056	üçüncü - 
+102057	dördüncü - 
+102058	beşinci - 
+102059	altıncı - 
+102060	yedinci - 
+102061	sekizinci - 
+102062	dokuzuncu - 
+102063	onuncu - 
+102064	onbirinci - 
+102065	onikinci - 
+102066	belirtilen
+102067	çıkışı -
+102051	alın -
+102068	ilerleyin
+102074	üzerinde ilerleyin
+102075	üzerine
+102076	üzerinde
+102078	devam edin
+102084	çıkış üzerine - 
+102085	çıkışı üzerinde.
+102086	sonra gelen çıkıştan 
+102087	ikinci çıkıştan
+102088	üçüncü çıkıştan
+102089	belirtilen çıkıştan.
+102092	dönün - 
+102093	düz sürmeye devam edin - 
+102094	sağdan gitmek için
+102095	soldan gitmek için
+102096	rota hesaplaması başarısız oldu. 
+102098	rota hesaplanıyor
+102099	bulunduğunuz noktaya çok yakın olduğu için varış noktanız veya ara noktanız için rota sağlanamıyor.  
+102100	lütfen haritaya bakın.
+102102	hazırlanın - 
+102103	mevcut yol üzerinde ilerleyin.
+102104	alın
+102105	ileride.
+102106	ve ardından - 
+102107	çıkıştan - 
+102108	çıkıştan - 
+102109	çıkıştan.
+102110	mümkünse - 
+102111	belirtilen çıkıştan - 
+102112	bir yol üzerine yerleştirildi - 
+102113	U dönüşü -
+102114	şimdi -
+102116	üzerinde
+102117	çıkışı üzerinde - 
+102150	on metre
+102151	yirmi metre
+102152	otuz metre
+102153	kırk metre
+102154	elli metre
+102155	yüz metre
+102156	yüz elli metre
+102157	iki yüz metre
+102158	üç yüz metre
+102159	dört yüz metre
+102160	beş yüz metre
+102161	altı yüz metre
+102162	yedi yüz metre
+102163	sekiz yüz metre
+102164	dokuz yüz metre
+102165	bir nokta bir kilometre
+102166	bir nokta iki kilometre
+102167	bir nokta üç kilometre
+102168	bir nokta dört kilometre
+102169	bir nokta beş kilometre
+102170	bir kilometre
+102171	bir buçuk  kilometre
+102172	iki kilometre
+102173	üç kilometre
+102174	dört kilometre
+102175	beş kilometre
+102176	altı kilometre
+102177	yedi kilometre
+102178	sekiz kilometre
+102179	dokuz kilometre
+102180	on kilometre
+102181	onda bir mil
+102182	onda iki mil
+102183	onda üç mil
+102184	onda dört mil
+102185	yarım mil
+102186	onda altı mil
+102187	onda yedi mil
+102188	onda sekiz mil
+102189	onda dokuz mil
+102190	dörtte bir mil
+102191	bir mil
+102192	bir çeyrek mil
+102193	bir buçuk mil
+102194	iki mil
+102195	üç mil
+102196	dört mil
+102197	beş mil
+102198	A - 
+102199	B - 
+102200	C - 
+102201	D - 
+102202	E - 
+102203	F - 
+102204	G - 
+102205	H - 
+102206	I - 
+102207	J - 
+102208	K - 
+102209	L - 
+102210	M - 
+102211	N - 
+102212	O - 
+102213	P - 
+102214	Q - 
+102215	R - 
+102216	S -
+102217	T - 
+102218	U - 
+102219	V - 
+102220	W - 
+102221	X - 
+102222	Y - 
+102223	Z - 
+102224	A.
+102225	B.
+102226	C.
+102227	D.
+102228	E.
+102229	F.
+102230	G.
+102231	H.
+102232	I.
+102233	J.
+102234	K.
+102235	L.
+102236	M.
+102237	N.
+102238	O.
+102239	P.
+102240	Q.
+102241	R.
+102242	S.
+102243	T.
+102244	U.
+102245	V.
+102246	W.
+102247	X.
+102248	Y.
+102249	Z.
+102300	on yarda
+102301	yirmi yarda
+102302	otuz yarda
+102303	kırk yarda
+102304	elli yarda
+102305	yüz yarda
+102308	doğu.
+102309	kuzey.
+102310	güney.
+102311	batı.
+102312	kuzeydoğu.
+102313	kuzeybatı.
+102314	güneydoğu.
+102315	güneybatı.
+102431	içerisindeki 
+102432	geniş bir alan - 
+102435	araç ulaşımı olmayan
+102436	kısıtlı ulaşıma sahip
+102437	trafik kurallarına uyun, tetikte olun ve araç kullanırken sesli komut sistemini kullanın.
+102441	trafik nedeniyle sistem rotası değiştiriliyor.
+102500	sıfır.
+102501	bir.
+102502	iki.
+102503	üç.
+102504	dört.
+102505	beş.
+102506	altı.
+102507	yedi.
+102508	sekiz
+102509	dokuz.
+102510	on.
+102511	on bir.
+102512	on iki.
+102513	on üç.
+102514	on dört.
+102515	on beş.
+102516	on altı.
+102517	on yedi.
+102518	on sekiz.
+102519	on dokuz.
+102520	yirmi.
+102521	otuz.
+102522	kırk.
+102523	elli.
+102524	altmış.
+102525	yetmiş.
+102526	seksen.
+102527	doksan.
+102528	yüz.
+102529	iki yüz.
+102530	üç yüz.
+102531	dört yüz.
+102532	beş yüz.
+102533	altı yüz.
+102534	yedi yüz.
+102535	sekiz yüz.
+102536	dokuz yüz.
+102537	bin.
+102538	iki bin.
+102539	üç bin.
+102540	dört bin.
+102541	beş bin.
+102542	altı bin.
+102543	yedi bin.
+102544	sekiz bin.
+102545	dokuz bin.
+102546	sıfır -
+102547	bir -
+102548	iki -
+102549	üç -
+102550	dört -
+102551	beş -
+102552	altı -
+102553	yedi -
+102554	sekiz -
+102555	dokuz -
+102556	on -
+102557	on bir -
+102558	on iki -
+102559	on üç -
+102560	on dört -
+102561	on beş -
+102562	on altı -
+102563	on yedi -
+102564	on sekiz -
+102565	on dokuz -
+102566	yirmi -
+102567	otuz -
+102568	kırk -
+102569	elli -
+102570	altmış -
+102571	yetmiş -
+102572	seksen -
+102573	doksan -
+102574	yüz -
+102575	iki yüz -
+102576	üç yüz -
+102577	dört yüz -
+102578	beş yüz -
+102579	altı yüz -
+102580	yedi yüz -
+102581	sekiz yüz -
+102582	dokuz yüz -
+102583	bin -
+102584	iki bin -
+102585	üç bin -
+102586	dört bin -
+102587	beş bin -
+102588	altı bin -
+102589	yedi bin -
+102590	sekiz bin -
+102591	dokuz bin -
+102700	yönüne - 
+102701	ten -  
+102702	tan - 
+102704	ilerleyin.
+102705	kavşakta - 
+102706	ara noktanıza - 
+102707	varış noktanıza - 
+102708	mümkünse.
+102709	hazırlanın.
+102710	sağa dönüş - 
+102711	sola dönüş - 
+102712	yapın.
+102713	alın.
+102714	üzerine
+102715	çıkış üzerine
+102716	çıkışı üzerine
+102717	üzerinde
+102718	üzerine
+102719	yönüne 
+102720	sağdan gidin.
+102721	soldan gidin.
+102101	de -
+102722	düz sürmeye devam etmek için
+102723	yapmak için
+102724	sola dönmek için
+102725	sağa dönmek için
+102726	sağa
+102727	sola
+102728	bir dönüş
+102729	sağda.
+102730	solda.
+102731	feribotla geçiş mevcuttur.
+102732	kavşağa girmek için hazırlanın ve -
+102733	U dönüşü yapın -
+102734	feribotla geçiş ileride - 

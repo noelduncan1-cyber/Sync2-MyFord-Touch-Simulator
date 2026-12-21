@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Region>	
+  	<NA>
+      <DefaultZoom zoom = "3" /> <!--default, all POIs shown on 0.5miles(500m)--> 
+	  <MovieTheater ID = "121" /> <!--only NA support movie theater dynamic show time-->
+	  <Parkinglots ID = "71,72" />
+	  <Fuelstation ID = "60" />
+	  <ElectricCharge ID = "64" />
+	  <ExitPOI VehicleType = "Gasoline" ID = "1001,60,48,77" /> <!--EXIT POI categories for different vehicle energy type(Gas / Eletric / Hybrid)-->
+	  <ExitPOI VehicleType = "Electircal" ID = "1001,64,48,77" />
+	  <ExitPOI VehicleType = "Hybrid" ID = "1001,60,64,48,77" />	  	
+	  <SpecialAllChild ID = "1,56"/>
+	  <SpecialZoomCategory 	zoom = "4" ID = "60, 87" /> <!--fuel station and rest area set to higher zoom)-->
+	  <SpecialZoomCategory VehicleType = "Electircal" zoom = "7" ID = "64" /> <!--charge station set to highe zoom-->
+	  <SpecialZoomCategory VehicleType = "Hybrid" zoom = "7" ID = "64" /> <!--charge station set to highe zoom-->
+	</NA>
+	<EU>
+    <DefaultZoom zoom = "3" /> <!--default, all POIs shown on 0.5miles(500m)--> 
+	  <Parkinglots ID = "71,72" />
+	  <ElectricCharge ID = "195" /> 
+	  <Fuelstation ID = "61,76,241,62,240,64,65" />
+	  <ExitPOI VehicleType = "Gasoline" ID = "1001,61,76,241,62,240,64,65,48,77" />
+	  <ExitPOI VehicleType = "Electircal" ID = "1001,195,48,77" />
+	  <ExitPOI VehicleType = "Hybrid" ID = "1001,61,76,241,62,240,64,65,195,48,77" />
+	  <SpecialAllChild ID = "1,60" />	
+	  <SpecialZoomCategory 	zoom = "4" ID = "61,76,241,62,240,64,65,87" /> <!--fuel station and rest area set to higher zoom)-->
+	  <SpecialZoomCategory VehicleType = "Electircal" zoom = "7" ID = "195" /> <!--charge station set to highe zoom-->
+	  <SpecialZoomCategory VehicleType = "Hybrid" zoom = "7" ID = "195" /> <!--charge station set to highe zoom-->	  
+	</EU>		    	
+	<SA>	
+      <DefaultZoom zoom = "3" /> <!--default, all POIs shown on 0.5miles(500m)-->     	
+	  <Parkinglots ID="71,72" />
+	  <Fuelstation ID="60" />
+	  <ExitPOI VehicleType = "Gasoline" ID = "1001,60,77,48" />
+	  <ExitPOI VehicleType = "Electircal" ID = "1001,60,77,48" />
+	  <ExitPOI VehicleType = "Hybrid" ID = "1001,60,77,48" />
+	  <SpecialAllChild ID = "1" />	
+	</SA>
+	<CN>
+      <DefaultZoom zoom = "3" /> <!--default, all POIs shown on 0.5miles(500m)--> 
+	  <Parkinglots ID = "34" />
+	  <Fuelstation ID = "32,33" />
+	  <ExitPOI VehicleType = "Gasoline" ID = "1001,7,32,33,1008" />
+	  <ExitPOI VehicleType = "Electircal" ID = "1001,7,32,33,1008" />
+	  <ExitPOI VehicleType = "Hybrid" ID = "1001,7,32,33,1008" />
+	  <SpecialAllChild ID = "1,28,31,48" />	
+	</CN>	
+	<MEA>
+      <DefaultZoom zoom = "3" /> <!--default, all POIs shown on 0.5miles(500m)--> 
+	  <Parkinglots ID = "71" />
+	  <Fuelstation ID = "60" />
+	  <ExitPOI VehicleType = "Gasoline" ID = "60,77" />
+	  <ExitPOI VehicleType = "Electircal" ID = "60,77" />
+	  <ExitPOI VehicleType = "Hybrid" ID = "60,77" />
+	  <SpecialAllChild ID = "1" />	
+	</MEA>
+	<ANZ>	
+      <DefaultZoom zoom = "3" /> <!--default, all POIs shown on 0.5miles(500m)-->     	
+	  <Parkinglots ID="71,72" />
+	  <Fuelstation ID="60" />
+	  <ExitPOI VehicleType = "Gasoline" ID = "1001,60,77,48" />
+	  <ExitPOI VehicleType = "Electircal" ID = "1001,64,77,48" />
+	  <ExitPOI VehicleType = "Hybrid" ID = "1001,60,64,77,48" />
+	  <SpecialAllChild ID = "1" />	
+	</ANZ>	
+</Region>

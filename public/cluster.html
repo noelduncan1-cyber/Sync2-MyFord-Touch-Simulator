@@ -1,0 +1,777 @@
+<!doctype html><meta charset=utf-8><title>Gauge Cluster</title>
+<style>
+@font-face{font-family:FL;src:url(cluster/font-light.ttf)}
+@font-face{font-family:FR;src:url(cluster/font-roman.ttf)}
+/* Physical-size scale : canvas backing stays
+   native 480x272, CSS scales down to 426x241 -- the real 4.2"
+   cluster display's size relative to SYNC's 8" screen at the
+   800x480 size the user actually runs (math in electron/main.js).
+   Normal framed window with title bar. */
+body{margin:0;background:#000;overflow:hidden;width:426px;height:241px}
+canvas{width:426px;height:241px;display:block;outline:none}
+</style>
+<canvas id=c width=480 height=272 tabindex=0></canvas><script>
+'use strict';
+/* GT4T 480x272 RHS cluster, descriptor-driven recreation.
+   GROUNDED: text bbox/pt/justify/text_extent_h below are GENERATED from
+   bundle2 rhs-text-fields.csv by cluster-proof/gen_descriptor_table.py
+   (field+object_index in each row) -- never hand-guess; regenerate to
+   verify. pt = px. Deck transforms (the layout data, as proof
+   renderer): x_screen=bbox_x; title746 y=bbox_y; list993/bottom760
+   y_top=272-bbox_y2; content778 y_top=229-bbox_y2 (229 fitted +-3px).
+   Vertical centering = approved category-menu rule: extent-inset
+   y=sy1+ceil((bbox_h-text_extent_h)/2). No truncation to bbox_w
+   (runtime text overflows design bboxes in refs). Song title and
+   artist truncate to 19 characters . Images are decoded GT4T assets, unscaled.
+   SAMPLED/INFERRED (labeled): display colors below sampled from refs
+   (stored list colors are not display colors); selected=white,
+   unselected=wing color. Climate temp stored black, rendered white.
+   ALL image x/y placement is fitted (descriptor image x/y are all 0):
+   highlight 657 x123, chevron 658, compass housing/rose/road lines,
+   bluetooth icon 650, climate fan icon 950/bars 928 lit/941 grey +
+   up/down triangles 936/935 (placement fitted, see climate draw).
+   Sources list has NO scroll arrows . Selector glyph 951-961 placement descriptor-
+   grounded (obj1375 bbox 88,231,127,263 -> screen 88,9; leaves
+   L90,19 R121,19 D103,34 U103,9 center97,17).
+   KEY-ON/SPLASH: no Ford oval/splash asset exists in the GT4T bundles
+   (970 descriptors, 14 fullscreen images all accounted; DS7T oval is a
+   different cluster and is NOT faked in). Boot = img-0647 blue glow
+   fade only. the user: cluster glow and SYNC DM8 open screen
+   show at the same time because they match (logo-less blue glow
+   family; NOT same artwork -- DM8 open img is pale/even, cluster
+   glow dark/right-weighted, see cluster-proof/cluster-vs-dm8.png).
+   So app.js broadcasts clusterKeyOn the moment playBootOrder starts
+   the DM8 open animation, and the glow fades over that animation's
+   exact duration (734ms, ffprobe Raptor_DM8_Open_Anim.mp4/webm),
+   then the remembered screen (below). Standalone open (Ctrl+G, no
+   boot) uses same 734ms. GT4T-internal sequencing still UNPROVEN.
+   Optional alpha-veil fade (966/967) not used.
+   KEY-OFF/GOODBYE : SYNC restart/shutdown/exit
+   sends clusterKeyOff; the cluster glows OUT with the same
+   official img-0647 (alpha decreasing) then sits black ('off')
+   until the next clusterKeyOn. PROVEN: img-0647 is the key-on
+   glow asset and 734ms is the DM8 open duration. INFERRED: that
+   key-off is the reverse glow at the same duration -- no GT4T
+   departure asset/sequencing exists in the bundles, so nothing
+   else is invented. Screen memory captures the pre-off screen.
+   SCREEN MEMORY : on exit/reopen the cluster
+   returns to the last screen it was on. UI state (screen, category,
+   source selection/window, phone selection, climate focus) saves
+   to /api/state clusterUi -> userData/sync2-state.json, the same
+   durable file app.js uses (localStorage is per-origin and the
+   Electron port is random each launch, so it cannot be primary;
+   kept only as a same-session mirror/fallback). Call screens are
+   transient and never restored: exiting mid-call remembers the
+   pre-call screen instead. Content (song/source/climate) is NOT
+   saved here -- the clusterState bridge refreshes it, so a stale
+   remembered screen never shows stale song data. */
+const x=c.getContext('2d'),I={};
+[647,650,653,654,655,656,657,658,782,783,786,787,928,935,936,941,950,
+ 951,952,953,954,955,956,957,958,959,960,961].forEach(n=>{
+  I[n]=new Image();I[n].src='cluster/img-0'+n+'.png';
+  I[n].onload=()=>{lastHash='';requestDraw()};});
+/* Descriptor table: [bbox_x1,bbox_y1,bbox_x2,bbox_y2,pt,justify,
+   text_extent_h,deck,font(L=45Lt,R=55Roman),field,object_index] */
+const F={
+ title:[267,1,455,43,31,'right',41,'title746','L','RHS_COMMON_TITLE',749],
+ oat:[108,11,140,48,27,'right',35,'bottom760','L','RhsOAT',763],
+ compass:[167,11,212,48,27,'center',35,'bottom760','L','RHS_COMPASS',766],
+ clock:[385,12,455,49,27,'right',35,'bottom760','L','GLOBAL_CLOCK',777],
+ root1:[132,179,297,216,27,'left',35,'list993','L','LIST_RHS_ROOT_Line1',1019],
+ root2:[132,140,297,177,27,'left',35,'list993','L','LIST_RHS_ROOT_Line2',1014],
+ root3:[132,102,297,138,27,'left',35,'list993','L','LIST_RHS_ROOT_Line3',1009],
+ root4:[131,62,296,99,27,'left',35,'list993','L','LIST_RHS_ROOT_Line4',1004],
+ tracks:[120,135,177,171,27,'left',35,'content778','L','SONG_TRACKS_IND',783],
+ elapsed:[396,136,451,172,27,'right',35,'content778','L','SONG_ELPSD_TIME',785],
+ songUpper:[136,44,279,74,22,'left',29,'content778','L','RhsEnt_ARTIST_FIELD',790],
+ songLower:[136,10,291,47,27,'left',35,'content778','L','RhsEnt_TITLE_FIELD',788],
+ ent1:[132,180,173,217,27,'left',35,'list993','L','LIST_RHS_ENT_Line1',1071],
+ ent2:[132,142,171,179,27,'left',35,'list993','L','LIST_RHS_ENT_Line2',1066],
+ ent3:[132,103,188,139,27,'left',35,'list993','L','LIST_RHS_ENT_Line3',1061],
+ ent4:[132,64,198,101,27,'left',35,'list993','L','LIST_RHS_ENT_Line4',1056],
+ entCol1:[227,180,244,217,27,'left',35,'list993','L','LIST_RHS_ENT_Col1',1035],
+ entCol2:[258,179,274,216,27,'left',35,'list993','L','LIST_RHS_ENT_Col2',1031],
+ addSrcs:[108,59,418,89,22,'left',29,'list993','R','LIST_RHS_ENT_ADD_SRCS_ON_TOUCH',1051],
+ street:[198,6,378,43,27,'center',35,'content778','L','RhsNav_CurrentStreetName',922],
+ phn1:[133,180,169,217,27,'left',35,'list993','L','LIST_RHS_PHN_Line1',1181],
+ phn2:[133,142,169,179,27,'left',35,'list993','L','LIST_RHS_PHN_Line2',1160],
+ phn3:[133,104,169,140,27,'left',35,'list993','L','LIST_RHS_PHN_Line3',1139],
+ phn4:[133,66,169,102,27,'left',35,'list993','L','LIST_RHS_PHN_Line4',1118],
+ phone1:[152,136,319,179,31,'left',41,'content778','L','PHONE_LINE_1',918],
+ phone2:[151,100,347,143,31,'left',41,'content778','L','PHONE_LINE_2',916],
+ callOpt1:[223,142,322,178,27,'center',35,'list993','L','RhsPhoneLstE_1',1226],
+ callOpt2:[155,105,390,141,27,'center',35,'list993','L','RhsPhoneLstE_2',1222],
+ callOpt3:[217,68,329,105,27,'center',35,'list993','L','RhsPhoneLstE_3',1218],
+ incomingCall:[241,11,462,48,27,'right',35,'bottom760','L','INCOMING_CALL',772],
+ activeCall:[284,11,462,48,27,'right',35,'bottom760','L','ACTIVE_CALL',774],
+ callDur:[375,1,454,44,31,'right',41,'title746','L','PHONE_TITLE_CALLDURATION',759],
+ climTemp:[178,115,235,168,39,'center',51,'list993','L','CLIMATE_TEMP_VAL',1329],
+ climDeg:[224,126,245,163,27,'left',35,'list993','L','degrees_symbol',1336],
+ climUnit:[234,120,251,157,27,'left',35,'list993','L','Temp_Unit_F',1335],
+ climAuto:[338,115,444,168,39,'center',51,'list993','L','RhsCLIMATE_AUTO',1356],
+ climOff:[246,71,319,124,39,'center',51,'content778','L','CLIMATE_OFF',983],
+ bt1:[208,97,399,133,27,'left',35,'content778','L','BLU_TOOTH_1_',842],
+ bt2:[207,65,406,101,27,'left',35,'content778','L','BLU_TOOTH_2_',840],
+};
+const DECK_C={list993:272,content778:229,bottom760:272,title746:null};
+const WHITE='#fff';
+/* Sampled wing/list colors (not descriptor fact): ent/nav/phone/climate */
+/* Category is Compass, not Navigation, until nav exists : compass screen only, green wing kept. */
+const CATS=[
+ {label:'Entertainment',wing:653,color:'#f02a4a',screen:'now'},
+ {label:'Compass',wing:655,color:'#2ec27e',screen:'compass'},
+ {label:'Phone',wing:654,color:'#f2d13c',screen:'phone'},
+ {label:'Climate',wing:656,color:'#3a9ad9',screen:'climate'}];
+/* Source order/labels per the user: AM, FM, SIRIUS, CD, USB,
+   Bluetooth Audio. SIRIUS casing matches strategy string. */
+const SOURCES=[['am','AM'],['fm','FM'],['sirius','SIRIUS'],['cd','CD'],
+ ['usb','USB'],['bt','Bluetooth Audio']];
+const PHONE_LIST=['All Calls','Incoming Calls','Outgoing Calls','Missed Calls'];
+
+let screen='keyon',cat=0,catWin=0,srcSel=0,srcWin=0,phoneSel=0,callSel=0;
+let climSel='temp'; // climate focus 'temp'|'fan', left/right moves
+let S=null;                 // last clusterState broadcast payload
+let prev=null;              // screen to restore after a call
+let callDismissed=false;    // reject/hangup sent; don't re-force call screen
+let tempOverride=null;      // {v,at} optimistic climate temp
+let fanOverride=null;       // {v,at} optimistic climate fan
+let sourceOverride=null;    // {id,label,at} optimistic source switch
+let boot=Date.now();        // key-on glow start (DM8 open start)
+let keyonDur=734;           // DM8 open anim duration ms (ffprobe)
+let keyonTimer=null;
+let keyoffTimer=null;
+let lastHash='',rafPending=false;
+/* Screen memory: restoreTarget is where the key-on glow lands.
+   Default menu until saved state loads (fetch below, normally well
+   inside the 734ms glow); a DM8 re-boot from a live screen captures
+   that screen as the target. Boot animation always plays first
+    -- memory only chooses the landing screen. */
+const RESTORABLE=['menu','now','sources','compass','phone','climate'];
+let restoreTarget='menu';
+let restoreLoaded=false;    // saved state fetch settled (ok or not)
+let navigated=false;        // user moved before restore landed
+let lastSavedUi='';
+const clampInt=(v,lo,hi,d)=>{v=Math.round(Number(v));
+  return isNaN(v)?d:Math.max(lo,Math.min(hi,v))};
+function uiSnapshot(){
+  /* Effective screen to remember: never keyon/incoming/active.
+     Mid-call remembers the pre-call screen; during glow remembers
+     the landing target. */
+  let scr=screen,c=cat;
+  if(screen==='keyon'||screen==='keyoff'||screen==='off')scr=restoreTarget;
+  else if(screen==='incoming'||screen==='active'){
+    scr=prev&&RESTORABLE.includes(prev.screen)?prev.screen:'phone';
+    c=prev?prev.cat:2;
+  }
+  return {screen:scr,cat:clampInt(c,0,CATS.length-1,0),catWin:0,
+    srcSel:clampInt(srcSel,0,SOURCES.length-1,0),
+    srcWin:clampInt(srcWin,0,SOURCES.length-4,0),
+    phoneSel:clampInt(phoneSel,0,PHONE_LIST.length-1,0),
+    climSel:climSel==='fan'?'fan':'temp'};
+}
+function persistUi(beacon){
+  /* Never save defaults over saved state before the load settles
+     (closing during the first glow must not erase the memory). */
+  if(!restoreLoaded&&!navigated)return;
+  const ui=uiSnapshot(),json=JSON.stringify(ui);
+  if(json===lastSavedUi&&!beacon)return;
+  lastSavedUi=json;
+  try{localStorage.setItem('sync2-cluster-ui',json)}catch(e){}
+  const payload=JSON.stringify({clusterUi:ui});
+  try{
+    if(beacon&&typeof navigator!=='undefined'&&navigator.sendBeacon&&
+       navigator.sendBeacon('/api/state',
+         new Blob([payload],{type:'application/json'})))return;
+    if(typeof fetch==='function')
+      fetch('/api/state',{method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:payload,keepalive:true}).catch(()=>{});
+  }catch(e){}
+}
+function applyRestoredUi(ui){
+  if(!ui||typeof ui!=='object')return;
+  cat=clampInt(ui.cat,0,CATS.length-1,0);catWin=0;
+  srcSel=clampInt(ui.srcSel,0,SOURCES.length-1,0);
+  srcWin=clampInt(ui.srcWin,0,SOURCES.length-4,0);
+  if(srcSel<srcWin)srcWin=srcSel;
+  if(srcSel>srcWin+3)srcWin=srcSel-3;
+  phoneSel=clampInt(ui.phoneSel,0,PHONE_LIST.length-1,0);
+  climSel=ui.climSel==='fan'?'fan':'temp';
+  restoreTarget=RESTORABLE.includes(ui.screen)?ui.screen:'menu';
+  lastSavedUi=JSON.stringify(uiSnapshot());
+  if(screen==='incoming'||screen==='active')
+    prev={screen:restoreTarget,cat,catWin:0};
+  else if(screen!=='keyon'&&!navigated)screen=restoreTarget;
+  /* screen==='keyon': glow finishes first, timer lands on target. */
+}
+function loadRestoredUi(){
+  const fromLocal=()=>{try{return JSON.parse(
+    localStorage.getItem('sync2-cluster-ui')||'null')}catch(e){return null}};
+  const done=ui=>{restoreLoaded=true;
+    if(navigated){persistUi();return} // user's screen wins, save it
+    applyRestoredUi(ui||fromLocal());lastHash='';requestDraw()};
+  if(typeof fetch!=='function'){done(null);return}
+  fetch('/api/state').then(r=>r.ok?r.json():null)
+    .then(st=>done(st&&st.clusterUi)).catch(()=>done(null));
+}
+function startKeyOff(dur){
+  /* SYNC departing (restart/shutdown/exit): remember the live
+     screen, glow out, then black until key-on. Already off =
+     stay off (shutdown followed by exit must not re-glow). */
+  if(screen==='off'||screen==='keyoff')return;
+  restoreTarget=uiSnapshot().screen;
+  persistUi();
+  boot=Date.now();
+  keyonDur=Number(dur)>0?Number(dur):734;
+  screen='keyoff';
+  if(keyonTimer)clearTimeout(keyonTimer);
+  if(keyoffTimer)clearTimeout(keyoffTimer);
+  keyoffTimer=setTimeout(()=>{if(screen==='keyoff'){
+    screen='off';requestDraw()}},keyonDur);
+  lastHash='';requestDraw();
+}
+function startKeyOn(dur){
+  /* Re-boot (DM8/brand switch) from a live screen returns to that
+     screen after the glow; first boot keeps the restored target.
+     From keyoff/off the pre-off restoreTarget already stands. */
+  if(screen!=='keyon'&&screen!=='keyoff'&&screen!=='off')
+    restoreTarget=uiSnapshot().screen;
+  if(keyoffTimer)clearTimeout(keyoffTimer);
+  boot=Date.now();
+  keyonDur=Number(dur)>0?Number(dur):734;
+  screen='keyon';
+  if(keyonTimer)clearTimeout(keyonTimer);
+  keyonTimer=setTimeout(()=>{if(screen==='keyon'){
+    screen=restoreTarget;persistUi();requestDraw()}},keyonDur);
+  lastHash='';requestDraw();
+}
+
+function sy1(key){const f=F[key],C=DECK_C[f[7]];return C===null?f[1]:C-f[3]}
+/* Title grey: descriptor RHS_COMMON_TITLE stored #ffffff, but the user's
+   real-car photo (2026-12-21) title core samples dimmer/blue-grey
+   (mean RGB 208,225,230) than other white text (233,237,231) and
+   the user: title should be grey. Sampled/inferred, not descriptor. */
+const TITLE_GREY='#c7ccd1';
+function text(key,s,color){
+  if(s==null||s==='')return;
+  const f=F[key],C=DECK_C[f[7]];
+  const top=C===null?f[1]:C-f[3];
+  /* Font weight: descriptors name 45 Lt, but the user's real-car photo
+     of this exact screen measures Roman: stem runs ~7-10 photo px
+     at ~2.14x scale = 3.2-4.6 screen px (45 Lt PIL stems 2px, 55
+     Roman 3px); widths/scale match Roman (title 403/2.14=188 vs
+     Roman 190/Light 182; Lonely 135/2.14=63 vs Roman 62/Light 59;
+     Justin 507/2.14=237 vs Roman 233/Light 224). Deployed Light
+     canvas was already heavier than PIL proof (title ink 1126 vs
+     923) yet thinner than real. Roman PIL proof matched the user's
+     eye, but live Chromium/DirectWrite renders ~22% heavier ink
+     than PIL, so Roman live looked bold/bulky .
+     All text therefore renders 45 Light in canvas: Light live
+     ~= Roman proof weight. the user approved the Light candidate. */
+  x.font=f[4]+'px FL';
+  x.fillStyle=color||(key==='title'?TITLE_GREY:WHITE);x.textAlign='left';
+  /* Baseline calibrated to approved PIL proof .
+     PIL anchor 'la': y is ascender top, baseline=y+ascent where
+     ascent=ceil(hhea.ascent/upem*pt) (FL 967/1000, FR 1993/2048;
+     PIL getmetrics 22/27/31/39pt -> 22/27/30/38). Canvas
+     textBaseline='top' is em-square top, NOT ascender top, so it
+     placed cap-height ~3px above proof. Use explicit alphabetic
+     baseline = proof y + PIL ascent: identical glyph placement. */
+  x.textBaseline='alphabetic';
+  const w=x.measureText(s).width;
+  const px=f[5]==='right'?f[2]-w:f[5]==='center'?(f[0]+f[2]-w)/2:f[0];
+  const py=top+Math.ceil(((f[3]-f[1])-f[6])/2); // extent-inset, approved rule
+  const ascent=Math.ceil(967/1000*f[4]); // FL hhea, all text Light
+  x.fillText(s,px,py+ascent);
+}
+function img(n,px,py){const im=I[n];if(im&&im.complete&&im.naturalWidth)x.drawImage(im,px,py)}
+function highlight(rowKey,chevron){
+  const y=sy1(rowKey);img(657,123,y+1);if(chevron)img(658,408,y+10);
+}
+/* Selector diamond 951-961, placement fitted from prior recreation;
+   proof renders omit it (no placement descriptor). Arrows show the
+   directions that do something on the current screen. */
+function selector(l,r,u,d){
+  /* Descriptor-grounded (obj1375): shadow951 88,9; L952/953 90,19;
+     R954/955 121,19; D956/957 103,34; U958/959 103,9; center
+     960grey/961lit 97,17. Per-screen lit logic inferred from pad
+     behavior (flagged); assets/positions are firmware data. */
+  img(951,88,9);img(l?953:952,90,19);img(r?955:954,121,19);
+  img(d?957:956,103,34);img(u?959:958,103,9);
+  img((l||r||u||d)?961:960,97,17);
+}
+function clockStr(){const d=new Date();return (d.getHours()%12||12)+':'+
+  String(d.getMinutes()).padStart(2,'0')}
+function cardinal(h){if(h==null||isNaN(h))return'';
+  return['N','NE','E','SE','S','SW','W','NW'][Math.round((((h%360)+360)%360)/45)%8]}
+function footer(rightKey,rightText,hideCompass){
+  const oat=S&&S.outsideTempF!=null?Math.round(S.outsideTempF)+'°':'--°';
+  text('oat',oat);
+  if(!hideCompass)text('compass',cardinal(S&&S.heading));
+  if(rightKey)text(rightKey,rightText);else text('clock',clockStr());
+}
+function listDraw(items,sel,win,slotKeys,color,chevron){
+  slotKeys.forEach((key,i)=>{
+    const idx=win+i;if(idx>=items.length)return;
+    if(idx===sel)highlight(key,chevron);
+    text(key,items[idx],idx===sel?WHITE:color);
+  });
+}
+function effSourceId(){
+  if(sourceOverride&&Date.now()-sourceOverride.at<8000)return sourceOverride.id;
+  return (S&&S.sourceId)||'usb';
+}
+function effSourceLabel(){
+  if(sourceOverride&&Date.now()-sourceOverride.at<8000)return sourceOverride.label;
+  return (S&&S.sourceLabel)||'USB';
+}
+function effFan(){
+  if(fanOverride&&Date.now()-fanOverride.at<3000)return fanOverride.v;
+  return S&&S.climate?S.climate.fan:null;
+}
+function effTemp(){
+  if(tempOverride&&Date.now()-tempOverride.at<3000)return tempOverride.v;
+  return S&&S.climate?S.climate.temp:null;
+}
+function songPos(){
+  /* Broadcast position + elapsed while playing, capped at duration.
+     No local increment: every value derives from the last broadcast. */
+  if(!S||!S.song)return 0;
+  let p=Number(S.song.positionSec)||0;
+  if(S.song.playing&&S.ts)p+=(Date.now()-S.ts)/1000;
+  const dur=Number(S.song.durationSec)||0;
+  if(dur>0)p=Math.min(p,dur);
+  return Math.max(0,p);
+}
+const fmtT=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+/* 19-character limit, song title + artist . */
+const trunc19=s=>String(s||'').slice(0,19);
+function callObj(){return (S&&S.call)||{state:'idle'}}
+
+/* the user: real cluster says "Audio off" centered
+   on the entertainment screen when audio is off (valet). */
+function audioOff(){
+  x.font='27px FL';x.fillStyle=WHITE;x.textAlign='center';
+  x.textBaseline='middle';x.fillText('Audio off',288,136);
+  x.textAlign='left';x.textBaseline='alphabetic';
+}
+function draw(){
+  x.fillStyle='#000';x.fillRect(0,0,480,272);
+  if(screen==='keyon'){
+    const a=Math.min(1,(Date.now()-boot)/keyonDur);
+    x.globalAlpha=a;img(647,0,0);x.globalAlpha=1;return;
+  }
+  if(screen==='keyoff'){
+    const a=Math.max(0,1-(Date.now()-boot)/keyonDur);
+    x.globalAlpha=a;img(647,0,0);x.globalAlpha=1;return;
+  }
+  if(screen==='off')return; // black until next key-on
+  const inCall=screen==='incoming'||screen==='active';
+  const catDef=inCall?CATS[2]:CATS[cat];
+  img(catDef.wing,0,0);
+  const col=catDef.color;
+  if(screen==='menu'){
+    /* All 4 categories on one page . Descriptor rows root1-4 pitch 39px (tops
+       56/95/134/173, Line4 bbox y62-99 -> screen 173-210), which
+       fits above footer (top 224) with no pitch change needed. */
+    selector(false,true,true,true);
+    listDraw(CATS.map(k=>k.label),cat,0,['root1','root2','root3','root4'],col,true);
+    footer();
+  }else if(screen==='now'&&effSourceId()==='bt'&&S&&S.btClusterMeta&&S.song&&(S.song.title||S.song.artist)){
+    // Debug toggle ON (default off = stock BT screen below):
+    // like USB -- connected device name on top, title/artist.
+    selector(true,true,false,false);
+    if(S.valet||S.entOff){text('title','Entertainment');audioOff();footer();}
+    else{
+    text('title',trunc19(S.song.channel||'Bluetooth Audio'));
+    /* No track time top-right on BT . */
+    text('songUpper',trunc19(S.song.title));
+    text('songLower',trunc19(S.song.artist));
+    footer();}
+  }else if(screen==='now'&&effSourceId()==='bt'){
+    selector(true,true,false,false);
+    text('title','Bluetooth Audio');
+    img(650,142,112); // fitted placement
+    text('bt1','Bluetooth Audio');
+    text('bt2','Stream Detected'); // descriptor init is Portuguese; EN inferred
+    footer();
+  }else if(screen==='now'){
+    selector(true,true,false,false);
+    if(S&&(S.valet||S.entOff)){text('title','Entertainment');audioOff();footer();}
+    else{
+    text('title',effSourceLabel());
+    const song=(S&&S.song&&!sourceOverride)?S.song:{};
+    /* Radio/Sirius: tracks row carries the exact SYNC station PS /
+       channel name (song.channel from the bridge; title/artist
+       lines below are SYNC's rotating song, not the channel).
+       Same 19-char display limit as title/artist. */
+    text('tracks',trunc19(song.track||song.channel||''));
+    if((Number(song.durationSec)||0)>0||songPos()>0)text('elapsed',fmtT(songPos()));
+    /* Field names appear swapped vs content in refs: ARTIST_FIELD
+       (22pt upper) carries the title, TITLE_FIELD (27pt lower) artist. */
+    text('songUpper',trunc19(song.title));
+    text('songLower',trunc19(song.artist));
+    footer();}
+  }else if(screen==='sources'){
+    selector(true,false,true,true);
+    text('title','Entertainment');
+    if(S&&(S.valet||S.entOff))audioOff();
+    else{
+    const labels=SOURCES.map(([id,label])=>label);
+    listDraw(labels,srcSel,srcWin,['ent1','ent2','ent3','ent4'],col,false);}
+    /* NO scroll arrows . Scrolling works unmarked. ADD_SRCS hint/preset
+       cols unused (state/assignment unknown). */
+    footer();
+  }else if(screen==='compass'){
+    selector(true,false,false,false);
+    text('title','Compass');
+    img(782,138,138);img(783,322,138);img(786,238,62); // fitted
+    /* Rose 787 is a compass card (asset checked: N top, E right,
+       S bottom, W left unrotated). Current heading goes at top, so
+       canvas rotation (CW positive) = -heading degrees: heading 0
+       N-top, 90 (E) CCW90 E-top, 270 (W) CW90 W-top. Proof render
+       heading W used PIL rotate=-90 (= CW90 in screen terms), which
+       matches -270 mod 360 = +90. Footer cardinal uses same heading,
+       so card and footer agree by construction. */
+    const h=(S&&S.heading!=null)?S.heading:0;
+    const rose=I[787];
+    if(rose&&rose.complete&&rose.naturalWidth){
+      x.save();x.translate(249+50,78+50);
+      x.rotate(-h*Math.PI/180);
+      x.drawImage(rose,-50,-50);x.restore();
+    }
+    if(S&&S.streetName)text('street',S.streetName); // no source yet; blank
+    footer(null,null,true); // proof: no footer cardinal on compass
+  }else if(screen==='phone'){
+    selector(true,true,true,true);
+    text('title','Phone');
+    /* Navigation only: no call-history data exists in the backend.
+       Enter/Right do nothing rather than inventing history. */
+    listDraw(PHONE_LIST,phoneSel,0,['phn1','phn2','phn3','phn4'],col,true);
+    footer();
+  }else if(screen==='incoming'){
+    selector(false,false,true,true);
+    text('title','Phone');
+    const call=callObj();
+    text('phone1',call.name||call.number||'');
+    if(call.name&&call.number)text('phone2',call.number);
+    /* Accept/Reject are strategy strings in RhsPhoneLstE_2/_3 rows
+       (no dedicated descriptor field), as in proof render. */
+    highlight(callSel===0?'callOpt2':'callOpt3',false);
+    text('callOpt2','Accept',callSel===0?WHITE:col);
+    text('callOpt3','Reject',callSel===1?WHITE:col);
+    footer('incomingCall','Incoming Call');
+  }else if(screen==='active'){
+    selector(false,false,true,true);
+    const call=callObj();
+    const secs=call.startedAt?Math.max(0,(Date.now()-call.startedAt)/1000):0;
+    text('callDur',fmtT(secs));
+    text('phone1',call.name||call.number||'');
+    /* Option labels: descriptor inits End Call / Go to Privacy Mode /
+       Mute Call. Privacy/mute label flips are inferred from the voice
+       grammar; AS effect of toggling from cluster is unproven. */
+    const opts=['End Call',call.privacy?'Go to Hands-Free':'Go to Privacy Mode',
+      call.muted?'Unmute Call':'Mute Call'];
+    const keys=['callOpt1','callOpt2','callOpt3'];
+    keys.forEach((key,i)=>{
+      if(i===callSel)highlight(key,false);
+      text(key,opts[i],i===callSel?WHITE:col);
+    });
+    footer('activeCall','Active Call');
+  }else if(screen==='climate'){
+    /* the user: move over temp<->fan, up/down adjusts, highlight +
+       scroll arrows on selected field. Assets fan icon950, bars
+       928lit/941grey 37x8 x7, triangles 936up/935down 26x21.
+       Placement fitted (no image-object coords in descriptors):
+       fan stack in AUTO region, highlight outline box + arrows
+       above/below selected field. AUTO descriptor text when auto;
+       fan bars always shown so fan matches SYNC (inferred). */
+    const clim=(S&&S.climate)||{};
+    const off=clim.power===false||clim.state==='off';
+    selector(true,climSel==='temp',!off,!off);
+    text('title','Climate');
+    if(off){text('climOff','OFF')}
+    else{
+      const t=effTemp(),fan=effFan();
+      const box=(bx,by,bw,bh)=>{x.strokeStyle=WHITE;x.lineWidth=2;
+        x.strokeRect(bx,by,bw,bh)};
+      const arrows=cx=>{img(936,cx-13,70);img(935,cx-13,172)};
+      if(climSel==='temp'){box(158,96,112,74);arrows(214)}
+      else{box(330,96,122,74);arrows(391)}
+      text('climTemp',t==null?'--':String(Math.round(t)));
+      text('climDeg','°');text('climUnit','F');
+      if((clim.auto||clim.state==='auto')&&climSel==='temp')
+        text('climAuto','AUTO');
+      else{
+        img(950,338,118);
+        for(let i=0;i<7;i++)img(fan!=null&&i<fan?928:941,382,158-i*9);
+      }
+    }
+    footer();
+  }
+}
+function stateHash(){
+  const call=callObj();
+  return JSON.stringify([screen,cat,catWin,srcSel,srcWin,phoneSel,callSel,
+    S,effSourceId(),effTemp(),effFan(),climSel,clockStr(),
+    screen==='active'&&call.startedAt?Math.floor((Date.now()-call.startedAt)/1000):0,
+    S&&S.song&&S.song.playing?Math.floor(songPos()):0,
+    (screen==='keyon'||screen==='keyoff')?Math.floor((Date.now()-boot)/50):0]);
+}
+function requestDraw(){
+  const h=stateHash();
+  if(h===lastHash)return;
+  lastHash=h;
+  if(rafPending)return;      // single rAF loop, never duplicated
+  rafPending=true;
+  requestAnimationFrame(()=>{rafPending=false;draw()});
+}
+/* Tick only re-checks the hash (clock minute / call second / song
+   second / key-on fade); redraw happens only on change. */
+setInterval(requestDraw,50); // 50ms: smooth 734ms key-on fade
+
+let bc=null;
+try{bc=new BroadcastChannel('sync2-debug')}catch(e){}
+function cmd(c,v){if(bc)bc.postMessage({t:'clusterCmd',cmd:c,value:v})}
+function enterSources(){
+  const id=effSourceId();
+  const i=SOURCES.findIndex(([sid])=>sid===id);
+  if(i>=0)srcSel=i;
+  srcWin=Math.max(0,Math.min(srcSel,SOURCES.length-4));
+  if(srcSel<srcWin)srcWin=srcSel;
+  screen='sources';
+}
+function restoreAfterCall(){
+  if(prev){screen=prev.screen;cat=prev.cat;catWin=prev.catWin;prev=null}
+  else{screen='phone';cat=2;catWin=0}
+}
+if(bc)bc.onmessage=e=>{
+  const m=e.data||{};
+  /* SYNC DM8 open starting -> cluster glow starts same moment. */
+  if(m.t==='clusterKeyOn'){startKeyOn(m.durationMs);return}
+  if(m.t==='clusterKeyOff'){startKeyOff(m.durationMs);return}
+  if(m.t!=='clusterState')return;
+  S=m.s||{};
+  /* Powered off: keep content fresh for key-on, but the 500ms
+     heartbeat (incl. call state) must not resurrect a screen. */
+  if(screen==='keyoff'||screen==='off'){requestDraw();return}
+  if(tempOverride&&S.climate&&S.climate.temp===tempOverride.v)tempOverride=null;
+  if(fanOverride&&S.climate&&S.climate.fan===fanOverride.v)fanOverride=null;
+  if(sourceOverride&&S.sourceId===sourceOverride.id)sourceOverride=null;
+  /* Touchscreen source change after a cluster switch: broadcast
+     source wins over the optimistic override (1s grace for the
+     cluster-initiated switch to land in the mirror first). */
+  if(sourceOverride&&S.sourceId&&S.sourceId!==sourceOverride.id&&
+     Date.now()-sourceOverride.at>1000)sourceOverride=null;
+  const call=callObj();
+  if(call.state==='idle')callDismissed=false;
+  if(!callDismissed&&(call.state==='ringing'||call.state==='active')){
+    if(screen!=='incoming'&&screen!=='active')
+      prev={screen:screen==='keyon'?'menu':screen,cat,catWin};
+    /* Reset selection only on TRANSITION into a call screen.
+       Ringing/active state broadcasts repeat (~500ms); resetting
+       callSel on every one clobbered Down->Reject back to Accept
+       before Enter could land . */
+    if(call.state==='ringing'&&screen!=='active'){
+      if(screen!=='incoming'){screen='incoming';callSel=0}
+    }
+    if(call.state==='active'&&screen!=='active'){screen='active';callSel=0}
+  }else if(call.state==='idle'&&(screen==='incoming'||screen==='active')){
+    restoreAfterCall();
+  }
+  persistUi(); // call force/restore changes remembered screen too
+  requestDraw();
+};
+/* Call-screen activation shared by Enter and mouse click, so a
+   click sends exactly the command Enter on that row sends.
+   Mute/privacy carry the DESIRED state (1/0) derived from the
+   broadcast call object the label was drawn from -- never a bare
+   toggle, which desyncs if SYNC/voice changed it first. */
+function activateCallSel(){
+  const call=callObj();
+  if(screen==='incoming'){
+    if(callSel===0)cmd('accept'); // AS declares active; see keydown note
+    else{cmd('reject');callDismissed=true;restoreAfterCall()}
+  }else if(screen==='active'){
+    if(callSel===0){cmd('hangup');callDismissed=true;restoreAfterCall()}
+    else if(callSel===1)cmd('privacy',call.privacy?0:1);
+    else if(callSel===2)cmd('mute',call.muted?0:1);
+  }
+}
+/* Call-row hit bands in native 480x272 coords, from the callOpt
+   descriptor rows (list993: sy1=272-bbox_y2): callOpt1 End
+   y94-130, callOpt2 Privacy/Accept y131-166, callOpt3
+   Mute/Reject y167-203; highlight img657 spans x123 to the
+   chevron at x408. Half-open bands below tile 94..204. */
+function callSelAt(px,py){
+  if(px<123||px>408)return -1;
+  if(screen==='active'){
+    if(py>=94&&py<131)return 0;
+    if(py>=131&&py<167)return 1;
+    if(py>=167&&py<204)return 2;
+  }else if(screen==='incoming'){
+    if(py>=131&&py<167)return 0;
+    if(py>=167&&py<204)return 1;
+  }
+  return -1;
+}
+/* List-row hit helper (menu/sources/phone): descriptor rows pitch
+   ~39px from firstTop, same x123-408 highlight span. Returns the
+   visible slot index or -1. */
+function listSlotAt(px,py,firstTop,count){
+  if(px<123||px>408)return -1;
+  const i=Math.floor((py-firstTop)/39);
+  return i>=0&&i<count?i:-1;
+}
+function activateSourceSel(){
+  const [id,label]=SOURCES[srcSel];
+  sourceOverride={id,label:label||((S&&S.phoneName)||'USB'),at:Date.now()};
+  cmd('source',id);screen='now';
+}
+addEventListener('keydown',e=>{
+  const k=e.key;
+  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Enter','Escape'].includes(k))
+    e.preventDefault();
+  const left=k==='ArrowLeft'||k==='Escape';
+  if(screen!=='keyon'&&screen!=='keyoff'&&screen!=='off')navigated=true;
+  if(screen==='keyon'||screen==='keyoff'||screen==='off'){/* keys ignored during glow/off */}
+  else if(screen==='menu'){
+    if(k==='ArrowDown')cat=Math.min(CATS.length-1,cat+1);
+    if(k==='ArrowUp')cat=Math.max(0,cat-1);
+    catWin=0; // all 4 categories visible, no scroll window
+    if(k==='ArrowRight'||k==='Enter'){
+      screen=CATS[cat].screen;
+    }
+  }
+  else if(screen==='now'){
+    if(left)screen='menu';
+    if(k==='ArrowRight')enterSources();
+  }
+  else if(screen==='sources'){
+    if(k==='ArrowDown')srcSel=Math.min(SOURCES.length-1,srcSel+1);
+    if(k==='ArrowUp')srcSel=Math.max(0,srcSel-1);
+    if(srcSel<srcWin)srcWin=srcSel;
+    if(srcSel>srcWin+3)srcWin=srcSel-3;
+    if(left)screen='now';
+    if(k==='Enter')activateSourceSel();
+  }
+  else if(screen==='compass'){if(left)screen='menu'}
+  else if(screen==='climate'){
+    if(k==='ArrowRight')climSel='fan';
+    else if(k==='ArrowLeft'&&climSel==='fan')climSel='temp';
+    else if(left)screen='menu';
+    else if(k==='ArrowUp'||k==='ArrowDown'){
+      const d=k==='ArrowUp'?1:-1;
+      if(climSel==='temp'){
+        const cur=effTemp();
+        if(cur!=null){
+          const v=Math.max(60,Math.min(90,Math.round(cur)+d));
+          tempOverride={v,at:Date.now()};cmd('temp',v);
+        }
+      }else{
+        const cur=effFan();
+        if(cur!=null){
+          const v=Math.max(0,Math.min(7,Math.round(cur)+d));
+          fanOverride={v,at:Date.now()};cmd('fan',v);
+        }
+      }
+    }
+  }
+  else if(screen==='phone'){
+    if(k==='ArrowDown')phoneSel=Math.min(PHONE_LIST.length-1,phoneSel+1);
+    if(k==='ArrowUp')phoneSel=Math.max(0,phoneSel-1);
+    if(left)screen='menu';
+    /* Enter/Right: no call-history data; deliberately does nothing. */
+  }
+  else if(screen==='incoming'){
+    /* Clamp, don't toggle: Down Accept->Reject and stays on Reject,
+       Up back to Accept (extra Down must not flip back up).
+       Enter: Accept sends phone/answer via the bridge; AS
+       PhoneAnswer declares active (phoneState call=2) and the
+       active broadcast flips this screen. No faked active state
+       here; Reject remains available until then. */
+    if(k==='ArrowDown')callSel=Math.min(1,callSel+1);
+    if(k==='ArrowUp')callSel=Math.max(0,callSel-1);
+    if(k==='Enter')activateCallSel();
+  }
+  else if(screen==='active'){
+    if(k==='ArrowDown')callSel=Math.min(2,callSel+1);
+    if(k==='ArrowUp')callSel=Math.max(0,callSel-1);
+    if(k==='Enter')activateCallSel();
+  }
+  persistUi(); // remember last screen/selection immediately
+  requestDraw();
+});
+/* Exit (window close / app quit): beacon the last screen so reopen
+   lands there even if the last navigation save raced teardown. */
+/* App exit: main asks for the goodbye glow-out before closing
+   ; ack after it so the window actually closes. */
+if(window.sync2Window&&window.sync2Window.onGoodbye)
+  window.sync2Window.onGoodbye(()=>{
+    if(screen==='off'){window.sync2Window.goodbyeDone();return}
+    startKeyOff(734);
+    setTimeout(()=>window.sync2Window.goodbyeDone(),800);
+  });
+addEventListener('beforeunload',()=>persistUi(true));
+addEventListener('pagehide',()=>persistUi(true));
+c.addEventListener('click',e=>{
+  c.focus();
+  if(screen==='keyon'||screen==='keyoff'||screen==='off')return;
+  /* Canvas backing is native 480x272, CSS box is scaled down
+     (426x241): scale the click into native coords before any
+     hit test, or every band lands ~11% high/left. */
+  const r=c.getBoundingClientRect();
+  if(!r.width||!r.height)return;
+  const px=(e.clientX-r.left)/r.width*480;
+  const py=(e.clientY-r.top)/r.height*272;
+  navigated=true;
+  if(screen==='incoming'||screen==='active'){
+    const sel=callSelAt(px,py);
+    if(sel<0)return; // outside rows: never accept/reject/end
+    callSel=sel;activateCallSel();
+  }else if(px<123&&['now','sources','compass','phone','climate']
+      .includes(screen)){
+    /* Selector/back area = Left. Climate fan focus steps back to
+       temp first, matching the pad. */
+    if(screen==='climate'&&climSel==='fan')climSel='temp';
+    else if(screen==='sources')screen='now';
+    else screen='menu';
+  }else if(screen==='menu'){
+    const i=listSlotAt(px,py,56,CATS.length); // root1 top y56
+    if(i<0)return;
+    cat=i;catWin=0;screen=CATS[cat].screen;
+  }else if(screen==='now'){
+    if(px>=123)enterSources(); // Right-arrow equivalent
+    else return;
+  }else if(screen==='sources'){
+    const i=listSlotAt(px,py,55,Math.min(4,SOURCES.length-srcWin));
+    if(i<0)return;
+    srcSel=srcWin+i;activateSourceSel();
+  }else if(screen==='phone'){
+    const i=listSlotAt(px,py,55,PHONE_LIST.length);
+    if(i<0)return;
+    phoneSel=i; // Enter does nothing here either (no history data)
+  }else if(screen==='climate'){
+    if(px>=158&&px<270&&py>=96&&py<170)climSel='temp';
+    else if(px>=330&&px<452&&py>=96&&py<170)climSel='fan';
+    else return;
+  }else return;
+  persistUi(); // remember last screen/selection immediately
+  requestDraw();
+});
+c.focus();
+/* Explicitly load both @font-face families and redraw when ready:
+   document.fonts.ready alone can resolve before an unused face
+   loads, leaving canvas on fallback font with no redraw. */
+if(document.fonts&&document.fonts.load){
+  Promise.all([document.fonts.load('27px FL'),document.fonts.load('27px FR')])
+    .then(()=>{lastHash='';requestDraw()}).catch(()=>{});
+}else if(document.fonts&&document.fonts.ready)
+  document.fonts.ready.then(()=>{lastHash='';requestDraw()});
+/* Standalone open: same DM8-duration glow, then remembered screen.
+   A real boot re-triggers via clusterKeyOn at DM8 open start (see
+   header); loadRestoredUi only chooses where the glow lands. */
+loadRestoredUi();
+startKeyOn(734);
+requestDraw();
+</script>

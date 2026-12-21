@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<language>
+	<Alternatives BaseLanguage="ARA" Alternatives=""/>
+	<Alternatives BaseLanguage="ENG" Alternatives="ENG,ARE,FRE"/>
+	<Alternatives BaseLanguage="FRE" Alternatives="FRE,ENG,ARE"/>
+</language>

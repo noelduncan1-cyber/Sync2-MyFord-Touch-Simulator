@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <Roundabout_Traffic_Prority version="20130315">
+  <Country name="BIH" priority="0"> </Country>	  
+  <Country name="BGR" priority="1"> </Country>
+  <Country name="HRV" priority="0"> </Country>
+  <Country name="MKD" priority="0"> </Country>
+  <Country name="GRC" priority="1"> </Country>
+  <Country name="ISR" priority="0"> </Country>
+  <Country name="KAZ" priority="1"> </Country>
+  <Country name="KOS" priority="0"> </Country>
+  <Country name="MNE" priority="0"> </Country>
+  <Country name="ROU" priority="0"> </Country>
+  <Country name="SRB" priority="1"> </Country>
+  <Country name="SVN" priority="0"> </Country>
+  <Country name="TUR" priority="0"> </Country>
+  <Country name="UKR" priority="1"> </Country>
+  <Country name="RUS" priority="1"> </Country>
+ </Roundabout_Traffic_Prority>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

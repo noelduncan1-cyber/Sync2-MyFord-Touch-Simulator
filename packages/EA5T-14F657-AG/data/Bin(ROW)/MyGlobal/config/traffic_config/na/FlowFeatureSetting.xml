@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Flow feature setting means different traffic feature type in enum E_TRAFFIC_FEATURE_TYPE, which are E_TRAFFIC_LIST_AROUND_LOCATION, E_TRAFFIC_LIST_AHEAD,E_TRAFFIC_LIST_ALONG_ROUTE,E_TRAFFIC_ALONG_ROUTE, E_TRAFFIC_POP_UP_AHEAD, E_TRAFFIC_ICON_ON_MAP, E_TRAFFIC_FLOW_LINE_ON_MAP-->
+<!--1 means open that feature while 0 means ignore that feature. the color value do not set will default as 0(NOT open) -->
+<session>
+    <FlowFeatureSetting FlowColor="3" ColorDiscription="RED" feature_open_value="0,0,0,0,0,1,1">
+    </FlowFeatureSetting>
+    <FlowFeatureSetting FlowColor="2" ColorDiscription="YELLOW" feature_open_value="0,0,0,0,0,0,1">
+    </FlowFeatureSetting>
+    <FlowFeatureSetting FlowColor="1" ColorDiscription="GREEN" feature_open_value="0,0,0,0,0,0,1">
+    </FlowFeatureSetting>
+</session>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Limit>	
+	  <MapLevel Level = "1" CountLimit = "10" /> 
+	  <MapLevel Level = "2" CountLimit = "10" /> 
+	  <MapLevel Level = "3" CountLimit = "10" /> 
+	  <MapLevel Level = "4" CountLimit = "10" /> 
+</Limit>

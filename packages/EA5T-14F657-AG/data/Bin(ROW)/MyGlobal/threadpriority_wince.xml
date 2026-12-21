@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ThreadPriority>
+    <Baseline priority="255"/>
+    <Preset threadname="TN_THREAD_PRIORITY_LOW" priority = "-4" />
+    <Preset threadname="TN_THREAD_PRIORITY_NORMAL" priority = "-5" />
+    <Preset threadname="TN_THREAD_PRIORITY_HIGH" priority = "-7" />
+    <Individual threadname="LMorePoiProvider::POISearchThreadProc" priority = "-4" />
+    <Individual threadname="LMoreRouteProviderEx::GuidanceService" priority = "-4" />
+    <Individual threadname="LMoreRouteProviderEx::RoutingService" priority = "-4" />
+    <Individual threadname="RoutingServiceWithETA::RoutingService" priority = "-4" />
+    <Individual threadname="TnRetriever::ThreadProc" priority = "-4" />
+    <Individual threadname="TnWeatherMapDataProvider::TnDoUpdateCacheProc" priority = "-4" />
+    <Individual threadname="TnMapRenderContext::SilentAvoidAreaUpdateProc" priority = "-4" />
+    <Individual threadname="TnlMapRenderer::Run" priority = "-5" />
+    <Individual threadname="TnWhereAmIInfo::DoQueryWhereAmIInfo" priority = "-4" />
+    <Individual threadname="TnNavEngine::NavProc" priority = "-5" />
+    <Individual threadname="TnNavAgent::FlushTrafficRoutingFlowThreadProc" priority = "-4" />
+    <Individual threadname="TnExitPOIProc::DoQueryExitPOIInfomation" priority = "-4" />
+    <Individual threadname="TnExitPOIProc::DoQueryExitInfomation" priority = "-4" />
+    <Individual threadname="TnPOITileLoader::POITileThreadProc" priority = "-4" />
+    <Individual threadname="TnFrontPOILoader::FrontPOIThreadProc" priority = "-4" />
+    <Individual threadname="DynamicPOIUpdate::RequestUpdateDynamicPOI" priority = "-4" />
+    <Individual threadname="TnTrafficMapping::DoQueryTrafficMapping" priority = "-4" />
+    <Individual threadname="TrafficIncidentCache::UpdateTrafficIncidentThreadProc" priority = "-4" />
+</ThreadPriority>

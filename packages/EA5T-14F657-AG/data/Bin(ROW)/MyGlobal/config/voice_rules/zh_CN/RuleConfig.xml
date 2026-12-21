@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session type="rule_config" name="EU_rule_tree_config_file.xml">
+    <root_rule name="info">
+        <rule name="info_guidance">
+            <int>turntype_this_man</int>
+            <int>with_dist</int>
+            <int>has_name_cur_seg</int>
+            <rule name="distance">
+                <int>dist_to_turn</int>
+                <int>length_unit</int>
+                <static>0</static>
+            </rule>
+            <street lang="cur_name_lang">cur_seg_name</street>
+            <street lang="next_name_lang">next_seg_name</street>
+        </rule>
+    </root_rule>
+
+    <root_rule name="declare">
+        <rule name="declare_guidance">
+            <int>type_of_declare</int>
+            <int>subtype_of_declare</int>
+        </rule>
+    </root_rule>
+     
+    <root_rule name="first">
+        <rule name="first_guidance">
+            <int>turntype_this_man</int>
+            <int>with_tone</int>
+            <rule name="distance">
+                <int>dist_to_turn</int>
+                <int>length_unit</int>
+                <static>1</static>
+            </rule>
+            <rule name="turn_prompt_1st">
+                <int>turntype_this_man</int>
+                <rule name="nth_exitnum">
+                    <int>exit_num_this_man</int>
+                    <int>has_exit_this_man</int>
+                </rule>
+            </rule>
+            <rule name="onto_1st">
+                <int>turntype_this_man</int>
+                <int>has_exit_this_man</int>
+            	<int>has_name_next_seg</int>
+            	<int>exit_num_this_man</int>
+            	<street lang="cur_name_lang">cur_seg_name</street>
+            	<street lang="next_name_lang">next_seg_name</street>
+            </rule>
+            <rule name="prev_turn_1st">
+                <int>turntype_this_man</int>
+                <int>has_exit_this_man</int>
+                <int>exit_this_man_is_number</int>
+                <int>exit_num_this_man</int>
+                <rule name="exitnum_fake">
+                	<!--place holder-->
+                    <static>0</static>
+                    <!--always 1, end of sentence-->
+                    <static>1</static>
+                    <other>exit_this_man</other>
+                </rule>
+            </rule>
+        </rule>
+    </root_rule>
+    
+    <root_rule name="second">
+        <rule name="second_guidance">
+            <int>turntype_this_man</int>
+            <rule name="second_guidance_internal">
+                <int>turntype_this_man</int>
+                <int>with_andthen</int>
+                <int>shorten</int>
+                <int>with_tone</int>
+                <rule name="distance">
+                    <int>dist_to_turn</int>
+                    <int>length_unit</int>
+                    <static>1</static>
+                </rule>
+                <rule name="turn_2nd">
+                    <int>turntype_this_man</int>
+                    <int>shorten</int>
+                </rule>
+                <rule name="onto_2nd">
+                    <int>turntype_this_man</int>
+                    <int>with_andthen</int>
+                    <int>has_name_next_seg</int>
+                    <int>has_exit_this_man</int>
+                    <int>exit_this_man_is_number</int>
+                    <int>has_direction</int>
+                    <int>exit_num_this_man</int>
+                    <int>shorten</int>
+					<int>has_name_cur_seg</int>
+                    <street lang="next_name_lang">next_seg_name</street>
+                    <rule name="exitnum_fake">
+                    	<!--place holder-->
+                        <static>0</static>
+                        <!--always 1, end of sentence-->
+                        <static>1</static>
+                        <other>exit_this_man</other>
+                    </rule>
+                    <city lang="dir_lang">dir</city>
+                    <rule name="3th_exitnum" >
+                        <int>exit_num_this_man</int>
+                    </rule>
+					<street lang="cur_name_lang">cur_seg_name</street>
+                </rule>
+                <rule name="and_then">
+                    <int>turntype_next_man</int>
+                    <int>has_name_nextnext_seg</int>
+                    <int>has_andthen_direction</int>
+					<int>shorten</int>
+                    <street lang="next_next_name_lang">next_next_seg_name</street>
+                    <rule name="nth_exitnum">
+                        <int>exit_num_next_man</int>
+                        <int>has_exit_next_man</int>
+                    </rule>
+                    <city lang="and_then_dir_lang">and_then_dir</city>
+                </rule>
+                <rule name="prev_turn_2nd">
+                    <int>turntype_this_man</int>
+                    <int>has_exit_this_man</int>
+                    <int>exit_this_man_is_number</int>
+                    <rule name="exitnum_fake">
+                    	<!--place holder-->
+                        <static>0</static>
+                        <!--always 1, end of sentence-->
+                        <static>1</static>
+                        <other>exit_this_man</other>
+                    </rule>
+                    <rule name="3th_exitnum">
+                        <int>exit_num_this_man</int>
+                    </rule>
+                </rule>
+            </rule>
+        </rule>
+    </root_rule>
+    
+    <root_rule name="third">
+        <rule name="third_guidance">
+            <int>turntype_this_man</int>
+            <int>dest_type</int>
+            <int>with_tone</int>
+            <int>has_poi_name_not_implement</int>
+            <int>with_andthen</int>
+            <rule name="turn_3rd">
+                <int>turntype_this_man</int>
+	            <int>exit_num_this_man</int>
+	            <int>has_exit_this_man</int>
+            </rule>
+            <rule name="onto_3rd">
+                <int>turntype_this_man</int>
+	            <int>has_exit_this_man</int>
+                <int>exit_this_man_is_number</int>
+	            <int>with_andthen</int>
+                <int>has_name_next_seg</int>
+                <int>has_direction</int>
+				<int>has_name_cur_seg</int>	            
+            	<street lang="next_name_lang">next_seg_name</street>
+	            <rule name="exitnum_fake">
+	            	<!--place holder-->
+	                <static>0</static>
+	                <!--always 1, end of sentence-->
+	                <static>1</static>
+	                <other>exit_this_man</other>
+	            </rule>
+	            <city lang="dir_lang">dir</city>
+				<street lang="cur_name_lang">cur_seg_name</street>
+            </rule>
+            <rule name="and_then">
+                <int>turntype_next_man</int>
+                <int>has_name_nextnext_seg</int>
+                <int>has_andthen_direction</int>
+				<static>1</static>
+                <!--this static is actually Shorten parameter, because it is always true, so make it static-->
+                <street lang="next_next_name_lang">next_next_seg_name</street>
+                <rule name="nth_exitnum">
+                    <int>exit_num_next_man</int>
+                    <int>has_exit_next_man</int>
+                </rule>
+                <city lang="and_then_dir_lang">and_then_dir</city>
+            </rule>
+            <poi lang="facility_poi_lang">facility_poi</poi>
+            <rule name="prev_turn_3rd">
+                <int>turntype_this_man</int>
+                <int>has_exit_this_man</int>
+                <int>exit_this_man_is_number</int>
+                <int>exit_num_this_man</int>
+                <rule name="exitnum_fake">
+                    <!--place holder-->
+                    <static>0</static>
+                    <!--always 1, end of sentence-->
+                    <static>1</static>
+                    <other>exit_this_man</other>
+                </rule>
+            </rule>
+        </rule>
+    </root_rule>
+
+    <root_rule name="exit_number">
+        <rule name="exitnum">
+            <int>exit_number</int>
+            <int>exit_number_end</int>
+        </rule>
+    </root_rule>
+
+    <root_rule name="dist_root">
+        <rule name="distance">
+            <int>distance_number</int>
+            <int>length_unit</int>
+            <int>with_in</int>
+        </rule>
+    </root_rule>
+
+    <root_rule name="character">
+        <rule name="char_rule">
+            <int>character</int>
+            <int>is_end</int>
+        </rule>
+    </root_rule>
+
+    <root_rule name="nth_exit">
+        <rule name="nth_exitnum">
+            <int>nth</int>
+            <int>has_exit</int>
+        </rule>
+    </root_rule>
+    
+    <root_rule name="tone_prompt">
+        <rule name="tone_prompt_rule">
+            <int>is_single_tone</int>
+        </rule>
+    </root_rule>
+
+</session>

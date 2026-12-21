@@ -1,0 +1,427 @@
+﻿102002	por favor proceda al camino señalado,
+102003	y después comenzará la guía de navegación 
+102004	la guía de navegación comenzará ahora
+102005	precaución
+102006	se aproxima a un cruce de ferry
+102007	está a la derecha
+102008	la guía de navegación ha terminado
+102009	no hay ruta activa
+102010	ingrese su destino
+102011	continúe por el camino actual
+102012	continúe por
+102013	continúe
+102014	más fuerte
+102015	más bajo
+102016	éste será el volumen de la guía
+102017	guía de voz activada
+102018	guía de voz desactivada
+102019	hacia
+102020	en
+102021	y tome la salida,
+102022	y tome la próxima salida
+102023	y tome la segunda salida
+102024	y tome la tercera salida
+102025	y tome la salida indicada
+102026	, y después
+102027	por favor confirme si desea cambiar el idioma al
+102028	inglés
+102029	español
+102030	francés
+102031	el cálculo de la ruta ha fallado
+102032	la guía de navegación no puede proporcionarle una ruta a su destino ni al punto intermedio, ya que está demasiado cerca de su presente ubicación
+102033	por favor consulte el mapa
+102034	se está calculando la ruta
+102035	está fuera de la ruta calculada
+102036	hacia el carril H O V
+102037	siga derecho para salirse del carril H O V
+102038	para salir del carril H O V
+102039	en veinte metros
+102040	en cincuenta metros
+102041	en cien metros
+102042	en ciento cincuenta metros
+102043	en doscientos metros
+102044	en trescientos metros
+102045	en cuatrocientos metros
+102046	en quinientos metros
+102047	en seiscientos metros
+102048	en setecientos metros
+102049	en ochocientos metros
+102050	en novecientos metros
+102051	en mil cien metros
+102052	en mil doscientos metros
+102053	en mil trescientos metros
+102054	en mil cuatrocientos metros
+102055	en un kilómetro
+102056	en un kilómetro y medio
+102057	en dos kilómetros
+102058	en tres kilómetros
+102059	en cuatro kilómetros
+102060	en cinco kilómetros
+102061	en seis kilómetros
+102062	en siete kilómetros
+102063	en ocho kilómetros
+102064	en nueve kilómetros
+102065	en diez kilómetros
+102066	en cincuenta pies
+102067	en cien pies
+102068	en doscientos pies
+102069	en trescientos pies
+102070	en cuatrocientos pies
+102071	en una décima de milla
+102072	en dos décimas de milla
+102073	en tres décimas de milla
+102074	en cuatro décimas de milla
+102075	en cinco décimas de milla
+102076	en seis décimas de milla
+102077	en siete décimas de milla
+102078	en ocho décimas de milla
+102079	en nueve décimas de milla
+102080	en un cuarto de milla
+102081	en una milla
+102082	en una milla y cuarto
+102083	en una milla y media
+102084	en dos millas
+102085	en tres millas
+102086	en cuatro millas
+102087	en cinco millas
+102088	veinte metros
+102089	cincuenta metros
+102090	cien metros
+102091	ciento cincuenta metros
+102092	doscientos metros
+102093	trescientos metros
+102094	cuatrocientos metros
+102095	quinientos metros
+102096	seiscientos metros
+102097	setecientos metros
+102098	ochocientos metros
+102099	novecientos metros
+102100	mil cien metros
+102101	mil doscientos metros
+102102	mil trescientos metros
+102103	mil cuatrocientos metros
+102104	un kilómetro
+102105	un kilómetro y medio
+102106	dos kilómetros
+102107	tres kilómetros
+102108	cuatro kilómetros
+102109	cinco kilómetros
+102110	seis kilómetros
+102111	siete kilómetros
+102112	ocho kilómetros
+102113	nueve kilómetros
+102114	diez kilómetros
+102115	cincuenta pies
+102116	cien pies
+102117	doscientos pies
+102118	trescientos pies
+102119	cuatrocientos pies
+102120	una décima de milla
+102121	dos décimas de milla
+102122	tres décimas de milla
+102123	cuatro décimas de milla
+102124	cinco décimas de milla
+102125	seis décimas de milla
+102126	siete décimas de milla
+102127	ocho décimas de milla
+102128	nueve décimas de milla
+102129	un cuarto de milla
+102130	una milla
+102131	una milla y cuarto
+102132	una milla y media
+102133	dos millas
+102134	tres millas
+102135	cuatro millas
+102136	cinco millas
+102137	A
+102138	b
+102139	C
+102140	D
+102141	E
+102142	F
+102143	G
+102144	H
+102145	I
+102146	J
+102147	K
+102148	L
+102149	M
+102150	N
+102151	O
+102152	P
+102153	Q
+102154	R
+102155	S
+102156	T
+102157	U
+102158	v
+102159	W
+102160	X
+102161	Y
+102162	Z
+102163	A
+102164	b
+102165	C
+102166	D
+102167	E
+102168	F
+102169	G
+102170	H
+102171	I
+102172	J
+102173	K
+102174	L
+102175	M
+102176	N
+102177	O
+102178	P
+102179	Q
+102180	R
+102181	S
+102182	T
+102183	U
+102184	v
+102185	W
+102186	X
+102187	Y
+102188	Z
+102189	U, S
+102190	A, U, T
+102191	H, W, Y
+102192	C, A
+102193	N, v
+102194	A, Z
+102195	O, R
+102196	C, O
+102197	I, D
+102198	W, A
+102199	M, T
+102200	W, Y
+102201	N, M
+102202	U, T
+102203	T, X
+102204	I, A
+102205	M, O
+102206	M, N
+102207	N, E
+102208	K, S
+102209	N, D
+102210	S, D
+102211	I, L
+102212	W, I
+102213	A, R
+102214	O, K
+102215	L, A
+102216	M, S
+102217	T, N
+102218	I, N
+102219	O, H
+102220	K, Y
+102221	P, A
+102222	M, D
+102223	W, v
+102224	C, T
+102225	v, T
+102226	M, E
+102227	R, I
+102228	v, A
+102229	D, C
+102230	N, C
+102231	A, L
+102232	S, C
+102233	G, A
+102234	R, T
+102235	S, R
+102236	C, R
+102237	P, R
+102238	F, M
+102239	R, M
+102240	N, F
+102241	b, I, A
+102242	b, L, M
+102243	A, K
+102244	H, I
+102245	I, H
+102246	norte
+102247	sur
+102248	este
+102249	oeste
+102250	noreste
+102251	noroeste
+102252	sudeste
+102253	sudoeste
+102254	M, E, X
+102255	C, S
+102256	P, R
+102258	con precaución
+102259	ha llegado a su destino dentro de una instalación grande
+102260	su destino está ubicado en una carretera de acceso restringido
+102261	su destino está ubicado en una carretera sin acceso a vehículos
+102265	obedezca las leyes de tránsito, esté alerta, y utilice los comandos de voz mientras conduce
+102266	el mapa del área contiene datos incompletos,
+102267	continúe con precaución
+102268	está entrando a un área cuyo mapa contiene datos incompletos
+102269	desvío del sistema debido al tráfico
+102275	hasta la glorieta
+102276	por el camino actual
+102277	hasta su destino
+102278	hasta su punto intermedio
+102279	está a la izquierda
+102280	a la izquierda
+102281	a la derecha
+102294	detro de
+102300	siga derecho
+102301	doble ligeramente a la derecha
+102302	doble a la derecha
+102303	doble en giro cerrado a la derecha
+102304	dé vuelta en u si está permitido
+102305	doble en giro cerrado a la izquierda 
+102306	doble a la izquierda
+102307	doble ligeramente a la izquierda
+102308	tome la salida indicada
+102309	salida
+102312	manténgase a la izquierda
+102313	manténgase a la derecha
+102317	llegó a su destino
+102319	su destino está adelante
+102320	entre a la glorieta y tome
+102321	tome
+102350	hay un cruce de ferry adelante
+102351	hay un cruce de ferry
+102352	precaución. se aproxima a un cruce de ferry
+102397	llegó al punto intermedio
+102399	su punto intermedio está adelante
+102400	cero
+102401	uno
+102402	dos
+102403	tres
+102404	cuatro
+102405	cinco
+102406	seis
+102407	siete
+102408	ocho
+102409	nueve
+102410	diez
+102411	once
+102412	doce
+102413	trece
+102414	catorce
+102415	quince
+102416	dieciséis
+102417	diecisiete
+102418	dieciocho
+102419	diecinueve
+102422	veinti
+102423	treinta y
+102424	cuarenta y
+102425	cincuenta y
+102426	sesenta y
+102427	setenta y
+102428	ochenta y
+102429	noventa y
+102432	veinte
+102433	treinta
+102434	cuarenta
+102435	cincuenta
+102436	sesenta
+102437	setenta
+102438	ochenta
+102439	noventa
+102441	ciento
+102442	doscientos
+102443	trescientos
+102444	quatrocientos
+102445	quiñentos
+102446	seiscientos
+102447	sietecientos
+102448	ochocientos
+102449	novecientos
+102461	ciento
+102462	doscientos
+102463	trescientos
+102464	quatrocientos
+102465	quiñentos
+102466	seiscientos
+102467	sietecientos
+102468	ochocientos
+102469	novecientos
+102471	ciento
+102481	mil
+102482	dos mil
+102483	tres mil
+102484	cuatro mil
+102485	cinco mil
+102486	seis mil
+102487	siete mil
+102488	ocho mil
+102489	nueve mil
+102491	mil
+102492	dos mil
+102493	tres mil
+102494	cuatro mil
+102495	cinco mil
+102496	seis mil
+102497	siete mil
+102498	ocho mil
+102499	nueve mil
+102500	cero
+102501	uno
+102502	dos
+102503	tres
+102504	cuatro
+102505	cinco
+102506	seis
+102507	siete
+102508	ocho
+102509	nueve
+102510	diez
+102511	once
+102512	doce
+102513	trece
+102514	catorce
+102515	quince
+102516	dieciséis
+102517	diecisiete
+102518	dieciocho
+102519	diecinueve
+102540	la primera
+102541	la segunda
+102542	la tercera
+102543	la cuarta
+102544	la quinta
+102545	la sexta
+102546	la séptima
+102547	la octava
+102548	la novena
+102549	la décima
+102550	la undécima
+102551	la duodécima
+102552	millas
+102553	pies
+102554	cien
+102555	cien
+102556	mil
+102557	metro
+102558	metros
+102559	kilómetro
+102560	kilómetros
+102561	y
+102562	mil
+102563	siga derecho
+102564	doble a la izquierda
+102565	doble a la derecha
+102566	manténgase a la izquierda
+102567	manténgase a la derecha
+102568	su destino está adelante
+102569	su punto intermedio está adelante
+102570	la próxima
+102571	la salida indicada
+102572	por
+102573	en la salida
+102574	adelante
+102575	la salida
+102576	entrando a una zona prohibida
+102600	un
+102601	una
+102602	un
+102603	una

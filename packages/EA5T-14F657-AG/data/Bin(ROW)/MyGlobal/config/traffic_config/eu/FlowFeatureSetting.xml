@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Flow feature setting means different traffic feature type in enum E_TRAFFIC_FEATURE_TYPE, which are E_TRAFFIC_LIST_AROUND_LOCATION, E_TRAFFIC_LIST_AHEAD,E_TRAFFIC_LIST_ALONG_ROUTE,E_TRAFFIC_ALONG_ROUTE, E_TRAFFIC_POP_UP_AHEAD, E_TRAFFIC_ICON_ON_MAP, E_TRAFFIC_FLOW_LINE_ON_MAP-->
+<!--1 means open that feature while 0 means ignore that feature. the color value do not set will default as 0(NOT open) -->
+<session>
+    <FlowFeatureSetting FlowColor="3" ColorDiscription="RED" feature_open_value="1,1,1,1,1,1,1">
+    </FlowFeatureSetting>
+    <FlowFeatureSetting FlowColor="2" ColorDiscription="YELLOW" feature_open_value="1,1,1,0,0,1,1">
+    </FlowFeatureSetting>
+    <FlowFeatureSetting FlowColor="1" ColorDiscription="GREEN" feature_open_value="1,1,1,0,0,1,1">
+    </FlowFeatureSetting>
+    <FlowFeatureSetting FlowColor="4" ColorDiscription="PURPLE" feature_open_value="1,1,1,1,1,1,1">
+    </FlowFeatureSetting>
+</session>
+<SpeedImpact>
+    <Event id="1" Speed="55" />
+    <Event id="101" Speed="10" />
+    <Event id="102" Speed="10" />
+    <Event id="103" Speed="10" />
+    <Event id="129" Speed="10" />
+    <Event id="104" Speed="10" />
+    <Event id="105" Speed="10" />
+    <Event id="106" Speed="10" />
+    <Event id="108" Speed="30" />
+    <Event id="109" Speed="30" />
+    <Event id="110" Speed="30" />
+    <Event id="131" Speed="30" />
+    <Event id="111" Speed="30" />
+    <Event id="112" Speed="30" />
+    <Event id="113" Speed="30" />
+    <Event id="133" Speed="30" />
+    <Event id="115" Speed="55" />
+    <Event id="116" Speed="55" />
+    <Event id="117" Speed="55" />
+    <Event id="134" Speed="55" />
+    <Event id="118" Speed="55" />
+    <Event id="119" Speed="55" />
+    <Event id="120" Speed="55" />
+    <Event id="122" Speed="70" />
+    <Event id="142" Speed="70" />
+    <Event id="143" Speed="70" />
+    <Event id="125" Speed="70" />
+    <Event id="136" Speed="50" />
+    <Event id="70" Speed="10" />
+    <Event id="71" Speed="20" />
+    <Event id="72" Speed="30" />
+    <Event id="73" Speed="40" />
+    <Event id="74" Speed="50" />
+    <Event id="75" Speed="60" />
+    <Event id="76" Speed="70" />
+    <Event id="138" Speed="30" />
+    <Event id="139" Speed="30" />
+    <Event id="140" Speed="30" />
+    <Event id="2" Speed="30" />
+    <Event id="215" Speed="10" />
+    <Event id="216" Speed="10" />
+    <Event id="217" Speed="10" />
+    <Event id="348" Speed="10" />
+    <Event id="218" Speed="10" />
+    <Event id="219" Speed="10" />
+    <Event id="220" Speed="10" />
+    <Event id="222" Speed="30" />
+    <Event id="223" Speed="30" />
+    <Event id="224" Speed="30" />
+    <Event id="349" Speed="30" />
+    <Event id="225" Speed="30" />
+    <Event id="226" Speed="30" />
+    <Event id="227" Speed="30" />
+    <Event id="229" Speed="55" />
+    <Event id="230" Speed="55" />
+    <Event id="231" Speed="55" />
+    <Event id="350" Speed="55" />
+    <Event id="232" Speed="55" />
+    <Event id="233" Speed="55" />
+    <Event id="234" Speed="55" />
+    <Event id="236" Speed="70" />
+    <Event id="239" Speed="70" />
+    <Event id="250" Speed="10" />
+    <Event id="251" Speed="10" />
+    <Event id="252" Speed="10" />
+    <Event id="352" Speed="10" />
+    <Event id="253" Speed="10" />
+    <Event id="254" Speed="10" />
+    <Event id="255" Speed="10" />
+    <Event id="257" Speed="30" />
+    <Event id="258" Speed="30" />
+    <Event id="259" Speed="30" />
+    <Event id="353" Speed="30" />
+    <Event id="260" Speed="30" />
+    <Event id="261" Speed="30" />
+    <Event id="262" Speed="30" />
+    <Event id="264" Speed="55" />
+    <Event id="265" Speed="55" />
+    <Event id="266" Speed="55" />
+    <Event id="354" Speed="55" />
+    <Event id="267" Speed="55" />
+    <Event id="268" Speed="55" />
+    <Event id="269" Speed="55" />
+    <Event id="271" Speed="70" />
+    <Event id="274" Speed="70" />
+    <Event id="278" Speed="10" />
+    <Event id="279" Speed="10" />
+    <Event id="280" Speed="10" />
+    <Event id="356" Speed="10" />
+    <Event id="281" Speed="10" />
+    <Event id="282" Speed="10" />
+    <Event id="283" Speed="10" />
+    <Event id="285" Speed="30" />
+    <Event id="286" Speed="30" />
+    <Event id="287" Speed="30" />
+    <Event id="357" Speed="30" />
+    <Event id="288" Speed="30" />
+    <Event id="289" Speed="30" />
+    <Event id="290" Speed="30" />
+    <Event id="292" Speed="55" />
+    <Event id="293" Speed="55" />
+    <Event id="294" Speed="55" />
+    <Event id="358" Speed="55" />
+    <Event id="295" Speed="55" />
+    <Event id="296" Speed="55" />
+    <Event id="297" Speed="55" />
+    <Event id="299" Speed="70" />
+    <Event id="302" Speed="70" />
+    <Event id="360" Speed="10" />
+    <Event id="362" Speed="30" />
+    <Event id="364" Speed="55" />
+    <Event id="366" Speed="70" />
+    <Event id="368" Speed="70" />
+    <Event id="379" Speed="10" />
+    <Event id="381" Speed="30" />
+    <Event id="383" Speed="55" />
+    <Event id="385" Speed="70" />
+    <Event id="387" Speed="70" />
+    <Event id="313" Speed="10" />
+    <Event id="315" Speed="30" />
+    <Event id="317" Speed="55" />
+    <Event id="319" Speed="70" />
+    <Event id="322" Speed="70" />
+    <Event id="410" Speed="10" />
+    <Event id="411" Speed="10" />
+    <Event id="412" Speed="10" />
+    <Event id="495" Speed="10" />
+    <Event id="413" Speed="10" />
+    <Event id="414" Speed="10" />
+    <Event id="415" Speed="10" />
+    <Event id="417" Speed="30" />
+    <Event id="418" Speed="30" />
+    <Event id="419" Speed="30" />
+    <Event id="496" Speed="30" />
+    <Event id="420" Speed="30" />
+    <Event id="421" Speed="30" />
+    <Event id="422" Speed="30" />
+    <Event id="424" Speed="55" />
+    <Event id="425" Speed="55" />
+    <Event id="426" Speed="55" />
+    <Event id="497" Speed="55" />
+    <Event id="427" Speed="55" />
+    <Event id="428" Speed="55" />
+    <Event id="429" Speed="55" />
+    <Event id="431" Speed="70" />
+    <Event id="434" Speed="70" />
+    <Event id="438" Speed="10" />
+    <Event id="439" Speed="10" />
+    <Event id="440" Speed="10" />
+    <Event id="498" Speed="10" />
+    <Event id="441" Speed="10" />
+    <Event id="442" Speed="10" />
+    <Event id="443" Speed="10" />
+    <Event id="445" Speed="30" />
+    <Event id="446" Speed="30" />
+    <Event id="447" Speed="30" />
+    <Event id="499" Speed="30" />
+    <Event id="448" Speed="30" />
+    <Event id="449" Speed="30" />
+    <Event id="450" Speed="30" />
+    <Event id="452" Speed="55" />
+    <Event id="453" Speed="55" />
+    <Event id="454" Speed="55" />
+    <Event id="626" Speed="55" />
+    <Event id="455" Speed="55" />
+    <Event id="456" Speed="55" />
+    <Event id="457" Speed="55" />
+    <Event id="459" Speed="70" />
+    <Event id="462" Speed="70" />
+    <Event id="521" Speed="10" />
+    <Event id="522" Speed="10" />
+    <Event id="523" Speed="10" />
+    <Event id="651" Speed="10" />
+    <Event id="524" Speed="10" />
+    <Event id="525" Speed="10" />
+    <Event id="526" Speed="10" />
+    <Event id="528" Speed="30" />
+    <Event id="529" Speed="30" />
+    <Event id="530" Speed="30" />
+    <Event id="652" Speed="30" />
+    <Event id="531" Speed="30" />
+    <Event id="532" Speed="30" />
+    <Event id="533" Speed="30" />
+    <Event id="535" Speed="55" />
+    <Event id="536" Speed="55" />
+    <Event id="537" Speed="55" />
+    <Event id="653" Speed="55" />
+    <Event id="538" Speed="55" />
+    <Event id="539" Speed="55" />
+    <Event id="540" Speed="55" />
+    <Event id="542" Speed="70" />
+    <Event id="545" Speed="70" />
+    <Event id="546" Speed="10" />
+    <Event id="548" Speed="30" />
+    <Event id="550" Speed="55" />
+    <Event id="552" Speed="70" />
+    <Event id="555" Speed="70" />
+    <Event id="556" Speed="10" />
+    <Event id="558" Speed="30" />
+    <Event id="560" Speed="55" />
+    <Event id="562" Speed="70" />
+    <Event id="565" Speed="70" />
+    <Event id="566" Speed="10" />
+    <Event id="568" Speed="30" />
+    <Event id="570" Speed="55" />
+    <Event id="572" Speed="70" />
+    <Event id="575" Speed="70" />
+    <Event id="576" Speed="10" />
+    <Event id="577" Speed="10" />
+    <Event id="578" Speed="10" />
+    <Event id="654" Speed="10" />
+    <Event id="579" Speed="10" />
+    <Event id="580" Speed="10" />
+    <Event id="581" Speed="10" />
+    <Event id="583" Speed="30" />
+    <Event id="584" Speed="30" />
+    <Event id="585" Speed="30" />
+    <Event id="655" Speed="30" />
+    <Event id="586" Speed="30" />
+    <Event id="587" Speed="30" />
+    <Event id="588" Speed="30" />
+    <Event id="590" Speed="55" />
+    <Event id="591" Speed="55" />
+    <Event id="592" Speed="55" />
+    <Event id="656" Speed="55" />
+    <Event id="593" Speed="55" />
+    <Event id="594" Speed="55" />
+    <Event id="595" Speed="55" />
+    <Event id="597" Speed="70" />
+    <Event id="600" Speed="70" />
+    <Event id="604" Speed="10" />
+    <Event id="606" Speed="30" />
+    <Event id="608" Speed="55" />
+    <Event id="610" Speed="70" />
+    <Event id="613" Speed="70" />
+    <Event id="614" Speed="10" />
+    <Event id="616" Speed="30" />
+    <Event id="618" Speed="55" />
+    <Event id="620" Speed="70" />
+    <Event id="623" Speed="70" />
+    <Event id="710" Speed="10" />
+    <Event id="711" Speed="10" />
+    <Event id="712" Speed="10" />
+    <Event id="812" Speed="10" />
+    <Event id="713" Speed="10" />
+    <Event id="714" Speed="10" />
+    <Event id="715" Speed="10" />
+    <Event id="717" Speed="30" />
+    <Event id="718" Speed="30" />
+    <Event id="719" Speed="30" />
+    <Event id="813" Speed="30" />
+    <Event id="720" Speed="30" />
+    <Event id="721" Speed="30" />
+    <Event id="722" Speed="30" />
+    <Event id="724" Speed="55" />
+    <Event id="725" Speed="55" />
+    <Event id="726" Speed="55" />
+    <Event id="814" Speed="55" />
+    <Event id="727" Speed="55" />
+    <Event id="728" Speed="55" />
+    <Event id="729" Speed="55" />
+    <Event id="731" Speed="70" />
+    <Event id="734" Speed="70" />
+    <Event id="750" Speed="10" />
+    <Event id="751" Speed="10" />
+    <Event id="752" Speed="10" />
+    <Event id="818" Speed="10" />
+    <Event id="753" Speed="10" />
+    <Event id="754" Speed="10" />
+    <Event id="755" Speed="10" />
+    <Event id="757" Speed="30" />
+    <Event id="758" Speed="30" />
+    <Event id="759" Speed="30" />
+    <Event id="819" Speed="30" />
+    <Event id="760" Speed="30" />
+    <Event id="761" Speed="30" />
+    <Event id="762" Speed="30" />
+    <Event id="764" Speed="55" />
+    <Event id="765" Speed="55" />
+    <Event id="766" Speed="55" />
+    <Event id="820" Speed="55" />
+    <Event id="767" Speed="55" />
+    <Event id="768" Speed="55" />
+    <Event id="769" Speed="55" />
+    <Event id="771" Speed="70" />
+    <Event id="774" Speed="70" />
+    <Event id="783" Speed="10" />
+    <Event id="785" Speed="30" />
+    <Event id="787" Speed="55" />
+    <Event id="789" Speed="70" />
+    <Event id="792" Speed="70" />
+    <Event id="825" Speed="10" />
+    <Event id="827" Speed="30" />
+    <Event id="829" Speed="55" />
+    <Event id="831" Speed="70" />
+    <Event id="834" Speed="70" />
+    <Event id="928" Speed="10" />
+    <Event id="930" Speed="30" />
+    <Event id="932" Speed="55" />
+    <Event id="934" Speed="70" />
+    <Event id="937" Speed="70" />
+    <Event id="1517" Speed="10" />
+    <Event id="1519" Speed="30" />
+    <Event id="1521" Speed="55" />
+    <Event id="1523" Speed="70" />
+    <Event id="1526" Speed="70" />
+    <Event id="1531" Speed="10" />
+    <Event id="1533" Speed="30" />
+    <Event id="1535" Speed="55" />
+    <Event id="1537" Speed="70" />
+    <Event id="1540" Speed="70" />
+    <Event id="1545" Speed="10" />
+    <Event id="1547" Speed="30" />
+    <Event id="1549" Speed="55" />
+    <Event id="1551" Speed="70" />
+    <Event id="1554" Speed="70" />
+    <Event id="1571" Speed="10" />
+    <Event id="1573" Speed="30" />
+    <Event id="1575" Speed="55" />
+    <Event id="1577" Speed="70" />
+    <Event id="1495" Speed="70" />
+    <Event id="1579" Speed="70" />
+    <Event id="1807" Speed="10" />
+    <Event id="1809" Speed="30" />
+    <Event id="1811" Speed="55" />
+    <Event id="1813" Speed="70" />
+    <Event id="1816" Speed="70" />
+    <Event id="1820" Speed="10" />
+    <Event id="1822" Speed="30" />
+    <Event id="1824" Speed="55" />
+    <Event id="1826" Speed="70" />
+    <Event id="1829" Speed="70" />
+</SpeedImpact>
+<AffectedLength>
+	<Label value="1" Metric="1 km" Imperial="½ mile" />
+	<Label value="2" Metric="2 km" Imperial="1 miles" />
+	<Label value="3" Metric="3 km" Imperial="2 miles" />
+	<Label value="4" Metric="4 km" Imperial="2 miles" />
+	<Label value="5" Metric="5 km" Imperial="3 miles" />
+	<Label value="6" Metric="6 km" Imperial="4 miles" />
+	<Label value="7" Metric="7 km" Imperial="4 miles" />
+	<Label value="8" Metric="8 km" Imperial="5 miles" />
+	<Label value="9" Metric="9 km" Imperial="6 miles" />
+	<Label value="10" Metric="10 km" Imperial="6 miles" />
+	<Label value="11" Metric="12 km" Imperial="7 miles" />
+	<Label value="12" Metric="14 km" Imperial="9 miles" />
+	<Label value="13" Metric="16 km" Imperial="10 miles" />
+	<Label value="14" Metric="18 km" Imperial="11 miles" />
+	<Label value="15" Metric="20 km" Imperial="10 miles" />
+	<Label value="16" Metric="25 km" Imperial="15 miles" />
+	<Label value="17" Metric="30 km" Imperial="20 miles" />
+	<Label value="18" Metric="35 km" Imperial="20 miles" />
+	<Label value="19" Metric="40 km" Imperial="25 miles" />
+	<Label value="20" Metric="45 km" Imperial="30 miles" />
+	<Label value="21" Metric="50 km" Imperial="30 miles" />
+	<Label value="22" Metric="55 km" Imperial="35 miles" />
+	<Label value="23" Metric="60 km" Imperial="35 miles" />
+	<Label value="24" Metric="65 km" Imperial="40 miles" />
+	<Label value="25" Metric="70 km" Imperial="45 miles" />
+	<Label value="26" Metric="75 km" Imperial="45 miles" />
+	<Label value="27" Metric="80 km" Imperial="50 miles" />
+	<Label value="28" Metric="85 km" Imperial="55 miles" />
+	<Label value="29" Metric="90 km" Imperial="55 miles" />
+	<Label value="30" Metric="95 km" Imperial="60 miles" />
+	<Label value="31" Metric="100 km" Imperial="60 miles" />
+	<Label value="0" Metric=">100 km" Imperial=">60 miles" />
+</AffectedLength>

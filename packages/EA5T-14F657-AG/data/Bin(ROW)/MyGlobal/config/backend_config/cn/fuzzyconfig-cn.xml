@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Delimiters value=" !\&quot;#$%&amp;()*+,-./:;&lt;=&gt;?@[\\]^_{}~¡£§°¿µ‘€·"/>
+<Region Type="CN">
+    <FuzzyMatches>
+    </FuzzyMatches>
+    <SpecialFuzzy>        
+    </SpecialFuzzy>
+    <LocaleCharacters>
+	<!-- Punctuation -->
+        <!-- ! " # $ % & ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ { } ~ ¡ £ § ° ¿ µ ‘ € -->    
+        <LocaleCharMap localechar="!" value=" " />
+        <LocaleCharMap localechar="&quot;" value=" " />
+        <LocaleCharMap localechar="#" value=" " />
+        <LocaleCharMap localechar="$" value=" " />
+        <LocaleCharMap localechar="%" value=" " />
+        <LocaleCharMap localechar="&amp;" value=" " />
+        <LocaleCharMap localechar="(" value=" " />
+        <LocaleCharMap localechar=")" value=" " />
+        <LocaleCharMap localechar="*" value=" " />
+        <LocaleCharMap localechar="+" value=" " />
+        <LocaleCharMap localechar="," value=" " />
+        <LocaleCharMap localechar="-" value=" " />
+        <LocaleCharMap localechar="." value=" " />
+        <LocaleCharMap localechar="/" value=" " />
+        <LocaleCharMap localechar=":" value=" " />
+        <LocaleCharMap localechar=";" value=" " />
+        <LocaleCharMap localechar="&lt;" value=" " />
+        <LocaleCharMap localechar="=" value=" " />
+        <LocaleCharMap localechar="&gt;" value=" " />
+        <LocaleCharMap localechar="?" value=" " />
+        <LocaleCharMap localechar="@" value=" " />
+        <LocaleCharMap localechar="[" value=" " />
+        <LocaleCharMap localechar="\" value=" " />
+        <LocaleCharMap localechar="]" value=" " />
+        <LocaleCharMap localechar="^" value=" " />
+        <LocaleCharMap localechar="_" value=" " />
+        <LocaleCharMap localechar="{" value=" " />
+        <LocaleCharMap localechar="}" value=" " />
+        <LocaleCharMap localechar="~" value=" " />
+        <LocaleCharMap localechar="¡" value=" " />
+        <LocaleCharMap localechar="£" value=" " />
+        <LocaleCharMap localechar="§" value=" " />
+        <LocaleCharMap localechar="°" value=" " />
+        <LocaleCharMap localechar="¿" value=" " />
+        <LocaleCharMap localechar="µ" value=" " />
+        <LocaleCharMap localechar="‘" value=" " />
+        <LocaleCharMap localechar="€" value=" " /> 
+        <LocaleCharMap localechar="·" value=" " />		
+    </LocaleCharacters>
+	<PinYinTable>
+        <PinYin value="BA,BO,BAI,BEI,BAO,BAN,BEN,BANG,BENG,BU,BI,BIE,BIAO,BIAN,BIN,BING"                                              acronym="B"/>
+		<PinYin value="PA,PO,PAI,PEI,PAO,POU,PAN,PEN,PANG,PENG,PU,PI,PIE,PIAO,PIAN,PIN,PING"                                          acronym="P"/>
+		<PinYin value="MA,MO,ME,MAI,MEI,MAO,MOU,MAN,MEN,MANG,MENG,MU,MI,MIE,MIAO,MIU,MIAN,MIN,MING"                                   acronym="M"/>
+		<PinYin value="FA,FO,FEI,FOU,FAN,FEN,FANG,FENG,FU"                                                                            acronym="F"/>
+		<PinYin value="DA,DE,DAI,DEI,DAO,DOU,DAN,DEN,DANG,DENG,DONG,DU,DUO,DUI,DUAN,DUN,DI,DIA,DIE,DIAO,DIU,DIAN,DING"                acronym="D"/>
+		<PinYin value="TA,TE,TAI,TEI,TAO,TOU,TAN,TANG,TENG,TONG,TU,TUO,TUI,TUAN,TUN,TI,TIE,TIAO,TIAN,TING"                            acronym="T"/>
+		<PinYin value="NA,NE,NAI,NEI,NAO,NOU,NAN,NEN,NANG,NENG,NONG,NU,NUO,NUAN,NUN,NI,NIE,NIAO,NIU,NIAN,NIANG,NIN,NING,NV,NVE"       acronym="N"/>
+		<PinYin value="LA,LE,LAI,LEI,LAO,LOU,LAN,LANG,LENG,LONG,LU,LUO,LUAN,LUN,LI,LIA,LIE,LIAO,LIU,LIAN,LIANG,LIN,LING,LV,LVE"       acronym="L"/>
+		<PinYin value="GA,GE,GAI,GEI,GAO,GOU,GAN,GEN,GANG,GENG,GONG,GU,GUA,GUO,GUAI,GUI,GUAN,GUANG,GUN"                               acronym="G"/>
+		<PinYin value="KA,KE,KAI,KEI,KAO,KOU,KAN,KEN,KANG,KENG,KONG,KU,KUA,KUO,KUAI,KUI,KUAN,KUANG,KUN"                               acronym="K"/>
+		<PinYin value="HA,HE,HAI,HEI,HAO,HOU,HAN,HEN,HANG,HENG,HONG,HU,HUA,HUO,HUAI,HUI,HUAN,HUANG,HUN"                               acronym="H"/>
+		<PinYin value="ZA,ZE,ZAI,ZEI,ZAO,ZOU,ZAN,ZEN,ZANG,ZENG,ZONG,ZU,ZUO,ZUI,ZUAN,ZUN,ZI"                                           acronym="Z"/>
+		<PinYin value="CA,CE,CAI,CAO,COU,CAN,CEN,CANG,CENG,CONG,CU,CUO,CUI,CUAN,CUN,CI"                                               acronym="C"/>
+		<PinYin value="SA,SE,SAI,SAO,SOU,SAN,SEN,SANG,SENG,SONG,SU,SUO,SUI,SUAN,SUN,SI"                                               acronym="S"/>
+		<PinYin value="ZHA,ZHE,ZHAI,ZHEI,ZHAO,ZHOU,ZHAN,ZHEN,ZHANG,ZHENG,ZHONG,ZHU,ZHUA,ZHUO,ZHUAI,ZHUI,ZHUAN,ZHUANG,ZHUN,ZHI"        acronym="Z"/>
+		<PinYin value="CHA,CHE,CHAI,CHAO,CHOU,CHAN,CHEN,CHANG,CHENG,CHONG,CHU,CHUA,CHUO,CHUAI,CHUI,CHUAN,CHUANG,CHUN,CHI"             acronym="C"/>
+		<PinYin value="SHA,SHE,SHAI,SHEI,SHAO,SHOU,SHAN,SHEN,SHANG,SHENG,SHU,SHUA,SHUO,SHUAI,SHUI,SHUAN,SHUANG,SHUN,SHI"              acronym="S"/>
+		<PinYin value="RE,RAO,ROU,RAN,REN,RANG,RENG,RONG,RU,RUA,RUO,RUI,RUAN,RUANG,RUN,RI"                                            acronym="R"/>
+		<PinYin value="JI,JIA,JIE,JIAO,JIU,JIAN,JIANG,JIN,JING,JIONG,JU,JUE,JUAN,JUN"                                                 acronym="J"/>
+		<PinYin value="QI,QIA,QIE,QIAO,QIU,QIAN,QIANG,QIN,QING,QIONG,QU,QUE,QUAN,QUN"                                                 acronym="Q"/>
+		<PinYin value="XI,XIA,XIE,XIAO,XIU,XIAN,XIANG,XIN,XING,XIONG,XU,XUE,XUAN,XUN"                                                 acronym="X"/>
+		<PinYin value="A,AI,AO,AN,ANG"                                                                                                acronym="A"/>
+		<PinYin value="O,OU,ONG"                                                                                                      acronym="O"/>
+		<PinYin value="E,EI,EN,ENG,ER"                                                                                                acronym="E"/>
+		<PinYin value="WU,WA,WO,WAI,WEI,WAN,WANG,WEN,WENG"                                                                            acronym="W"/>
+		<PinYin value="YI,YA,YE,YAO,YOU,YAN,YANG,YIN,YING,YONG,YU,YUE,YUAN,YUN"                                                       acronym="Y"/>
+    </PinYinTable>
+</Region>

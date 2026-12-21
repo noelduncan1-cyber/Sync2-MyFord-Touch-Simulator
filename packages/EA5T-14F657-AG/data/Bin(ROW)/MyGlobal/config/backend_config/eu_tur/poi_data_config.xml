@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDescription>
+    <!--common information-->
+    <Module value="POI"/>
+	<Project value="wolverine"/>
+    <Region value="eu"/>
+    <Version value="1.0.0"/>
+    <CreationTime value="2012-04-16"/>
+    
+    <!--mandatory -->
+    <DataSet>
+        <Data description="" name="tmdb">
+			<param name="path" value="poi_data_tur.tmdb"/>
+		</Data>
+        <Data description="" name="category tree">
+			<param name="path" value="eu_categoryid_mapping.map"/>
+		</Data>       
+        <Data description="" name="dictionary">
+			<param name="path" value="poi_tur.dict"/>
+		</Data>
+        <Data description="" name="fuzzy config">
+			<param name="path" value="fuzzyconfig-tur.xml"/>
+		</Data>
+    </DataSet>
+    <!--optional-->
+    <FeatureSet>
+        <Feature description="" name="near by smart speller">
+			<param name="spatial index file" value="./"/>
+			<param name="index file" value="poi_near_by_speller_tur.index"/>
+		</Feature>
+        <Feature description="" name="in state smart speller">
+			<param name="index file" value="poi_in_state_speller_tur.index"/>
+		</Feature>        
+        <Feature description="" name="via michelin poi">
+			<param name="description file" value="eu_michelin.desc"/>
+		</Feature>        
+        <Feature description="" name="packed file">
+			<param name="file list" value="poi_near_by_speller_tur.index,poi_in_state_speller_tur.index"/>
+		</Feature>
+    </FeatureSet>
+ </DataDescription>

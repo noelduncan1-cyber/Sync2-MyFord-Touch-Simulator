@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDescription>
+    <AdminRules>
+       <AdminRulesConfig path="admin_rules.xml"/>
+    </AdminRules>
+    <Resource>
+        <TmdData path="lmore_data\" BufferSize="10680064" />   
+        <DisplayData path="display_data\" /> 
+    </Resource>
+    <Routing>
+        <RCM path="rcm\rcm_all_type.xml" />
+        <EcoRcm path="shortcut_weight\rcm_eco.xml"/>
+        <EcoInfoTable>
+            <VehicleBasicInfo VehicleModel="0"  VehicleEngineType1="R" VehicleEngineType2="9"  VehicleDriveType="255" GasCurveMoudle="4" GroupName="wolverine4" VehicleWeight="4500" />  
+            <VehicleBasicInfo VehicleModel="0"  VehicleEngineType1="K" VehicleEngineType2="P"  VehicleDriveType="2"   GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4500" />  
+            <VehicleBasicInfo VehicleModel="0"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4500" />  
+            <VehicleBasicInfo VehicleModel="1"  VehicleEngineType1="R" VehicleEngineType2="9"  VehicleDriveType="255" GasCurveMoudle="4" GroupName="wolverine4" VehicleWeight="5000" />
+            <VehicleBasicInfo VehicleModel="1"  VehicleEngineType1="K" VehicleEngineType2="p"  VehicleDriveType="2"   GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="5000" />  
+            <VehicleBasicInfo VehicleModel="1"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="5000" />  
+            <VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="U" VehicleEngineType2="A"  VehicleDriveType="255" GasCurveMoudle="3" GroupName="cd4" VehicleWeight="3700" />  
+            <VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="R" VehicleEngineType2="9"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="3000" />
+            <VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="N" VehicleEngineType2="G"  VehicleDriveType="255" GasCurveMoudle="1" GroupName="c346n" VehicleWeight="3000" />  
+            <VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="K" VehicleEngineType2="D"  VehicleDriveType="255" GasCurveMoudle="7" GroupName="bev" VehicleWeight="3700" />  
+            <VehicleBasicInfo VehicleModel="2"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="4" GroupName="wolverine4" VehicleWeight="3000" />  
+            <VehicleBasicInfo VehicleModel="3"  VehicleEngineType1="J" VehicleEngineType2="T"  VehicleDriveType="255" GasCurveMoudle="4" GroupName="wolverine4" VehicleWeight="4000" />
+            <VehicleBasicInfo VehicleModel="3"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4000" />  
+            <VehicleBasicInfo VehicleModel="4"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4900" />  
+            <VehicleBasicInfo VehicleModel="5"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4900" />  
+            <VehicleBasicInfo VehicleModel="6"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4400" />
+            <VehicleBasicInfo VehicleModel="7"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4400" />  
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="U" VehicleEngineType2="3"  VehicleDriveType="255" GasCurveMoudle="1" GroupName="c346n" VehicleWeight="3800" />  
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="U" VehicleEngineType2="A"  VehicleDriveType="255" GasCurveMoudle="3" GroupName="cd4" VehicleWeight="4400" />  
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="T" VehicleEngineType2="8"  VehicleDriveType="255" GasCurveMoudle="1" GroupName="c346n" VehicleWeight="3800" />
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="T" VehicleEngineType2="7"  VehicleDriveType="255" GasCurveMoudle="1" GroupName="c346n" VehicleWeight="3800" />  
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="T" VehicleEngineType2="N"  VehicleDriveType="255" GasCurveMoudle="4" GroupName="wolverine4" VehicleWeight="3800" />  
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="N" VehicleEngineType2="G"  VehicleDriveType="255" GasCurveMoudle="1" GroupName="c346n" VehicleWeight="3800" />  
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="K" VehicleEngineType2="P"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4200" />
+            <VehicleBasicInfo VehicleModel="8"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="6" GroupName="wolverine6" VehicleWeight="3800" />  
+            <VehicleBasicInfo VehicleModel="9"  VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="3000" />  
+            <VehicleBasicInfo VehicleModel="15" VehicleEngineType1="U" VehicleEngineType2="A"  VehicleDriveType="255" GasCurveMoudle="3" GroupName="cd4" VehicleWeight="3700" />  
+            <VehicleBasicInfo VehicleModel="18" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4800" />
+            <VehicleBasicInfo VehicleModel="21" VehicleEngineType1="K" VehicleEngineType2="P"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4200" />
+            <VehicleBasicInfo VehicleModel="21" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="6" GroupName="wolverine6" VehicleWeight="4000" />  
+            <VehicleBasicInfo VehicleModel="26" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="4500" />  
+            <VehicleBasicInfo VehicleModel="28" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="3618" />
+            <VehicleBasicInfo VehicleModel="29" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="8" GroupName="p375" VehicleWeight="4500" />  
+            <VehicleBasicInfo VehicleModel="30" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="8" GroupName="p375" VehicleWeight="4500" />  
+            <VehicleBasicInfo VehicleModel="31" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="7000" />  
+            <VehicleBasicInfo VehicleModel="31" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="7000" />
+            <VehicleBasicInfo VehicleModel="32" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="6700" />  
+            <VehicleBasicInfo VehicleModel="34" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="6700" />  
+            <VehicleBasicInfo VehicleModel="35" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="5801" />  
+            <VehicleBasicInfo VehicleModel="36" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="5986" />
+            <VehicleBasicInfo VehicleModel="38" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="2500" />  
+            <VehicleBasicInfo VehicleModel="40" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="5000" />  
+            <VehicleBasicInfo VehicleModel="42" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="5" GroupName="wolverine5" VehicleWeight="6000" />  
+            <VehicleBasicInfo VehicleModel="43" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="6800" />
+            <VehicleBasicInfo VehicleModel="43" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="6800" />  
+            <VehicleBasicInfo VehicleModel="44" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="6900" />  
+            <VehicleBasicInfo VehicleModel="44" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="6900" />  
+            <VehicleBasicInfo VehicleModel="45" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="7647" />
+            <VehicleBasicInfo VehicleModel="45" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="7647" />  
+            <VehicleBasicInfo VehicleModel="46" VehicleEngineType1="T" VehicleEngineType2="R"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="8500" />  
+            <VehicleBasicInfo VehicleModel="46" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="2" GroupName="p473" VehicleWeight="8500" />  
+            <VehicleBasicInfo VehicleModel="49" VehicleEngineType1="T" VehicleEngineType2="P"  VehicleDriveType="255" GasCurveMoudle="6" GroupName="wolverine6" VehicleWeight="3700" />
+            <VehicleBasicInfo VehicleModel="49" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="8" GroupName="p375" VehicleWeight="4000" />  
+            <VehicleBasicInfo VehicleModel="50" VehicleEngineType1="*" VehicleEngineType2="*"  VehicleDriveType="255" GasCurveMoudle="8" GroupName="p375" VehicleWeight="4500" /> 
+        </EcoInfoTable>
+        <ShortcutWeight path="shortcut_weight\" BasicFileName="eco_weight.binary"  AccFileName="acc_weight.binary"/>
+    </Routing>
+    <Traffic>
+        <Win32Sqlite path="traffic_data\Traffic.db" />
+        <OnBoardSqlite path="\TempData\Traffic.db" />
+        <TmcIdData path="traffic_data"/>
+        <HistoricalSpeedData path="traffic_data"/>
+        <EventTableData path="traffic_data"/>
+    </Traffic>  
+    <DynamicSpeed>
+        <LowerLevelTmdbData path="traffic_data\compiler-eu1.tmdb"/>
+        <UpperLevelTmdbData path="traffic_data\compiler-eu.tmdb"/>
+        <EdgePatternData path="traffic_data\global_edge_pattern.binary"/>
+        <HazardSpotData path="traffic_data/hazard_spot.tmdb" />
+    </DynamicSpeed>
+</DataDescription>
+

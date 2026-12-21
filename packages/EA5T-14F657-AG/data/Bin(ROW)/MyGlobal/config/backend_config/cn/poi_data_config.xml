@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDescription>
+    <!--common information-->
+    <Module value="POI"/>
+	<Project value="wolverine"/>
+    <Region value="cn"/>
+    <Version value="1.0.0"/>
+    <CreationTime value="2012-06-26"/>
+    
+    <!--mandatory -->
+    <DataSet>
+        <Data description="" name="tmdb">
+			<param name="path" value="poi_data_cn.tmdb"/>
+		</Data>
+        <Data description="" name="category tree">
+			<param name="path" value="cn_categoryid_mapping.map"/>
+		</Data>       
+        <Data description="" name="dictionary">
+			<param name="path" value="poi_cn.dict"/>
+		</Data>
+        <Data description="" name="fuzzy config">
+			<param name="path" value="fuzzyconfig-cn.xml"/>
+		</Data>
+    </DataSet>
+	
+    <!--optional-->
+    <FeatureSet>
+        <Feature description="" name="near by smart speller">
+			<param name="spatial index file" value="nearby"/>
+			<param name="index file" value="poi_near_by_speller_cn.index"/>
+		</Feature>
+        <Feature description="" name="in state smart speller">
+			<param name="index file" value="poi_in_state_speller_cn.index"/>
+		</Feature>
+        <Feature description="" name="in city smart speller">
+			<param name="index file" value="poi_in_city_speller_cn.index"/>
+		</Feature>      
+        <Feature description="" name="acronym search near by">
+			<param name="spatial index file" value="acronym"/>
+			<param name="index file" value="poi_acronym_near_by_cn.index"/>
+		</Feature>
+        <Feature description="" name="acronym search in state">
+			<param name="index file" value="poi_in_state_acronym_cn.index"/>
+		</Feature>
+        <Feature description="" name="acronym search in city">
+			<param name="index file" value="poi_in_city_acronym_cn.index"/>
+		</Feature>       
+        <Feature description="" name="packed file">
+			<param name="file list" value="poi_near_by_speller_cn.index,poi_in_state_speller_cn.index,poi_in_city_speller_cn.index,poi_acronym_near_by_cn.index,poi_in_state_acronym_cn.index,poi_in_city_acronym_cn.index"/>
+		</Feature>
+    </FeatureSet>
+ </DataDescription>

@@ -1,0 +1,345 @@
+﻿102006	o seu destino -
+102007	a seguir -
+102008	agora -
+102009	atenção! -
+102010	chegou -
+102013	consulte o mapa.
+102014	continue -
+102015	seguindo
+102016	a via actual.
+102017	a via actual-
+102018	em -
+102019	está a chegar -
+102020	por-
+102021	faça inversão de marcha -
+102025	terminal de ferry-boat -
+102027	guia de rota -
+102031	o ponto intermédio -
+102032	saia agora.
+102033	siga a -
+102034	Atenção! Terminal de Ferry-boat em frente
+102035	ao ponto intermédio -
+102036	ao seu destino -
+102037	ao seu destino.
+102038	até à -
+102039	apertada -
+102040	até chegar ao ponto intermédio.
+102041	até chegar à saída.
+102042	até chegar ao seu destino.
+102043	até chegar à rotunda.
+102044	até à saída.
+102045	até à saída -
+102046	de acesso restricto.
+102047	dentro de -
+102049	do lado direito -
+102050	do lado esquerdo -
+102051	e depois -
+102052	e entre na -
+102053	em direcção  a -
+102054	em frente -
+102055	em frente.
+102056	encontra-se -
+102057	entre -
+102058	entre na rotunda e -
+102059	escolhido.
+102060	está situado -
+102061	faça inversão de marcha.
+102062	faça uma inversão de marcha.
+102063	ligeira -
+102064	se for possível.
+102067	mantenha-se -
+102069	na -
+102068	na curva -
+102070	na próxima saída .
+102073	na rotunda e -
+102074	na saída -
+102075	na saída indicada -
+102076	na saída indicada.
+102077	saída.
+102078	na saída.
+102079	na segunda saída.
+102080	saída-
+102084	na terceira saída.
+102085	na via actual por -
+102086	numa zona -
+102087	numas instalações mais amplas.
+102091	para entrar na -
+102092	por automóvel. -
+102094	saia -
+102150	dez metros
+102151	vinte metros
+102152	trinta metros
+102153	quarenta metros
+102154	cinquenta metros
+102155	cem metros
+102156	cento e cinquenta metros
+102157	duzentos metros
+102158	trezentos metros
+102159	quatrocentos metros
+102160	quinhentos metros
+102161	seiscentos metros
+102162	setecentos metros
+102163	oitocentos metros
+102164	novecentos metros
+102165	um ponto um quilómetros
+102166	um ponto dois quilómetros
+102167	um ponto três quilómetros
+102168	um ponto quatro quilómetros
+102169	um ponto cinco quilómetros
+102170	um quilómetro
+102172	dois quilómetros
+102173	três quilómetros
+102174	quatro quilómetros
+102175	cinco quilómetros
+102176	seis quilómetros
+102177	sete quilómetros
+102178	oito quilómetros
+102179	nove quilómetros
+102180	dez quilómetros
+102181	uma décima de milha
+102182	duas décimas de milha
+102183	três décimas de milha
+102184	quatro décimas de milha
+102185	cinco décimas de milha
+102186	seis décimas de milha
+102187	sete décimas de milha
+102188	oito décimas de milha
+102189	nove décimas de milha
+102190	um quarto de milha
+102191	uma milha
+102192	uma milha e um quarto
+102193	uma milha e meia
+102194	duas milhas
+102195	três milhas
+102196	quatro milhas
+102197	cinco milhas
+102300	Dez jardas
+102301	Vinte jardas
+102302	Trinta jardas
+102303	Quarenta jardas
+102304	Cinquenta jardas
+102305	Cem jardas
+102308	este.
+102309	norte.
+102310	sul.
+102311	oeste.
+102312	nordeste.
+102313	noroeste.
+102314	sudeste.
+102315	sudoeste.
+102400	zero.
+102401	um.
+102402	dois.
+102403	três.
+102404	quatro.
+102405	cinco.
+102406	seis.
+102407	sete.
+102408	oito.
+102409	nove.
+102410	dez.
+102411	onze.
+102412	doze.
+102413	treze.
+102414	catorze.
+102415	quinze.
+102416	dezasseis.
+102417	dezassete.
+102418	dezoito.
+102419	dezanove.
+102420	vinte.
+102421	vinte e um
+102428	vinte e oito
+102430	trinta
+102431	trinta e um
+102438	trinta e oito
+102440	quarenta
+102441	quarenta e um
+102448	quarenta e oito
+102450	cinquenta
+102451	cinquenta e um
+102458	cinquenta e oito
+102460	sessenta
+102461	sessenta e um
+102468	sessenta e oito
+102470	setenta
+102471	setenta e um
+102478	setenta e oito
+102480	oitenta
+102481	oitenta e um
+102488	oitenta e oito
+102490	noventa
+102491	noventa e um
+102498	noventa e oito
+102500	zero -
+102501	um -
+102502	dois -
+102503	três -
+102504	quatro -
+102505	cinco -
+102506	seis -
+102507	sete -
+102508	oito -
+102509	nove -
+102510	dez -
+102511	onde -
+102512	doze -
+102513	treze -
+102514	catorze -
+102515	quinze -
+102516	dezasseis -
+102517	dezassete -
+102518	dezoito -
+102519	dezanove -
+102520	vinte -
+102521	vinte e um -
+102528	vinte e oito -
+102530	trinta -
+102531	trinta e um -
+102538	trinta e oito -
+102540	quarenta -
+102541	quarenta e um -
+102548	quarenta e oito -
+102550	cinquenta -
+102551	cinquenta e um -
+102558	cinquenta e oito -
+102560	sessenta
+102561	sessenta e um
+102568	sessenta e oito
+102570	setenta
+102571	setenta e um
+102578	setenta e oito
+102580	oitenta
+102581	oitenta e um
+102588	oitenta e oito
+102590	noventa
+102591	noventa e um
+102598	noventa e oito
+102611	cento
+102612	duzentos
+102613	trezentos
+102614	quatrocentos
+102615	quinhentos
+102616	seiscentos
+102617	setecentos
+102618	oitocentos
+102619	novecentos
+102621	cem.
+102622	duzentos.
+102623	trezentos
+102624	quatrocentos
+102625	quinhentos
+102626	seiscentos
+102627	setecentos
+102628	oitocentos
+102629	novecentos
+102631	mil -
+102632	dois mil -
+102633	três mil -
+102634	quatro mil -
+102635	cinco mil -
+102636	seiscentos -
+102637	setecentos -
+102638	oitocentos -
+102639	novecentos -
+102641	mil.
+102642	dois mil.
+102643	três mil.
+102644	quatro mil.
+102645	cinco mil.
+102646	seis mil.
+102647	sete mil.
+102648	oito mil.
+102649	nove mil.
+102733	sem acesso -
+102734	siga a -
+102725	situado -
+102729	terminado.
+102791	vire -
+102792	à direita -
+102793	à direita.
+102794	à esquerda -
+102795	à esquerda.
+102796	à saída.
+102797	"Respeite as regras de trânsito, mantenha-se atento e use o comando de voz quando se encontrar em movimento"
+102800	Siga para o trajecto marcado para iniciar o guia da rota.
+102713	na primeira
+102714	na segunda
+102715	na terceira
+102716	na quarta
+102717	na quinta
+102718	na sexta
+102719	na sétima
+102720	na oitava
+102721	na nona
+102722	na décima
+102723	na décima primeira
+102724	na décima segunda
+102198	A -
+102199	B -
+102200	C -
+102201	D -
+102202	E -
+102203	F -
+102204	G -
+102205	H - 
+102206	I - 
+102207	J - 
+102208	K - 
+102209	L - 
+102210	M - 
+102211	N - 
+102212	O - 
+102213	P - 
+102214	Q - 
+102215	R - 
+102216	S -
+102217	T - 
+102218	U - 
+102219	V - 
+102220	W - 
+102221	X - 
+102222	Y - 
+102223	Z - 
+102224	A.
+102225	B.
+102226	C.
+102227	D.
+102228	E.
+102229	F.
+102230	G.
+102231	H.
+102232	I.
+102233	J.
+102234	K.
+102235	L.
+102236	M.
+102237	N.
+102238	O.
+102239	P.
+102240	Q.
+102241	R.
+102242	S.
+102243	T.
+102244	U.
+102245	V.
+102246	W.
+102247	X.
+102248	Y.
+102249	Z.
+102735	O guia de rota será iniciado agora.
+102736	A calcular rota.
+102737	Não se encontra na rota calculada.
+102738	Não é possível calcular a rota, dado que o destino ou o ponto intermédio se encontra muito próximo da sua actual posição. Consulte o mapa.
+102739	Alteração da rota devido a problemas de trânsito.
+102740	Não é possível calcular a rota.
+102399	e
+102741	um -
+102742	logo que seja possível -
+102743	na via actual -
+102744	na via actual.
+102745	Atenção! Terminal de Ferry-boat em frente -
+102746	do lado esquerdo.
+102747	do lado direito.
+102748	ao ponto intermédio.
+           

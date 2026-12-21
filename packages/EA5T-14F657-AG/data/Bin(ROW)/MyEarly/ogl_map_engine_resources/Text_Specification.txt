@@ -1,0 +1,30 @@
+Font Specification Approved by Ford (12/17/2009)
+Benjamin Poiesz
+
+BASE FONT PARAMETERS
+Image Editor:			GIMP
+Typeface: 			Consolas Bold (monospace)
+Size:				26pt
+Smoothing:			Antialiased
+Vertical Spacing:		+6.0 pt
+Kerning:			+1.7 pt
+Color:				255,255,255
+Encoding:			ISO 8859-1
+
+BORDER PARAMETERS
+
+Image Editor:			Paint.NET
+Method:				Outline Object
+Width:				3pt
+Softness:			250
+Color:				0,0,0
+
+C-Array CONVERSION
+Converter:			binso.exe
+
+OUTPUT FILES
+
+GIMP Image File: 		ConsolasNewIsoWhite.xcf
+Paint.NET Image File:		ConsolasNewIsoWhiteBorder.png
+OpenGL Bitmap File:		ConsolasNewIsoWhiteBorder.bmp
+Bitmap C-Array:			ConsolasNewIsoWhite.c (has full binary bitmap data, including header)

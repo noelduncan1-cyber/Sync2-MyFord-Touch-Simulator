@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<roadmapping>
+	<mappingkey key="priority"/>
+	<roadmapping roadtype="-1" priority="1" opengltype="residential" />
+	<roadmapping roadtype="-1" priority="2" opengltype="street" />
+	<roadmapping roadtype="-1" priority="3" opengltype="artery" />
+	<roadmapping roadtype="-1" priority="4" opengltype="highway" />
+	<roadmapping roadtype="-1" priority="5" opengltype="highway" />
+</roadmapping>

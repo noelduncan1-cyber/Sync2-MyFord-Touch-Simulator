@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDescription>
+    <!--common information-->
+    <Module value="POI"/>
+	<Project value="wolverine"/>
+    <Region value="nauc"/>
+    <Version value="1.0.0"/>
+    <CreationTime value="2012-10-19"/>
+    
+    <!--mandatory -->
+    <DataSet>
+        <Data description="" name="tmdb">
+			<param name="path" value="poi_data_nauc.tmdb"/>
+		</Data>
+        <Data description="" name="category tree">
+			<param name="path" value="na_categoryid_mapping.map"/>
+		</Data>       
+        <Data description="" name="dictionary">
+			<param name="path" value="poi_nauc.dict"/>
+		</Data>
+        <Data description="" name="fuzzy config">
+			<param name="path" value="fuzzyconfig-na.xml"/>
+		</Data>
+    </DataSet>
+	
+    <!--optional-->
+    <FeatureSet>
+        <Feature description="" name="near by smart speller">
+			<param name="spatial index file" value="./"/>
+			<param name="index file" value="poi_near_by_speller_nauc.index"/>
+		</Feature>
+        <Feature description="" name="in state smart speller">
+			<param name="index file" value="poi_in_state_speller_nauc.index"/>
+		</Feature>     
+        <Feature description="" name="phone number smart speller">
+			<param name="index file" value="poi_phone_name_speller_nauc.index"/>
+		</Feature>
+		<Feature description="" name="dynamic poi">
+			<param name="fuel station id" value="60"/>
+			<param name="ski id" value="140"/>
+			<param name="charge station id" value="64"/>
+			<param name="movie theater id" value="121"/>
+		</Feature>   
+        <Feature description="" name="wide city poi">
+			<param name="description file" value="external.txt"/>
+		</Feature>
+        <Feature description="" name="packed file">
+			<param name="file list" value="poi_near_by_speller_nauc.index,poi_in_state_speller_nauc.index,poi_phone_name_speller_nauc.index"/>
+		</Feature>
+    </FeatureSet>
+ </DataDescription>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Service>
+	<Cache>
+        <!--unit of cache size is byte-->
+        <TmdbCache>
+            <FileCache size="2097152" />
+            <SpatialIndexCache size="2097152" />
+            <AttrIndexCache size="2097152" />
+            <NearBySpeller size="1048576" />
+            <NearByAcronym size="1048576" />
+        </TmdbCache>
+        <SmartSpeller>
+            <NearBy size="3145728" />
+            <InState size="3145728" />
+            <InCity size="3145728" />
+            <PhoneNumber size="3145728" />
+        </SmartSpeller>
+        <AcronymSearch>
+            <NearBy size="3145728" />
+            <InState size="3145728"/>
+            <InCity size="3145728"/>
+        </AcronymSearch>
+    </Cache>
+    <SearchParameter>
+        <!--unit of search radius or search width is mile-->
+        <CategorySearch>
+            <NearBy maxNumber="50" maxRadius="50"/>
+            <AlongRoute maxNumber="50" maxWidth="2" maxLength="100"/>
+            <InState maxNumber="50"/>
+            <InCity maxNumber="50"/>
+        </CategorySearch>
+        <NameSearch>
+            <NearBy maxNumber="50" maxRadius="50"/>
+            <AlongRoute maxNumber="50" maxWidth="2" maxLength="100"/>
+        </NameSearch>
+        <SmartSpeller>
+            <NearBy maxNumber="200" maxRadius="10"/>
+			<InState maxNumber="200"/>
+            <InCity maxNumber="200"/>
+			<PhoneNumber maxNumber="200"/>
+        </SmartSpeller>
+        <FranchiseSearch>
+            <NearBy maxNumber="50" maxRadius="50"/>
+            <AlongRoute maxNumber="50" maxWidth="2" maxLength="100"/>
+	        <InCity maxNumber="50"/>
+        </FranchiseSearch>
+        <GasStationSearch>
+            <NearBy maxNumber="50" maxRadius="50"/>
+            <AlongRoute maxNumber="50" maxWidth="2" maxLength="100"/>
+        </GasStationSearch>
+        <AirportSearch maxNumber="50" />
+        <DisplaySearch maxNumber="65535"/>
+        <NearExit maxNumber="40" maxRadius="1.0" exitCategory="1001,60,62,48,77"/>
+        <FuzzySearch>
+            <InState maxNumber="200"/>
+            <InCity maxNumber="200"/>
+            <NearBy maxNumber="200" maxRadius="10" startRadius="10"/>
+        </FuzzySearch>
+        <AcronymSearch>
+            <InState maxNumber="200"/>
+            <InCity maxNumber="200"/>
+            <NearBy maxNumber="200" maxRadius="10"/>
+        </AcronymSearch>
+    </SearchParameter>
+    <!--optional-->
+    <SearchRule>
+        <SearchLanguageMapping>
+            <Name>
+				<MappingTable searchLang="PYN" mappingLang="PYN,ENG"/>
+				<MappingTable searchLang="ENG" mappingLang="PYN,ENG"/>
+			</Name>
+			<Acronym>
+				<MappingTable searchLang="PYN" mappingLang="PYN"/>
+				<MappingTable searchLang="CHI" mappingLang="PYN"/>
+				<MappingTable searchLang="ENG" mappingLang="PYN"/>
+			</Acronym>
+        </SearchLanguageMapping>
+    </SearchRule>
+</Service>

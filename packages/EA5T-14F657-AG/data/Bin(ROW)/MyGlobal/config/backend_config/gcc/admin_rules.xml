@@ -1,0 +1,220 @@
+<?xml version="1.0"?>
+<CountryProfiles>
+
+ <!--AF-->
+    <Country name="ZAF" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="SubState" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <!--EU-->
+    <Country name="ALB" equivalent="AUT,BEL,BIH,CHE,CZE,DEU,ESP,FIN,FRA,GRC,ITA,LTU,LUX,POL,RUS,SRB,SVK">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="SubState" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <Country name="BGR" equivalent="DNK,EST,HRV,HUN,LIE,MKD,MLT,NLD,NOR,PRT,ROU,SVN,SWE,TUR,IMN,IRL,BLR,MDA,UKR,ISL,LVA,KOS">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <Country name="AND" equivalent="GIB,MCO,SMR,VAT,MNE">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="City" />
+            <Admin type="L3" value="SubCity" />
+            <Admin type="L4" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <Country name="GBR" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="SubState" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+
+
+    <!--CN-->
+    <Country name="CHN" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <!--SA-->
+    <Country name="BRA" equivalent="ARG,URY,COL,VEN,PER,FLK">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <Country name="CHL" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="SubState" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+
+    <!--MEA-->
+    <Country name="ARE" equivalent="BHR,SAU,OMN,QAT,KWT,EGY,JOR">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    <Country name="LBN" equivalent="MAR">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="SubState" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    
+    <!--MEA2-->
+    <Country name="ISR" equivalent="SYR">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <!--NA-->
+    <Country name="USA" equivalent="CAN,PRI,VIR">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="Substate" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+
+    <Country name="MEX" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    
+    <!--SEA-->
+    <Country name="BRN" equivalent="SGP">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="SubState" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    
+    <Country name="THA" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    
+    <Country name="IDN" equivalent="MYS,PHL">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="SubState" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    
+    <!--ANZ-->
+    <Country name="AUS" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="City" />
+            <Admin type="L4" value="SubCity" />
+            <Admin type="L5" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    
+    <Country name="NZL" equivalent="">
+        <AdminAreaMap>
+            <Admin type="IC" value="Country" />
+            <Admin type="L2" value="State" />
+            <Admin type="L3" value="SubState" />
+            <Admin type="L4" value="City" />
+            <Admin type="L5" value="SubCity" />
+            <Admin type="L6" value="LocalCity" />
+            <Admin type="PS" value="ZipCode" />
+        </AdminAreaMap>
+    </Country>
+    
+</CountryProfiles>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDescription>
+    <!--common information-->
+    <Module value="POI"/>
+	<Project value="wolverine"/>
+    <Region value="anz"/>
+    <Version value="1.0.0"/>
+    <CreationTime value="2013-04-08"/>
+    
+    <!--mandatory -->
+    <DataSet>
+        <Data description="" name="tmdb">
+		    <param name="path" value="poi_data_anz.tmdb"/>
+		</Data>
+        <Data description="" name="category tree">
+		    <param name="path" value="anz_categoryid_mapping.map"/>
+		</Data>       
+        <Data description="" name="dictionary">
+			<param name="path" value="poi_anz.dict"/>
+		</Data>
+        <Data description="" name="fuzzy config">
+			<param name="path" value="fuzzyconfig-anz.xml"/>
+		</Data>
+    </DataSet>
+    <!--optional-->
+    <FeatureSet>
+        <Feature description="" name="near by smart speller">
+			<param name="spatial index file" value="./"/>
+			<param name="index file" value="poi_near_by_speller_anz.index"/>
+		</Feature>
+        <Feature description="" name="in state smart speller">
+			<param name="index file" value="poi_in_state_speller_anz.index"/>
+		</Feature>
+        <Feature description="" name="packed file">
+			<param name="file list" value="poi_near_by_speller_anz.index,poi_in_state_speller_anz.index"/>
+		</Feature>
+    </FeatureSet>
+ </DataDescription>

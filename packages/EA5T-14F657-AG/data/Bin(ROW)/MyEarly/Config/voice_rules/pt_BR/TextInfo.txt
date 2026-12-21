@@ -1,0 +1,334 @@
+﻿102000	a orientação de rota está terminada.
+102001	a orientação será dada neste volume.
+102002	alto.
+102003	siga para a rota destacada -
+102004	e a orientação de rota será iniciada.
+102005	ativadas.
+102006	faça um retorno se for permitido -
+102010	baixo.
+102012	e depois -
+102013	a orientação de rota será iniciada neste momento.
+102014	você chegou -
+102015	no seu destino.
+102017	cautela.
+102018	área de dados do mapa incompleta -
+102019	o seu destino -
+102020	em frente.
+102021	o seu destino intermediário -
+102022	o seu destino intermediário.
+102023	à direita -
+102025	em frente -
+102026	à esquerda -
+102027	travessia de balsa -
+102028	dentro de -
+102030	na estrada atual.
+102031	para o seu destino -
+102033	até o círculo de tráfico.
+102039	ligeira -
+102040	à direita.
+102041	com cautela.
+102042	à esquerda.
+102043	acentuada -
+102045	confirme a sua mudança na seção de idiomas para -
+102046	continue dirigindo em frente.
+102047	continue dirigindo em frente -
+102048	saida -
+102049	vire -
+102050	saida.
+102051	pegue a -
+102052	pegue a saída -
+102055	segunda
+102056	terceira
+102057	quarta
+102058	quinta
+102059	sexta
+102060	sétima
+102061	oitava
+102062	nona
+102063	décima
+102064	décima primeira
+102065	décima segunda
+102066	saída indicada.
+102068	continue -
+102069	uma instalação maior -
+102070	desativadas.
+102074	continue na -
+102076	na -
+102077	em direção à -
+102078	siga -
+102079	encontra-se -
+102080	entre no círculo de tráfico -
+102081	em uma via -
+102083	existe uma travessia de balsa -
+102084	para a saída -
+102085	para a saída.
+102086	próxima saída.
+102087	segunda saída.
+102088	terceira saída.
+102090	existe uma travessia de balsa.
+102091	faça um retorno se for permitido.
+102097	faça uma curva -
+102098	calculando a rota.
+102100	consulte o mapa.
+102101	em -
+102118	fora da rota.
+102119	indicada para a -
+102120	inserindo dados da area incompleta do mapa.
+102121	insira o destino.
+102122	instruções vocais -
+102123	no seu destino intermediário -
+102124	no seu destino intermediário.
+102125	mais -
+102126	mantenha-se -
+102128	na estrada atual até - 
+102130	não foi possível fornecer uma rota para o seu destino ou destino intermediário uma vez que o mesmo está muito perto da sua localização atual.
+102131	não há nenhuma rota ativa.
+102132	no seu destino -
+102133	o cálculo da rota não foi efetuado com êxito.
+102134	o seu destino.
+102136	para -
+102137	para a -
+102138	para a faixa hov.
+102139	para sair da faixa hov.
+102140	primeira saída
+102142	seu destino -
+102143	sem acesso a veículos.
+102147	dez metros
+102148	vinte metros
+102149	cinquenta metros
+102150	cem metros
+102151	cento e cinquenta metros
+102152	duzentos metros
+102153	trezentos metros
+102154	quatrocentos metros
+102155	quinhentos metros
+102156	seiscentos metros
+102157	setecentos metros
+102158	oitocentos metros
+102159	novecentos metros
+102160	mil e cem metros
+102161	mil e duzentos metros
+102162	mil e trezentos metros
+102163	mil e quatrocentos metros
+102164	um quilômetro e meio
+102170	um quilômetro
+102172	dois quilômetros
+102173	três quilômetros
+102174	quatro quilômetros
+102175	cinco quilômetros
+102176	seis quilômetros
+102177	sete quilômetros
+102178	oito quilômetros
+102179	nove quilômetros
+102180	dez quilômetros
+102181	um décimo de milha
+102182	dois décimos de milha
+102183	três décimos de milha
+102184	quatro décimos de milha
+102185	meia milha
+102186	seis décimos de milha
+102187	sete décimos de milha
+102188	oito décimos de milha
+102189	nove décimos de milha
+102190	um quarto de milha
+102191	uma milha
+102192	uma milha e um quarto
+102193	uma milha e meia
+102194	duas milhas
+102195	três milhas
+102196	quatro milhas
+102197	cinco milhas
+102198	A -
+102199	B -
+102200	C -
+102201	D -
+102202	E -
+102203	F -
+102204	G -
+102205	H -
+102206	I -
+102207	J -
+102208	K -
+102209	L -
+102210	M -
+102211	N -
+102212	O -
+102213	P -
+102214	Q -
+102215	R -
+102216	S -
+102217	T -
+102218	U -
+102219	V -
+102220	W -
+102221	X -
+102222	Y -
+102223	Z -
+102224	A.
+102225	B.
+102226	C.
+102227	D.
+102228	E.
+102229	F.
+102230	G.
+102231	H.
+102232	I.
+102233	J.
+102234	K.
+102235	L.
+102236	M.
+102237	N.
+102238	O.
+102239	P.
+102240	Q.
+102241	R.
+102242	S.
+102243	T.
+102244	U.
+102245	V.
+102246	W.
+102247	X.
+102248	Y.
+102249	Z.
+102308	norte.
+102309	sul.
+102310	leste.
+102311	oeste.
+102312	nordeste.
+102313	noroeste.
+102314	sudeste.
+102315	sudoeste.
+102316	cinquenta pés
+102317	cem pés
+102318	duzentos pés
+102319	trezentos pés
+102320	quatrocentos pés
+102398	siga com cautela.
+102399	e - 
+102400	zero.
+102401	um.
+102402	dois.
+102403	três.
+102404	quatro.
+102405	cinco.
+102406	seis.
+102407	sete.
+102408	oito.
+102409	nove.
+102410	dez.
+102411	onze.
+102412	doze.
+102413	treze.
+102414	quatorze.
+102415	quinze.
+102416	dezesseis.
+102417	dezessete.
+102418	dezoito.
+102419	dezenove.
+102420	vinte.
+102421	vinte e um.
+102428	vinte e oito.
+102430	trinta.
+102431	trinta e um.
+102438	trinta e oito.
+102440	quarenta.
+102441	quarenta e um.
+102448	quarenta e oito.
+102450	cinquenta.
+102451	cinquenta e um.
+102458	cinquenta e oito.
+102460	sessenta.
+102461	sessenta e um.
+102468	sessenta e oito.
+102470	setenta.
+102471	setenta e um.
+102478	setenta e oito.
+102480	oitenta.
+102481	oitenta e um.
+102488	oitenta e oito.
+102490	noventa.
+102491	noventa e um.
+102498	noventa e oito.
+102500	zero -
+102501	um -
+102502	dois -
+102503	três -
+102504	quatro -
+102505	cinco -
+102506	seis -
+102507	sete -
+102508	oito -
+102509	nove -
+102510	dez -
+102511	onze -
+102512	doze -
+102513	treze -
+102514	quatorze -
+102515	quinze -
+102516	dezesseis -
+102517	dezessete -
+102518	dezoito -
+102519	dezenove -
+102520	vinte -
+102521	vinte e um -
+102528	vinte e oito -
+102530	trinta -
+102531	trinta e um -
+102538	trinta e oito -
+102540	quarenta -
+102541	quarenta e um -
+102548	quarenta e oito -
+102550	cinquenta -
+102551	cinquenta e um -
+102558	cinquenta e oito -
+102560	sessenta -
+102561	sessenta e um -
+102568	sessenta e oito -
+102570	setenta -
+102571	setenta e um -
+102578	setenta e oito -
+102580	oitenta -
+102581	oitenta e um -
+102588	oitenta e oito -
+102590	noventa -
+102591	noventa e um -
+102598	noventa e oito -
+102611	cento -
+102612	duzentos -
+102613	trezentos -
+102614	quatrocentos -
+102615	quinhentos -
+102616	seiscentos -
+102617	setecentos -
+102618	oitocentos -
+102619	novecentos -
+102621	cem.
+102622	duzentos.
+102623	trezentos.
+102624	quatrocentos.
+102625	quinhentos.
+102626	seiscentos.
+102627	setecentos.
+102628	oitocentos.
+102629	novecentos.
+102631	mil -
+102632	dois mil -
+102633	três mil -
+102634	quatro mil -
+102635	cinco mil -
+102636	seis mil -
+102637	sete mil -
+102638	oito mil -
+102639	nove mil -
+102641	mil.
+102642	dois mil.
+102643	três mil.
+102644	quatro mil.
+102645	cinco mil.
+102646	seis mil.
+102647	sete mil.
+102648	oito mil.
+102649	nove mil.
+102704	com acesso restrito.
+102710	siga as leis do trânsito esteja alerta e use comandos de voz ao dirigir.
+102726	sistema refazendo rota devido ao trânsito.

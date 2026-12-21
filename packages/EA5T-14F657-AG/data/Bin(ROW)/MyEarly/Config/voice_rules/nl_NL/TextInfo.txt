@@ -1,0 +1,352 @@
+﻿102003	Rijd naar de gemarkeerde route -
+102004	vervolgens begint de te volgen route.
+102006	een u-bocht maken.
+102007	maak nu een U-bocht.
+102008	een u-bocht maken -
+102009	indien mogelijk maak een u-bocht.
+102013	de te volgen route begint nu.
+102030	op deze weg -
+102031	tot uw bestemming.
+102033	tot aan de rotonde.
+102034	op deze weg.
+102035	rechtsaf gaan -
+102036	rechtsaf gaan.
+102037	linksaf gaan -
+102038	linksaf gaan.
+102040	rechts -
+102042	links -
+102043	scherp -
+102044	rechtdoor blijven rijden.
+102052	afrit.
+102054	de eerste -
+102055	de tweede -
+102056	de derde -
+102057	de vierde -
+102058	de vijfde -
+102059	de zesde -
+102060	de zevende -
+102061	de achtste -
+102062	de negende -
+102063	de tiende -
+102064	de elfde -
+102065	de twaalfde -
+102067	afrit -
+102068	rijd -
+102074	blijf de -
+102075	op -
+102076	op de -
+102093	rechtdoor blijven rijden -
+102096	Er kon geen route worden berekend.
+102098	de route wordt berekend.
+102099	Er kon geen route worden berekend omdat uw doel of routepunt zich te dicht bij de huidige locatie bevindt.
+102100	zie kaart.
+102101	binnen -
+102102	dadelijk -
+102103	blijf deze weg volgen.
+102106	en vervolgens -
+102107	bij afrit -
+102108	bij de afrit -
+102115	nu -
+102150	tien meter -
+102151	twintig meter -
+102152	dertig meter -
+102153	veertig meter -
+102154	vijftig meter -
+102155	honderd meter -
+102156	honderdvijftig meter -
+102157	tweehonderd meter -
+102158	driehonderd meter -
+102159	vierhonderd meter -
+102160	vijfhonderd meter -
+102161	zeshonderd meter -
+102162	zevenhonderd meter -
+102163	achthonderd meter -
+102164	negenhonderd meter -
+102165	één kilometer -
+102166	één komma één kilometer -
+102167	één komma twee kilometer -
+102168	één komma drie kilometer -
+102169	één komma vier kilometer -
+102170	één komma vijf kilometer -
+102171	twee kilometer -
+102172	drie kilometer -
+102173	vier kilometer -
+102174	vijf kilometer -
+102175	zes kilometer -
+102176	zeven kilometer -
+102177	acht kilometer -
+102178	negen kilometer -
+102179	tien kilometer -
+102181	een tiende mijl -
+102182	twee tiende mijl -
+102183	drie tiende mijl -
+102184	vier tiende mijl -
+102185	een halve mijl -
+102186	zes tiende mijl -
+102187	zeven tiende mijl -
+102188	acht tiende mijl -
+102189	negen tiende mijl -
+102190	een kwart mijl -
+102191	één mijl -
+102192	één en een kwart mijl -
+102193	anderhalve mijl -
+102194	twee mijl -
+102195	drie mijl -
+102196	vier mijl -
+102197	vijf mijl -
+102198	A -
+102199	B -
+102200	C -
+102201	D -
+102202	E -
+102203	F -
+102204	G -
+102205	H -
+102206	I -
+102207	J -
+102208	K -
+102209	L -
+102210	M -
+102211	N -
+102212	O -
+102213	P -
+102214	Q -
+102215	R -
+102216	S.
+102217	T -
+102218	U -
+102219	V -
+102220	W -
+102221	X -
+102222	Y -
+102223	Z -
+102224	A.
+102225	B.
+102226	C.
+102227	D.
+102228	E.
+102229	F.
+102230	G.
+102231	H.
+102232	I.
+102233	J.
+102234	K.
+102235	L.
+102236	M.
+102237	N.
+102238	O.
+102239	P.
+102240	Q.
+102241	R.
+102242	S.
+102243	T.
+102244	U.
+102245	V.
+102246	W.
+102247	X.
+102248	Y.
+102249	Z.
+102300	tien yard -
+102301	twintig yard -
+102302	dertig yard -
+102303	veertig yard -
+102304	vijftig yard -
+102305	honderd yard -
+102437	Houd u aan de verkeersregels, wees waakzaam en maak tijdens de rit gebruik van de spraaksturing.
+102441	Herberekening op grond van verkeersopstopping.
+102500	nul.
+102501	één.
+102502	twee.
+102503	drie.
+102504	vier.
+102505	vijf.
+102506	zes.
+102507	zeven.
+102508	acht.
+102509	negen.
+102510	tien.
+102511	elf.
+102512	twaalf.
+102513	dertien.
+102514	veertien.
+102515	vijftien.
+102516	zestien.
+102517	zeventien.
+102518	achttien.
+102519	negentien.
+102520	twintig.
+102521	dertig.
+102522	veertig.
+102523	vijftig.
+102524	zestig.
+102525	zeventig.
+102526	tachtig.
+102527	negentig.
+102528	honderd.
+102529	tweehonderd.
+102530	driehonderd.
+102531	vierhonderd.
+102532	vijfhonderd.
+102533	zeshonderd.
+102534	zevenhonderd.
+102535	achthonderd.
+102536	negenhonderd.
+102537	duizend.
+102538	tweeduizend.
+102539	drieduizend.
+102540	vierduizend.
+102541	vijfduizend.
+102542	zesduizend.
+102543	zevenduizend.
+102544	achtduizend.
+102545	negenduizend.
+102546	nul -
+102547	één -
+102548	twee -
+102549	drie -
+102550	vier -
+102551	vijf -
+102552	zes -
+102553	zeven -
+102554	acht -
+102555	negen -
+102556	tien -
+102557	elf -
+102558	twaalf -
+102559	dertien -
+102560	veertien -
+102561	vijftien -
+102562	zestien -
+102563	zeventien -
+102564	achttien -
+102565	negentien -
+102566	twintig -
+102567	dertig -
+102568	veertig -
+102569	vijftig -
+102570	zestig -
+102571	zeventig -
+102572	tachtig -
+102573	negentig -
+102574	honderd -
+102575	tweehonderd -
+102576	driehonderd -
+102577	vierhonderd -
+102578	vijfhonderd -
+102579	zeshonderd -
+102580	zevenhonderd -
+102581	achthonderd -
+102582	negenhonderd -
+102583	duizend -
+102584	tweeduizend -
+102585	drieduizend -
+102586	vierduizend -
+102587	vijfduizend -
+102588	zesduizend -
+102589	zevenduizend -
+102590	achtduizend -
+102591	negenduizend -
+102700	naar -
+102701	bij -
+102702	op -
+102703	aan de -
+102704	aan de linker zijde.
+102705	aan de verkeersregels -
+102706	aangegeven -
+102707	begint -
+102708	bereikt -
+102709	bereikt.
+102710	bevindt zich -
+102711	bij de -
+102712	binnen een verkeersvrije zone -
+102713	binnen een zone met beperkte toegang -
+102714	de -
+102715	de -
+102716	de aangegeven afrit -
+102717	de afrit -
+102718	de te volgen route.
+102719	de.
+102720	derde -
+102721	een -
+102722	een flauwe bocht -
+102723	een u-bocht -
+102724	een u-bocht.
+102725	een veerbootoversteek -
+102726	en maak tijdens de rit gebruik van de spraaksturing.
+102727	en neem -
+102728	flauwe bocht -
+102729	gaan -
+102730	gaan.
+102731	gemarkeerde -
+102732	gemarkeerde route -
+102733	hebt u -
+102734	het bevindt zich -
+102735	houden -
+102736	in.
+102737	indien mogelijk -
+102738	is beëindigd.
+102739	is er -
+102740	linker -
+102741	maak nu een u-bocht.
+102742	maken -
+102743	maken.
+102744	naar de -
+102745	nemen.
+102746	omdat uw doel of routepunt zich te dicht bij de huidige locatie bevindt -
+102747	op de rotonde -
+102748	op deze weg -
+102749	op deze weg.
+102750	op.
+102751	over -
+102752	recht vooruit.
+102753	blijf rechtdoor rijden -
+102754	blijf rechtdoor rijden.
+102755	rechters -
+102756	rechts maken -
+102757	richting -
+102758	richting.
+102759	route -
+102760	scherp linksaf -
+102761	te volgen route -
+102762	tot het volgende routepunt.
+102763	tweede -
+102764	uw doel -
+102765	uw routepunt -
+102766	veerbootoversteek.
+102767	uw routepunt.-
+102768	verder rechtdoor rijden -
+102769	verder rechtdoor rijden.
+102770	volgen -
+102771	volgen.
+102772	de volgende -
+102773	wees waakzaam -
+102774	zijde.
+102775	u bereikt dadelijk -
+102776	aan de rechter zijde.
+102777	links houden -
+102778	rechts houden -
+102779	en -
+102780	maak -
+102781	u hebt -
+102782	uw doel.
+102783	scherp rechtsaf -
+102784	volgen.
+102785	volg deze weg -
+102786	links houden.
+102787	rechts houden.
+102788	de gemarkeerde route is beëindigd.
+102789	binnen -
+102790	een groter complex -
+102791	attentie.
+102792	de aangegeven -
+102793	links maken -
+102794	in -
+102795	nemen -
+102796	U bevindt zich niet op de berekende route.
+102797	links maken.
+102798	rechts maken.
+102799	maak nu een U-bocht -
+102800	veerbootoversteek -
+102801	rijd de rotonde -
+102802	richting -
+102803	rijd de rotonde op -

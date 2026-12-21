@@ -1,0 +1,408 @@
+<?xml version="1.0"?>
+<RCMS version="1.0">
+
+    <RouteStyle Dataset="Navteq" Country="MEA" StyleName="FASTEST" Version="0001"    StyleValue="0" Descript="">
+
+        <!-- Following lines are used by engine -->
+        <Promote>
+            <Level0 MinValue="20" MaxValue="70" />
+            <Level1 MinValue="30" MaxValue="70" />
+            <Level2 MinValue="30" MaxValue="70" />
+            <Level3 MinValue="30" MaxValue="70" />
+            <Level4 MinValue="30" MaxValue="70" />
+
+            <!-- Different distance route class have different max promoting level .Unit is meter -->
+            <MaxDistLevel0 Value="5000" />
+            <MaxDistLevel1 Value="50000" />
+            <MaxDistLevel2 Value="300000" />
+            <MaxDistLevel3 Value="2000000" />
+        </Promote>
+        <Heuristic>
+            <!-- 100(%) is equivalent to the usual A* algorithm. Greater value means more accelerated exploration-->
+            <FactorPercent Value="105" />
+
+            <PriorityDelta Value="0" />
+
+        <!-- Estimate speed used by heuristic function. Unit is m/s  -->
+        <HeuristicSpeed Value="22"/>
+
+            <!-- Different priority have different heuristic factor -->
+            <PriorityFactor0 Value="0" />
+            <PriorityFactor1 Value="0" />
+            <PriorityFactor2 Value="0" />
+            <PriorityFactor3 Value="0" />
+            <PriorityFactor4 Value="0" />
+
+
+            <!-- Different speed category has different speed. It is a factor -->
+            <SpeedFactor0 Value="0" />
+            <SpeedFactor1 Value="0" />
+            <SpeedFactor2 Value="0" />
+            <SpeedFactor3 Value="0" />
+            <SpeedFactor4 Value="0" />
+        </Heuristic>
+
+    <!-- Turn cost module, It will be read by txt order, unit is second -->
+    <TurnCost>
+        <TurnCost0 Value="2"/>
+        <TurnCost1 Value="4"/>
+        <TurnCost2 Value="5"/>
+        <TurnCost3 Value="8"/>
+        <TurnCost4 Value="9"/>
+        <TurnCost5 Value="10"/>
+        <TurnCost6 Value="15"/>
+        <TurnCost7 Value="25"/>
+        <TurnCost8 Value="35"/>
+        <TurnCost9 Value="34"/>
+        <TurnCost10 Value="25"/>
+        <TurnCost11 Value="23"/>
+        <TurnCost12 Value="22"/>
+        <TurnCost13 Value="20"/>
+        <TurnCost14 Value="15"/>
+        <TurnCost15 Value="5"/>
+    </TurnCost>
+    <RouteMethod Value="1024"/>
+
+        <!-- Following lines are used by call back function -->
+        <!-- Use different Heuristic speed when direct distance is different.Unit of DistLessThan is Km, unit of SpeedValue is m/s  -->
+        <DistHeuristic>
+            <DistHeuristic0 DistLessThan="1000" SpeedValue="35" />
+            <DistHeuristic0 DistLessThan="2000" SpeedValue="30" />
+            <DistHeuristic0 DistLessThan="3000" SpeedValue="25" />
+        </DistHeuristic>
+
+    <ExtraCost>
+        <ExitHighWay Value="5"/>
+    </ExtraCost>
+
+    <!-- Following lines are used by call back function -->
+    <CostTrans>
+       	<AverageSpeed Value="9.690580284" />  						
+    </CostTrans>
+    <RoadUsage>
+        <!-- Determin which road type is navigable. Default all roads are navigable -->
+        <RoadUsage0 RoadType="*" SubType="*" Navigable= "true"/>
+        <RoadUsage1 RoadType="8" SubType="*" Navigable= "false"/>
+        <RoadUsage2 RoadType="9" SubType="*" Navigable= "false"/>        
+        <RoadUsage3 RoadType="E" SubType="*" Navigable="false"/>
+    </RoadUsage>
+
+		<RoadCost>
+			<!--
+				Determin speed value by road type and speed category, unit of
+				SpeedValue is m/s
+			-->
+			<!--==================================General Speed==========================================-->
+		        <RoadCost RoadType="*" SpeedCategory="0" SpeedValue= "36"/><!--45 in construct,36 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="1" SpeedValue= "32"/><!--40 in construct,30-36 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="2" SpeedValue= "28"/><!--36 in construct,25-30 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="3" SpeedValue= "25"/><!--28 in construct,25 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="4" SpeedValue= "22"/><!--24 in construct,22 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="5" SpeedValue= "20"/><!--20 in construct,21.3 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="6" SpeedValue= "17"/><!--17 in construct,16 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="7" SpeedValue= "15"/><!--15 in construct,15 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="8" SpeedValue= "14"/><!--14 in construct,13.8 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="9" SpeedValue= "12"/><!--12 in construct,12.5 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="A" SpeedValue= "11"/><!--11 in construct,11 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="B" SpeedValue= "10"/><!--10 in construct,10 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="C" SpeedValue= "8"/> <!--8 in construct,8.3 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="D" SpeedValue= "6"/> <!--6 in construct,5.5 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="E" SpeedValue= "3"/> <!--3 in construct,2.7 in TXD spec-->
+		        <RoadCost RoadType="*" SpeedCategory="F" SpeedValue= "1"/> <!--1 in construct,1.4 in TXD spec-->
+
+		        <!--For Private RoadType(7) & Non-navigable RoadType(9) & very low speed road RoadType(6) < 30km/h-->
+		        <RoadCost RoadType="7" SpeedCategory="*" SpeedValue= "1"/>
+		        <RoadCost RoadType="9" SpeedCategory="*" SpeedValue= "1"/>
+		        <RoadCost RoadType="A" SpeedCategory="*" SpeedValue= "5"/>
+		        <RoadCost RoadType="B" SpeedCategory="*" SpeedValue= "12"/>
+		        <!--there are many roadtype = 6 roads used in EU
+		        <RoadCost RoadType="6" SubType="*" SpeedCategory="D" Priority="*" SpeedValue="3" />
+		        <RoadCost RoadType="6" SubType="*" SpeedCategory="E" Priority="*" SpeedValue="2" />
+		        <RoadCost RoadType="6" SubType="*" SpeedCategory="F" Priority="*" SpeedValue="1" />
+		        -->
+		        <RoadCost RoadType="6" SubType="5" SpeedCategory="*" Priority="*" SpeedValue="12" />
+		        
+		        <!--================================Begin for RoadType 4====================================-->
+		        <!--In NT dataset, all the speedcategory of roadtype 4 are A,distinguish them by priority-->
+		        <!--about 60% of total edges are of roadtype of 4 and priority of A,the speeds of (4,*,A,1)&(4,*,A,2) are set as a base-->
+		        <RoadCost RoadType="4" SubType="*" SpeedCategory="A" Priority="1" SpeedValue="11" />
+		        <RoadCost RoadType="4" SubType="*" SpeedCategory="A" Priority="2" SpeedValue="13" />
+		        <RoadCost RoadType="4" SubType="*" SpeedCategory="A" Priority="3" SpeedValue="14" />
+		        <RoadCost RoadType="4" SubType="*" SpeedCategory="A" Priority="4" SpeedValue="15" />
+		        <RoadCost RoadType="4" SubType="*" SpeedCategory="A" Priority="5" SpeedValue="16" />
+		        <!--for Traffic circle/Rounabout-->
+		        <RoadCost RoadType="4" SubType="0" SpeedCategory="A" Priority="*" SpeedValue="13" />
+		        <!--===============================End for RoadType 4=======================================-->
+		     
+			<!--===============================Begin for RoadType 3=====================================-->
+		        <!--In NT dataset, all the speedcategory of roadtype 3 are 4&6,distinguish them by priority-->
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="4" Priority="1" SpeedValue="22" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="4" Priority="2" SpeedValue="24" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="4" Priority="3" SpeedValue="25" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="4" Priority="4" SpeedValue="25" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="4" Priority="5" SpeedValue="26" />
+				
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="6" Priority="1" SpeedValue="17" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="6" Priority="2" SpeedValue="19" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="6" Priority="3" SpeedValue="20" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="6" Priority="4" SpeedValue="20" />
+			<RoadCost RoadType="3" SubType="*" SpeedCategory="6" Priority="5" SpeedValue="21" />
+			<!--for Traffic circle/Rounabout-->
+		        <RoadCost RoadType="3" SubType="0" SpeedCategory="4" Priority="*" SpeedValue="22" />
+		        <RoadCost RoadType="3" SubType="0" SpeedCategory="6" Priority="*" SpeedValue="17" />
+		        <!--For Ramp-->
+		        <RoadCost RoadType="3" SubType="5" SpeedCategory="4" Priority="*" SpeedValue="25" />
+		        <RoadCost RoadType="3" SubType="5" SpeedCategory="6" Priority="*" SpeedValue="20" />
+		        <!--===============================End for RoadType 3==============================================-->
+		        
+		        <!--===============================Begin for RoadType 2============================================-->
+		        <!--In NT dataset, all the speedcategory of roadtype 2 are 1&2,distinguish them by priority-->
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="1" Priority="1" SpeedValue="28" />
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="1" Priority="2" SpeedValue="29" />
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="1" Priority="3" SpeedValue="30" />
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="1" Priority="4" SpeedValue="31" />	
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="1" Priority="5" SpeedValue="32" />
+				
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="2" Priority="1" SpeedValue="25" />
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="2" Priority="2" SpeedValue="26" />
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="2" Priority="3" SpeedValue="27" />
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="2" Priority="4" SpeedValue="27" />
+			<RoadCost RoadType="2" SubType="*" SpeedCategory="2" Priority="5" SpeedValue="28" />
+		        <!--For Ramp-->
+		        <RoadCost RoadType="2" SubType="5" SpeedCategory="1" Priority="*" SpeedValue="30" />
+		        <RoadCost RoadType="2" SubType="5" SpeedCategory="2" Priority="*" SpeedValue="27" />
+		        <!--================================End for RoadType 2==============================================-->
+		        
+		        <!--================================Begin for RoadType 1============================================-->
+		        <!--In NT dataset, all the speedcategory of roadtype 1 are 1&2&4&6&A&D,distinguish them by priority-->
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="1" Priority="3" SpeedValue="31" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="1" Priority="4" SpeedValue="32" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="1" Priority="5" SpeedValue="33" />
+				
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="2" Priority="1" SpeedValue="27" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="2" Priority="2" SpeedValue="28" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="2" Priority="3" SpeedValue="29" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="2" Priority="4" SpeedValue="30" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="2" Priority="5" SpeedValue="30" />
+				
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="4" Priority="1" SpeedValue="22" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="4" Priority="2" SpeedValue="22" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="4" Priority="3" SpeedValue="23" />	
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="4" Priority="4" SpeedValue="24" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="4" Priority="5" SpeedValue="26" />
+				
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="6" Priority="1" SpeedValue="17" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="6" Priority="2" SpeedValue="19" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="6" Priority="3" SpeedValue="20" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="6" Priority="4" SpeedValue="20" />
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="6" Priority="5" SpeedValue="21" />
+			<!--add by 090715,for handdle speedcategory of A of roadtype 1 -->
+			<RoadCost RoadType="1" SubType="*" SpeedCategory="A" Priority="1" SpeedValue="15" />
+		        <RoadCost RoadType="1" SubType="*" SpeedCategory="A" Priority="2" SpeedValue="17" />
+		        <RoadCost RoadType="1" SubType="*" SpeedCategory="A" Priority="3" SpeedValue="20" />
+		       	<RoadCost RoadType="1" SubType="*" SpeedCategory="A" Priority="4" SpeedValue="21" />
+		        <RoadCost RoadType="1" SubType="*" SpeedCategory="A" Priority="5" SpeedValue="22" />
+		        <!--For Ramp-->
+		        <RoadCost RoadType="1" SubType="5" SpeedCategory="A" Priority="*" SpeedValue="22" />
+		        <RoadCost RoadType="1" SubType="5" SpeedCategory="D" Priority="*" SpeedValue="16" />
+		        <RoadCost RoadType="1" SubType="5" SpeedCategory="4" Priority="*" SpeedValue="24" />
+		        <RoadCost RoadType="1" SubType="5" SpeedCategory="6" Priority="*" SpeedValue="18" />
+		        <!--===============================End for RoadType 1==============================================-->
+		        
+		        <!--===============================Begin for RoadType 0============================================-->
+		        <!--In NT dataset, all the speedcategory of roadtype 1 are 1&2&4&6&A&D,distinguish them by priority-->
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="1" Priority="1" SpeedValue="30" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="1" Priority="2" SpeedValue="31" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="1" Priority="3" SpeedValue="32" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="1" Priority="4" SpeedValue="32" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="1" Priority="5" SpeedValue="35" />
+				
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="2" Priority="1" SpeedValue="28" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="2" Priority="2" SpeedValue="28" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="2" Priority="3" SpeedValue="30" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="2" Priority="4" SpeedValue="31" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="2" Priority="5" SpeedValue="31" />
+				
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="4" Priority="1" SpeedValue="23" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="4" Priority="2" SpeedValue="23" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="4" Priority="3" SpeedValue="24" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="4" Priority="4" SpeedValue="28" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="4" Priority="5" SpeedValue="30" />
+			
+			<RoadCost RoadType="0" SubType="5" SpeedCategory="4" Priority="*" SpeedValue="24" />
+				
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="6" Priority="1" SpeedValue="20" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="6" Priority="2" SpeedValue="20" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="6" Priority="3" SpeedValue="20" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="6" Priority="4" SpeedValue="21" />
+			<RoadCost RoadType="0" SubType="*" SpeedCategory="6" Priority="5" SpeedValue="22" />
+		        <!--For Ramp-->	
+		        <RoadCost RoadType="0" SubType="5" SpeedCategory="*" Priority="1" SpeedValue="20" />
+		        <RoadCost RoadType="0" SubType="5" SpeedCategory="*" Priority="2" SpeedValue="24" />
+		        <RoadCost RoadType="0" SubType="5" SpeedCategory="*" Priority="3" SpeedValue="26" />
+		        <RoadCost RoadType="0" SubType="5" SpeedCategory="*" Priority="4" SpeedValue="28" />
+		        <RoadCost RoadType="0" SubType="5" SpeedCategory="*" Priority="5" SpeedValue="30" />
+		        <!--For Tunnel-->
+		        <RoadCost RoadType="0" SubType="A" SpeedCategory="*" Priority="2" SpeedValue="30" />
+		        <RoadCost RoadType="0" SubType="A" SpeedCategory="*" Priority="3" SpeedValue="31" />
+		        <RoadCost RoadType="0" SubType="A" SpeedCategory="*" Priority="4" SpeedValue="31" />
+		        <RoadCost RoadType="0" SubType="A" SpeedCategory="*" Priority="5" SpeedValue="32" />
+		        <!--For bridge-->
+		        <RoadCost RoadType="0" SubType="B" SpeedCategory="*" Priority="2" SpeedValue="28" />
+		        <RoadCost RoadType="0" SubType="B" SpeedCategory="*" Priority="3" SpeedValue="30" />
+		        <RoadCost RoadType="0" SubType="B" SpeedCategory="*" Priority="4" SpeedValue="30" />
+		        <RoadCost RoadType="0" SubType="B" SpeedCategory="*" Priority="5" SpeedValue="32" />
+		        <!--===============================End for RoadType 0=============================================-->
+
+            <!-- carpool roads navigable, but set to lowest speed, ybcao -->
+            <RoadCost RoadType="D" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="0.5*" />
+
+		</RoadCost>
+
+    <JunctionCost Value="0" />
+    
+    <!-- The additional cost that change from highway to ramp or change from ramp to highway -->
+    <HighwayRampCost Value = "2"/>
+
+		<HighwayChangeCost Value="10" />
+		<SingleUTurnExtratCost Value="77"/>
+		<SmallroadTurnCostFactor Value="0.1" />
+		
+		<PrivateRoadEnterCost Value="180" />
+		
+		<HighwayTurnCostFactor Value="1.0" />
+		
+		<RestrictionCost Value="180" />
+		
+		<PromoteLevelFactor Value="1.2" />
+                
+    </RouteStyle>
+    
+    <RouteStyle Dataset="Navteq" Country="MEA" StyleName="SHORTEST"  Version="0001" StyleValue="1" Descript="">
+
+        <!-- Following lines are used by engine -->
+		<Promote>
+			<Level0 MinValue="20" MaxValue="70" />
+			<Level1 MinValue="30" MaxValue="70" />
+			<Level2 MinValue="30" MaxValue="70" />
+			<Level3 MinValue="30" MaxValue="70" />
+			<Level4 MinValue="30" MaxValue="70" />
+
+			<!--
+				Different distance route class have different max promoting level
+				.Unit is meter
+			-->
+			<MaxDistLevel0 Value="5000" />
+			<MaxDistLevel1 Value="50000" />
+			<MaxDistLevel2 Value="300000" />
+			<MaxDistLevel3 Value="2000000" />
+		</Promote>
+		<Heuristic>
+			<!--
+				100(%) is equivalent to the usual A* algorithm. Greater value means
+				more accelerated exploration
+			-->
+			<FactorPercent Value="105" />
+
+			<PriorityDelta Value="0" />
+
+			<!-- Estimate speed used by heuristic function. Unit is m/s  -->
+			<HeuristicSpeed Value="14" />
+
+			<!-- Different priority have different heuristic factor -->
+			<PriorityFactor0 Value="0" />
+			<PriorityFactor1 Value="0" />
+			<PriorityFactor2 Value="0" />
+			<PriorityFactor3 Value="0" />
+			<PriorityFactor4 Value="0" />
+
+			<!-- Different speed category has different speed. It is a factor -->
+			<SpeedFactor0 Value="0" />
+			<SpeedFactor1 Value="0" />
+			<SpeedFactor2 Value="0" />
+			<SpeedFactor3 Value="0" />
+			<SpeedFactor4 Value="0" />
+		</Heuristic>
+
+		<!-- Turn cost module, It will be read by txt order, unit is second -->
+		 <TurnCost>
+			<TurnCost0 Value="1" />
+			<TurnCost1 Value="1" />
+			<TurnCost2 Value="1" />
+			<TurnCost3 Value="3" />
+			<TurnCost4 Value="3" />
+			<TurnCost5 Value="3" />
+			<TurnCost6 Value="5" />
+			<TurnCost7 Value="7" />
+			<TurnCost8 Value="7" />
+			<TurnCost9 Value="7" />
+			<TurnCost10 Value="5" />
+			<TurnCost11 Value="5" />
+			<TurnCost12 Value="5" />
+			<TurnCost13 Value="3" />
+			<TurnCost14 Value="3" />
+			<TurnCost15 Value="1" />
+		    </TurnCost> 
+		<RouteMethod Value="1024" />
+		
+		<!-- Following lines are used by call back function -->
+    <!-- Use different Heuristic speed when direct distance is different.Unit of DistLessThan is Km, unit of SpeedValue is m/s  -->
+    <DistHeuristic>
+       <DistHeuristic0 DistLessThan="1000" SpeedValue="17" />
+       <DistHeuristic0 DistLessThan="2000" SpeedValue="16" />
+       <DistHeuristic0 DistLessThan="3000" SpeedValue="15" />
+    </DistHeuristic>
+
+		<!-- Following lines are used by call back function -->
+		<RoadUsage>
+			<!--
+				Determin which road type is navigable. Default all roads are
+				navigable
+			-->
+			<RoadUsage0 RoadType="*" SubType="*" Navigable="true" />
+			<RoadUsage1 RoadType="8" SubType="*" Navigable="false" />
+			<RoadUsage2 RoadType="9" SubType="*" Navigable="false" />
+			<RoadUsage RoadType="E" SubType="*" Navigable="false" />
+		    </RoadUsage>
+		
+		    <RoadCost>
+		    <!-- Determin speed value by road type and speed category, unit of SpeedValue is m/s -->
+		        <RoadCost0 RoadType="*" SpeedCategory="*" SpeedValue= "17"/>
+		        <RoadCost1 RoadType="*" SubType="5" SpeedCategory="*" Priority="*" SpeedValue="16" /><!--ramp-->
+		        <RoadCost RoadType="D" SubType="*" SpeedCategory="*" Priority="*" SpeedValue="0.5*" /><!-- carpool -->
+		    </RoadCost>
+
+		<!-- The unit of JunctionCost is second. -->
+		<JunctionCost Value="0" />
+		
+		<!-- The additional cost that change from highway to ramp or change from ramp to highway -->
+    <HighwayRampCost Value = "2"/>
+    
+		<!--
+			The additional cost that change from local street to highway or
+			change from highway to local street
+		-->
+		<HighwayChangeCost Value="10" />
+		<SingleUTurnExtratCost Value="80"/>
+		<!-- Additional cost for enter Private Road -->
+		<PrivateRoadEnterCost Value="180" />
+
+		<!--
+			Factor of turn cost on highway, since there is no traffic light for
+			highway turning
+		-->
+		<HighwayTurnCostFactor Value="0.9" />
+		
+		<SmallroadTurnCostFactor Value="0.1" />
+
+		<!--
+			Cost of entering private area, for the restriction type 5/6, unit in
+			second
+		-->
+		<RestrictionCost Value="180" />
+		
+		<PromoteLevelFactor Value="1.4" />
+
+    </RouteStyle>
+
+</RCMS>

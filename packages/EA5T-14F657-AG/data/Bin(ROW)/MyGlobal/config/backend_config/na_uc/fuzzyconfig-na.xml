@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Delimiters value=" !\&quot;#$%&amp;()*+,-./:;&lt;=&gt;?@[\\]^_{}~¡£§°¿µ‘€"/>
+<Region Type="NA">
+    <FuzzyMatches>
+        <!-- Direction -->
+        <FuzzyMatch value="NORTH" value1="N"/>
+        <FuzzyMatch value="SOUTH" value1="S"/>
+        <FuzzyMatch value="EAST" value1="E"/>
+        <FuzzyMatch value="WEST" value1="W"/>        
+        <!-- Ordinal -->
+        <FuzzyMatch value="1ST" value1="FIRST"/>
+        <FuzzyMatch value="2ND" value1="SECOND"/>
+        <FuzzyMatch value="3RD" value1="THIRD"/>
+        <FuzzyMatch value="4TH" value1="FOURTH"/>
+        <FuzzyMatch value="5TH" value1="FIFTH"/>
+        <FuzzyMatch value="6TH" value1="SIXTH"/>
+        <FuzzyMatch value="7TH" value1="SEVENTH"/>
+        <FuzzyMatch value="8TH" value1="EIGHTH"/>
+        <FuzzyMatch value="9TH" value1="NINTH"/>
+        <FuzzyMatch value="10TH" value1="TENTH"/>
+        <FuzzyMatch value="11TH" value1="ELEVENTH"/>
+        <FuzzyMatch value="12TH" value1="TWELFTH"/>
+        <FuzzyMatch value="13TH" value1="THIRTEENTH"/>
+        <FuzzyMatch value="14TH" value1="FOURTEENTH"/>
+        <FuzzyMatch value="15TH" value1="FIFTEENTH"/>
+        <FuzzyMatch value="16TH" value1="SIXTEENTH"/>
+        <FuzzyMatch value="17TH" value1="SEVENTEENTH"/>
+        <FuzzyMatch value="18TH" value1="EIGHTEENTH"/>
+        <FuzzyMatch value="19TH" value1="NINETEENTH"/>
+        <FuzzyMatch value="20TH" value1="TWENTIETH"/>
+        <!-- Numbers -->
+        <FuzzyMatch value="1" value1="ONE"/>
+        <FuzzyMatch value="2" value1="TWO"/>
+        <FuzzyMatch value="3" value1="THREE"/>
+        <FuzzyMatch value="4" value1="FOUR"/>
+        <FuzzyMatch value="5" value1="FIVE"/>
+        <FuzzyMatch value="6" value1="SIX"/>
+        <FuzzyMatch value="7" value1="SEVEN"/>
+        <FuzzyMatch value="8" value1="EIGHT"/>
+        <FuzzyMatch value="9" value1="NINE"/>
+        <FuzzyMatch value="10" value1="TEN"/>
+        <FuzzyMatch value="11" value1="ELEVEN"/>
+        <FuzzyMatch value="12" value1="TWELVE"/>
+        <FuzzyMatch value="13" value1="THIRTEEN"/>
+        <FuzzyMatch value="14" value1="FOURTEEN"/>
+        <FuzzyMatch value="15" value1="FIFTEEN"/>
+        <FuzzyMatch value="16" value1="SIXTEEN"/>
+        <FuzzyMatch value="17" value1="SEVENTEEN"/>
+        <FuzzyMatch value="18" value1="EIGHTEEN"/>
+        <FuzzyMatch value="19" value1="NINETEEN"/>
+        <FuzzyMatch value="20" value1="TWENTY"/>    
+    </FuzzyMatches>
+    <SpecialFuzzy>        
+        <SpecialFuzzyMatch SpecialMatch=" - "  value="-" value1=" " />
+        <SpecialFuzzyMatch SpecialMatch=" &amp; " value="&amp;" value1=" AND " value2=" " />
+    </SpecialFuzzy>
+    <LocaleCharacters>
+        <!-- Punctuation -->
+        <!-- ! " # $ % & ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ { } ~ ¡ £ § ° ¿ µ ‘ € -->    
+        <LocaleCharMap localechar="!" value=" " />
+        <LocaleCharMap localechar="&quot;" value=" " />
+        <LocaleCharMap localechar="#" value=" " />
+        <LocaleCharMap localechar="$" value=" " />
+        <LocaleCharMap localechar="%" value=" " />
+        <LocaleCharMap localechar="&amp;" value=" " />
+        <LocaleCharMap localechar="(" value=" " />
+        <LocaleCharMap localechar=")" value=" " />
+        <LocaleCharMap localechar="*" value=" " />
+        <LocaleCharMap localechar="+" value=" " />
+        <LocaleCharMap localechar="," value=" " />
+        <LocaleCharMap localechar="-" value=" " />
+        <LocaleCharMap localechar="." value=" " />
+        <LocaleCharMap localechar="/" value=" " />
+        <LocaleCharMap localechar=":" value=" " />
+        <LocaleCharMap localechar=";" value=" " />
+        <LocaleCharMap localechar="&lt;" value=" " />
+        <LocaleCharMap localechar="=" value=" " />
+        <LocaleCharMap localechar="&gt;" value=" " />
+        <LocaleCharMap localechar="?" value=" " />
+        <LocaleCharMap localechar="@" value=" " />
+        <LocaleCharMap localechar="[" value=" " />
+        <LocaleCharMap localechar="\" value=" " />
+        <LocaleCharMap localechar="]" value=" " />
+        <LocaleCharMap localechar="^" value=" " />
+        <LocaleCharMap localechar="_" value=" " />
+        <LocaleCharMap localechar="{" value=" " />
+        <LocaleCharMap localechar="}" value=" " />
+        <LocaleCharMap localechar="~" value=" " />
+        <LocaleCharMap localechar="¡" value=" " />
+        <LocaleCharMap localechar="£" value=" " />
+        <LocaleCharMap localechar="§" value=" " />
+        <LocaleCharMap localechar="°" value=" " />
+        <LocaleCharMap localechar="¿" value=" " />
+        <LocaleCharMap localechar="µ" value=" " />
+        <LocaleCharMap localechar="‘" value=" " />
+        <LocaleCharMap localechar="€" value=" " />   
+        <!-- Accents -->
+        <!-- Æ Ą Ã À Á Ä Â Å Ā Ă ß Ç Ć Č Ð Ď Ē Ė Ě È É Ê Ë Ę Ğ Ģ Î Ï Ì Í İ Ī Į Ķ Ĺ Ļ Ľ Ł Ń Ñ Ņ Ň Ô Ò Ó Õ Ø Ö Ő Q Þ Œ Ŕ Ř Š Ş Ś Ț Ť Ù Ú Û Ü Ū Ů Ű Ų Ÿ Ý Ź Ż Ž -->
+        <LocaleCharMap localechar="Æ" value="A"/>
+        <LocaleCharMap localechar="Ą" value="A"/>
+        <LocaleCharMap localechar="Ã" value="A"/>
+        <LocaleCharMap localechar="À" value="A"/>
+        <LocaleCharMap localechar="Á" value="A"/>
+        <!-- The following accent in German can be converted to either A or AE (this is handled in pre-process time --ericp 6-29-2010) -->
+        <LocaleCharMap localechar="Ä" value="A"/>
+        <LocaleCharMap localechar="Â" value="A"/>
+        <LocaleCharMap localechar="Å" value="A"/>
+        <LocaleCharMap localechar="Ā" value="A"/>
+        <LocaleCharMap localechar="Ă" value="A"/>
+        <LocaleCharMap localechar="ẞ" value="SS"/>
+        <LocaleCharMap localechar="Ç" value="C"/>
+        <LocaleCharMap localechar="Ć" value="C"/>
+        <LocaleCharMap localechar="Č" value="C"/>
+        <LocaleCharMap localechar="Ð" value="D"/>
+        <LocaleCharMap localechar="Ď" value="D"/>
+        <LocaleCharMap localechar="Ē" value="E"/>
+        <LocaleCharMap localechar="Ė" value="E"/>
+        <LocaleCharMap localechar="Ě" value="E"/>
+        <LocaleCharMap localechar="È" value="E"/>
+        <LocaleCharMap localechar="É" value="E"/>
+        <LocaleCharMap localechar="Ê" value="E"/>
+        <LocaleCharMap localechar="Ë" value="E"/>
+        <LocaleCharMap localechar="Ę" value="E"/>
+        <LocaleCharMap localechar="Ğ" value="G"/>
+        <LocaleCharMap localechar="Ģ" value="G"/>
+        <LocaleCharMap localechar="Î" value="I"/>
+        <LocaleCharMap localechar="Ï" value="I"/>
+        <LocaleCharMap localechar="Ì" value="I"/>
+        <LocaleCharMap localechar="Í" value="I"/>
+        <LocaleCharMap localechar="İ" value="I"/>
+        <LocaleCharMap localechar="Ī" value="I"/>
+        <LocaleCharMap localechar="Į" value="I"/>
+        <LocaleCharMap localechar="Ķ" value="K"/>
+        <LocaleCharMap localechar="Ĺ" value="L"/>
+        <LocaleCharMap localechar="Ļ" value="L"/>
+        <LocaleCharMap localechar="Ľ" value="L"/>
+        <LocaleCharMap localechar="Ł" value="L"/>
+        <LocaleCharMap localechar="Ń" value="N"/>
+        <LocaleCharMap localechar="Ñ" value="N"/>
+        <LocaleCharMap localechar="Ņ" value="N"/>
+        <LocaleCharMap localechar="Ň" value="N"/>
+        <LocaleCharMap localechar="Ô" value="O"/>
+        <LocaleCharMap localechar="Ò" value="O"/>
+        <LocaleCharMap localechar="Ó" value="O"/>
+        <LocaleCharMap localechar="Õ" value="O"/>
+        <LocaleCharMap localechar="Ø" value="O"/>
+        <!-- The following accent in German can be converted to either O or OE (this is handled in pre-process time --ericp 6-29-2010) -->
+        <LocaleCharMap localechar="Ö" value="O"/>
+        <LocaleCharMap localechar="Ő" value="O"/>
+        <LocaleCharMap localechar="Œ" value="O"/>
+        <LocaleCharMap localechar="Þ" value="P"/>
+        <LocaleCharMap localechar="Ŕ" value="R"/>
+        <LocaleCharMap localechar="Ř" value="R"/>
+        <LocaleCharMap localechar="Š" value="S"/>
+        <LocaleCharMap localechar="Ş" value="S"/>
+        <LocaleCharMap localechar="Ś" value="S"/>
+        <LocaleCharMap localechar="Ț" value="T"/>
+        <LocaleCharMap localechar="Ť" value="T"/>
+        <LocaleCharMap localechar="Ù" value="U"/>
+        <LocaleCharMap localechar="Ú" value="U"/>
+        <LocaleCharMap localechar="Û" value="U"/>
+        <!-- The following accent in German can be converted to either U or UE (this is handled in pre-process time --ericp 6-29-2010) -->
+        <LocaleCharMap localechar="Ü" value="U"/>
+        <LocaleCharMap localechar="Ū" value="U"/>
+        <LocaleCharMap localechar="Ů" value="U"/>
+        <LocaleCharMap localechar="Ű" value="U"/>
+        <LocaleCharMap localechar="Ų" value="U"/>
+        <LocaleCharMap localechar="Ÿ" value="Y"/>
+        <LocaleCharMap localechar="Ý" value="Y"/>
+        <LocaleCharMap localechar="Ź" value="Z"/>
+        <LocaleCharMap localechar="Ż" value="Z"/>
+        <LocaleCharMap localechar="Ž" value="Z"/>  
+    </LocaleCharacters>
+</Region>

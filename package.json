@@ -1,0 +1,77 @@
+{
+  "name": "sync2-myford-touch-emulator",
+  "version": "1.0.0",
+  "description": "Ford SYNC 2 (MyFord Touch) running on a PC: real firmware screens in Ruffle with a fake-backend host",
+  "main": "electron/main.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node scripts/fetch-ruffle.js && electron .",
+    "server": "node scripts/fetch-ruffle.js && node server.js",
+    "test": "node test/run-all.mjs",
+    "build:bootstrap": "sh tools/build-bootstrap.sh",
+    "dist:win": "node scripts/fetch-ruffle.js && electron-builder --win portable",
+    "dist:win:installer": "node scripts/fetch-ruffle.js && electron-builder --win nsis"
+  },
+  "keywords": [
+    "ford",
+    "sync-2",
+    "myford-touch",
+    "emulator",
+    "ruffle",
+    "electron",
+    "flash",
+    "preservation",
+    "automotive"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "^1.66.0"
+  },
+  "build": {
+    "appId": "local.sync2.onpc",
+    "productName": "SYNC2-Host",
+    "files": [
+      "electron/**",
+      "public/**",
+      "server.js",
+      "cd.js",
+      "tts/tts.js",
+      "package.json",
+      "build/icon.png",
+      "bt/**",
+      "packages/**"
+    ],
+    "extraResources": [
+      {
+        "from": "tts",
+        "to": "tts",
+        "filter": [
+          "*.ps1",
+          "*.md"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    },
+    "portable": {
+      "artifactName": "SYNC2-Host-portable.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "SYNC2-Host-Setup.exe",
+      "createDesktopShortcut": true
+    }
+  },
+  "dependencies": {
+    "@ruffle-rs/ruffle": "0.8.0"
+  }
+}

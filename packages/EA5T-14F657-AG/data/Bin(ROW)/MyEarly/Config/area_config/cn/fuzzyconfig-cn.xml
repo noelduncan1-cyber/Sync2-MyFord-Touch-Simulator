@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Delimiters value=" !\&quot;#$%&amp;()*+,-./:;&lt;=&gt;?@[\\]^_{}~¡£§°¿µ‘€·"/>
+<Region Type="CN">
+    <FuzzyMatches>
+    </FuzzyMatches>
+    <SpecialFuzzy>        
+    </SpecialFuzzy>
+    <LocaleCharacters>
+    </LocaleCharacters>
+</Region>

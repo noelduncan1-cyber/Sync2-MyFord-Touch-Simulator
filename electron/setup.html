@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SYNC 2 — first-run setup</title>
+<style>
+ body{font-family:Segoe UI,system-ui,sans-serif;background:#0b1220;color:#e8eef7;margin:0;padding:26px}
+ h1{font-size:22px;margin:0 0 6px} p{color:#aebdd2;line-height:1.45}
+ .card{background:#131e33;border:1px solid #263757;border-radius:12px;padding:16px;margin:14px 0}
+ label{font-weight:600;display:block;margin-bottom:6px}
+ .path{font-family:Consolas,monospace;font-size:13px;color:#9fd0ff;word-break:break-all;min-height:18px}
+ button{background:#1f6feb;color:#fff;border:0;border-radius:8px;padding:9px 16px;font-size:14px;cursor:pointer}
+ button.secondary{background:#263757} button:disabled{opacity:.45;cursor:default}
+ .ok{color:#3fb950}.bad{color:#f85149}.row{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+ small{color:#8b9bb4}
+ #drop{border:2px dashed #35507e;border-radius:12px;padding:30px 16px;text-align:center;color:#cfe2ff;background:#0e1830}
+ #drop.over{border-color:#3fb950;background:#10241c}
+ #drop b{font-size:17px}
+ progress{width:100%;height:14px}
+</style></head><body>
+<h1>Welcome to SYNC 2 on PC</h1>
+<p>One-time setup, one window. SYNC 2 runs the real Ford screens from firmware
+<b>you</b> supply — the Ford package itself is not bundled. Drag it in below
+and everything else is automatic.</p>
+
+<div class="card">
+ <label>1. Your SYNC 2 firmware <span id="fsState"></span></label>
+ <div id="drop"><b>Drag firmware here</b><br>
+ <small>Extracted folder, a .zip of it, the Ford update .zip, or
+ <b>EA5T-14D544-BA.sec</b> itself — it extracts and installs automatically.</small></div>
+ <div class="path" id="fsPath">Not installed yet</div>
+ <progress id="fwProg" hidden></progress>
+ <div class="row">
+   <button id="pickFile">Choose .zip / .sec file…</button>
+   <button class="secondary" id="pickFs">Choose extracted folder…</button>
+ </div>
+ <p><small>Required package: <b>EA5T-14D544-BA</b> (SYNC Gen2 V3.10, CCPU 16180),
+ from Ford for your vehicle. See docs/FIRMWARE.md.</small></p>
+</div>
+
+<div class="card">
+ <label>2. Music folder (your “USB” library)</label>
+ <div class="path" id="musicPath"></div>
+ <p><small>Defaults to your Windows Music folder. Subfolders are included.</small></p>
+ <div class="row"><button class="secondary" id="pickMusic">Choose music folder…</button></div>
+</div>
+
+<div class="card">
+ <label>3. Optional extras (automatic checks)</label>
+ <p id="samantha"><small>Checking Samantha voice…</small></p>
+ <p id="voicePack"><small>Checking voice-command pack…</small></p>
+ <p id="vcRedist"></p>
+ <progress id="vpProg" hidden></progress>
+ <div class="row">
+   <button class="secondary" id="getVoicePack">Download voice pack (free, open-source)</button>
+   <button class="secondary" id="samanthaLink" hidden>About Samantha Compact…</button>
+   <button class="secondary" id="recheck">Re-check</button>
+ </div>
+ <p><small>Recorded Samantha prompts work either way. Samantha Compact is a
+ third-party voice (Classic Voices project, not affiliated with Apple/Cerence/Ford), so it can't be auto-downloaded — install it from its own releases page, download Samantha there, then Re-check. If it's installed on this PC it's detected and used for unrecorded lines. The voice pack
+ (whisper.cpp + model, MIT) enables the voice button and “Hey SYNC”.</small></p>
+</div>
+
+<div class="row">
+ <button id="go" disabled>Start SYNC 2</button>
+ <span id="msg"></span>
+</div>
+
+<script>
+let cfg = { syncFs:'', musicDir:'', fsValid:false };
+const $ = id => document.getElementById(id);
+function render(){
+  $('fsPath').textContent = cfg.syncFs || 'Not installed yet';
+  $('musicPath').textContent = cfg.musicDir || '(Windows Music folder)';
+  $('fsState').innerHTML = cfg.syncFs
+    ? (cfg.fsValid ? '<span class="ok">✓ installed</span>'
+                   : '<span class="bad">✗ not valid firmware</span>') : '';
+  $('go').disabled = !(cfg.syncFs && cfg.fsValid);
+}
+async function installFrom(p){
+  if (!p) return;
+  $('msg').textContent = 'Installing firmware…';
+  $('fwProg').hidden = false; $('fwProg').removeAttribute('value');
+  const r = await window.sync2Window.setupInstallFirmware(p);
+  $('fwProg').hidden = true;
+  if (r && r.ok) { cfg.syncFs = r.path; cfg.fsValid = true;
+    $('msg').innerHTML = '<span class="ok">Firmware installed (' + r.swfs + ' skin SWFs).</span>'; }
+  else $('msg').innerHTML = '<span class="bad">' + ((r && r.error) || 'install failed') + '</span>';
+  render();
+}
+const drop = $('drop');
+for (const ev of ['dragenter','dragover']) drop.addEventListener(ev, e => {
+  e.preventDefault(); drop.classList.add('over'); });
+for (const ev of ['dragleave','drop']) drop.addEventListener(ev, e => {
+  e.preventDefault(); drop.classList.remove('over'); });
+drop.addEventListener('drop', e => {
+  const f = e.dataTransfer.files && e.dataTransfer.files[0];
+  if (f) installFrom(window.sync2Window.setupPathForFile(f));
+});
+window.addEventListener('dragover', e => e.preventDefault());
+window.addEventListener('drop', e => e.preventDefault());
+$('pickFile').onclick = async () => installFrom(await window.sync2Window.setupPickFirmwareFile());
+$('pickFs').onclick = async () => { const r = await window.sync2Window.setupPick('fs');
+  if (r && r.valid) installFrom(r.path);
+  else if (r) { cfg.syncFs = r.path; cfg.fsValid = false; render(); } };
+$('pickMusic').onclick = async () => { const r = await window.sync2Window.setupPick('music');
+  if (r) { cfg.musicDir = r.path; render(); } };
+$('go').onclick = async () => { $('msg').textContent = 'Starting…';
+  await window.sync2Window.setupFinish({ syncFs: cfg.syncFs, musicDir: cfg.musicDir }); };
+window.sync2Window.onSetupProgress(v => {
+  if (v.stage && v.done != null) {
+    $('vpProg').hidden = false;
+    if (v.total) { $('vpProg').max = v.total; $('vpProg').value = v.done; }
+    $('msg').textContent = v.stage + (v.total ? ' ' + Math.round(v.done / v.total * 100) + '%' : '…');
+  } else if (v.stage) $('msg').textContent = v.stage + '… ' + (v.n || '') + ' files';
+});
+async function checkDeps(){
+  const init = await window.sync2Window.setupGet();
+  if (init) Object.assign(cfg, init);
+  const s = cfg.samantha || {};
+  $('samantha').innerHTML = s.available
+    ? '<span class="ok">✓ Samantha voice found:</span> ' + s.selected
+    : '<span class="bad">Samantha Compact not found.</span> <small>Recorded prompts still play; unrecorded lines will be silent.</small>';
+  $('samanthaLink').hidden = !!s.available;
+  const vp = cfg.voicePack || {};
+  $('voicePack').innerHTML = vp.available
+    ? '<span class="ok">✓ Voice pack installed</span> (' + vp.model + ')'
+    : 'Voice pack not installed — voice button / “Hey SYNC” unavailable until downloaded.';
+  $('getVoicePack').disabled = !!vp.available;
+  const vc = cfg.vcRedist || {};
+  $('vcRedist').innerHTML = vc.available ? ''
+    : '<span class="bad">Microsoft VC++ runtime not found</span> <small>— the voice pack needs it. <a href="#" id="vcLink">Download from Microsoft</a>, install, then Re-check.</small>';
+  const vcLink = $('vcLink');
+  if (vcLink) vcLink.onclick = e => { e.preventDefault(); window.sync2Window.setupOpenExternal(vc.url); };
+  render();
+}
+$('getVoicePack').onclick = async () => {
+  $('getVoicePack').disabled = true;
+  const r = await window.sync2Window.setupInstallVoicePack();
+  $('vpProg').hidden = true;
+  $('msg').innerHTML = r && r.ok ? '<span class="ok">Voice pack installed.</span>'
+    : '<span class="bad">Voice pack download failed: ' + ((r && r.error) || '') + '</span>';
+  checkDeps();
+};
+$('samanthaLink').onclick = () => window.sync2Window.setupOpenExternal(cfg.samanthaUrl);
+$('recheck').onclick = checkDeps;
+checkDeps();
+</script></body></html>

@@ -1,0 +1,1 @@
+&telenavPlugin=\TeleNav\TDI\TDINavCore&chunks=\Release\&

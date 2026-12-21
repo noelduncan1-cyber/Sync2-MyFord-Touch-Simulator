@@ -1,0 +1,27 @@
+# Dependencies / build output
+node_modules/
+dist/
+*.asar
+*.zip
+!bt/bt-bundle.zip
+
+# Extracted firmware tree — supplied by each user (EA5T-14D544-BA), never committed
+extracted-fs/*
+!extracted-fs/.gitkeep
+
+# Optional voice pack (whisper exe + models)
+asr/*
+!asr/.gitkeep
+
+# Ruffle is fetched from npm at start/build time
+public/ruffle/
+
+# Local state / caches / personal data
+sync2-state.json
+sync2-config.json
+launch.log
+bt-art/
+*.bak
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -1,8 +1,12 @@
 <div align="center">
 
-# SYNC 2 MyFord Touch Emulator
+# SYNC 2 MyFord Touch Simulator
 
 **Ford SYNC 2, running on your Windows PC.**
+
+It runs Ford’s official SYNC 2 screens, but underneath is a
+from-scratch backend — not the real SYNC 2 OS or APIM. That’s why
+it’s a simulator.
 
 MyFord Touch on Windows. Play your music, stream Bluetooth Audio from
 your phone, play a CD, use voice commands, and open the gauge cluster
@@ -345,8 +349,8 @@ experience (Bluetooth Audio, CD, and Samantha Compact are Windows
 features; the UI itself runs anywhere Electron does).
 
 ```bat
-git clone https://github.com/noelduncan1-cyber/sync2-myford-touch-emulator.git
-cd sync2-myford-touch-emulator
+git clone https://github.com/noelduncan1-cyber/Sync2-MyFord-Touch-Simulator.git
+cd Sync2-MyFord-Touch-Simulator
 npm install
 npm start
 ```

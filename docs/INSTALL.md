@@ -1,4 +1,4 @@
-# Installing SYNC 2 MyFord Touch Emulator
+# Installing SYNC 2 MyFord Touch Simulator
 
 ## The easy way — 3 steps
 
@@ -51,8 +51,8 @@ Settings and the installed firmware live in `%APPDATA%\SYNC2-Host\`
 Requirements: Windows 10/11, Node.js 18+.
 
 ```bat
-git clone https://github.com/noelduncan1-cyber/sync2-myford-touch-emulator.git
-cd sync2-myford-touch-emulator
+git clone https://github.com/noelduncan1-cyber/Sync2-MyFord-Touch-Simulator.git
+cd Sync2-MyFord-Touch-Simulator
 npm install
 npm start
 ```

@@ -44,7 +44,7 @@ function samanthaStatus(appDir) {
 function download(url, dst, progress, redirects = 0) {
   return new Promise((resolve, reject) => {
     if (redirects > 8) return reject(new Error('too many redirects'));
-    https.get(url, { headers: { 'User-Agent': 'sync2-myford-touch-emulator' } }, res => {
+    https.get(url, { headers: { 'User-Agent': 'sync2-myford-touch-simulator' } }, res => {
       if ([301, 302, 303, 307, 308].includes(res.statusCode) && res.headers.location) {
         res.resume();
         return resolve(download(res.headers.location, dst, progress, redirects + 1));

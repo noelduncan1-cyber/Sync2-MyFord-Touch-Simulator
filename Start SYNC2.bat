@@ -1,5 +1,5 @@
 @echo off
-title SYNC 2 MyFord Touch Emulator
+title SYNC 2 MyFord Touch Simulator
 cd /d "%~dp0"
 where node >nul 2>nul
 if errorlevel 1 (

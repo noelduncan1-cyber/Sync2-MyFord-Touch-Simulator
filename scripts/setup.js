@@ -1,7 +1,7 @@
 // Friendly environment check: `npm run setup`
 const fs = require('fs'), path = require('path'), os = require('os');
 const root = path.join(__dirname, '..');
-console.log('SYNC 2 MyFord Touch Emulator — setup check\n');
+console.log('SYNC 2 MyFord Touch Simulator — setup check\n');
 console.log('Node', process.version, Number(process.versions.node.split('.')[0]) >= 18 ? '✓' : '✗ (need 18+)');
 for (const d of ['extracted-fs', 'packages', 'asr', 'public/splash', 'public/assets', 'public/cluster', 'public/fonts'])
   fs.mkdirSync(path.join(root, d), { recursive: true });

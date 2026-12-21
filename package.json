@@ -1,7 +1,7 @@
 {
-  "name": "sync2-myford-touch-emulator",
+  "name": "sync2-myford-touch-simulator",
   "version": "1.0.0",
-  "description": "Ford SYNC 2 (MyFord Touch) running on a PC: real firmware screens in Ruffle with a fake-backend host",
+  "description": "Ford SYNC 2 (MyFord Touch) simulator for PC: official firmware screens in Ruffle with a from-scratch backend underneath, not the real SYNC 2 OS/APIM",
   "main": "electron/main.js",
   "scripts": {
     "setup": "node scripts/setup.js",
@@ -16,7 +16,7 @@
     "ford",
     "sync-2",
     "myford-touch",
-    "emulator",
+    "simulator",
     "ruffle",
     "electron",
     "flash",

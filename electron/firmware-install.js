@@ -124,8 +124,21 @@ function findExfat(buf) {
   return -1;
 }
 function extractExfat(imgPath, dst, progress) {
-  const buf = fs.readFileSync(imgPath);
-  const base = findExfat(buf);
+  let buf = fs.readFileSync(imgPath);
+  let base = findExfat(buf);
+  if (base < 0) {
+    // Ford .sec is a chunk-mapped NAND image, not a raw disk: 8 MiB data
+    // chunks at stride 8388672 (64-byte gap), first payload at 61012.
+    // Dechunk and scan again.
+    const DATA = 8388608, STRIDE = 8388672, FIRST = 61012;
+    if (buf.length > FIRST + DATA) {
+      const parts = [];
+      for (let off = FIRST; off < buf.length; off += STRIDE)
+        parts.push(buf.subarray(off, Math.min(off + DATA, buf.length)));
+      buf = Buffer.concat(parts);
+      base = findExfat(buf);
+    }
+  }
   if (base < 0) throw new Error('no exFAT partition found in that image');
   const u32 = o => buf.readUInt32LE(base + o);
   const bytesPerSector = 1 << buf[base + 108];

@@ -80,7 +80,7 @@ const dz = makeZip([['8inchSkins/Ford/Home.swf', 'x']]);
 // exFAT scan: signature at a sector boundary
 const img = Buffer.alloc(4096);
 img.write('EXFAT   ', 1024 + 3, 'ascii'); img[1024 + 510] = 0x55; img[1024 + 511] = 0xaa;
-img.writeUInt32LE(24, 1024 + 80); img[1024 + 108] = 9; img[1024 + 109] = 3; img[1024 + 110] = 2;
+img.writeUInt32LE(24, 1024 + 80); img.writeUInt32LE(2, 1024 + 96); img[1024 + 108] = 9; img[1024 + 109] = 3; img[1024 + 110] = 2;
 ok(findExfat(img) === 1024, 'exFAT boot sector found at partition offset');
 ok(findExfat(Buffer.alloc(4096)) === -1, 'no exFAT in blank image');
 

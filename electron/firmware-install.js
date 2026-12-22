@@ -113,13 +113,19 @@ function unzipTo(zipPath, dst, progress) {
    512-byte boundaries), then walks the directory tree via FAT chains
    and extracts every file. Read-only; no timestamps/attrs needed. */
 function findExfat(buf) {
-  for (let off = 0; off + 512 <= buf.length; off += 512) {
-    if (buf.toString('ascii', off + 3, off + 11) !== 'EXFAT   ') continue;
-    if (buf[off + 510] !== 0x55 || buf[off + 511] !== 0xaa) continue;
-    const bps = buf[off + 108], spc = buf[off + 109], fats = buf[off + 110];
-    if (bps < 9 || bps > 12 || spc > 25 || (fats !== 1 && fats !== 2)) continue;
-    if (buf.readUInt32LE(off + 80) < 24) continue; // FatOffset sanity
-    return off;
+  // TexFAT (Windows CE) boot sectors may not carry the 0x55AA signature
+  // or standard field values, so scan for the OEM name anywhere and
+  // validate loosely.
+  let idx = 0;
+  while ((idx = buf.indexOf('EXFAT   ', idx)) >= 0) {
+    const off = idx - 3;
+    if (off >= 0 && off + 512 <= buf.length) {
+      const bps = buf[off + 108], spc = buf[off + 109], fats = buf[off + 110];
+      if (bps >= 9 && bps <= 12 && spc <= 25 && (fats === 1 || fats === 2) &&
+          buf.readUInt32LE(off + 80) >= 1 && buf.readUInt32LE(off + 96) >= 2)
+        return off;
+    }
+    idx += 8;
   }
   return -1;
 }

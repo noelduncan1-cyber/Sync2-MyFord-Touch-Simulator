@@ -1,6 +1,6 @@
 {
   "name": "sync2-myford-touch-simulator",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Ford SYNC 2 (MyFord Touch) simulator for PC: official firmware screens in Ruffle with a from-scratch backend underneath, not the real SYNC 2 OS/APIM",
   "main": "electron/main.js",
   "scripts": {

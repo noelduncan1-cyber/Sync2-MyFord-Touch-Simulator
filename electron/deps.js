@@ -68,9 +68,20 @@ function voicePackStatus(asrDir) {
   return { available: fs.existsSync(exe) && !!model, exe: fs.existsSync(exe), model: model || null };
 }
 
+function removeDir(dir) {
+  try {
+    fs.rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 250 });
+  } catch (e) { /* leftover temp is harmless; next run cleans it */ }
+}
+
 async function installVoicePack(asrDir, progress = () => {}) {
   fs.mkdirSync(asrDir, { recursive: true });
   const tmp = path.join(asrDir, '.download');
+  // A previous attempt can leave .download behind (on Windows, deleting
+  // freshly extracted exe/DLL files often fails while antivirus is still
+  // scanning them). Clean it first, and never let temp cleanup fail an
+  // install that otherwise worked.
+  removeDir(tmp);
   fs.mkdirSync(tmp, { recursive: true });
   try {
     progress('downloading whisper.cpp', 0, 0);
@@ -89,14 +100,15 @@ async function installVoicePack(asrDir, progress = () => {}) {
     if (!exeSrc) throw new Error('whisper-cli.exe not found in download');
     const relDir = path.join(asrDir, 'win64', 'Release');
     fs.mkdirSync(relDir, { recursive: true });
-    for (const f of fs.readdirSync(path.dirname(exeSrc)))
-      fs.copyFileSync(path.join(path.dirname(exeSrc), f), path.join(relDir, f));
+    for (const e of fs.readdirSync(path.dirname(exeSrc), { withFileTypes: true }))
+      if (e.isFile())
+        fs.copyFileSync(path.join(path.dirname(exeSrc), e.name), path.join(relDir, e.name));
     progress('downloading voice model', 0, 0);
     await download(WHISPER_MODEL_URL, path.join(asrDir, 'ggml-base.en-q5_1.bin'),
       (d, t) => progress('downloading voice model', d, t));
     return voicePackStatus(asrDir);
   } finally {
-    fs.rmSync(tmp, { recursive: true, force: true });
+    removeDir(tmp);
   }
 }
 
@@ -108,4 +120,4 @@ function vcRedistStatus() {
         resolve({ available: !err && /0x1/.test(String(stdout || '')), url: VCREDIST_URL }));
   });
 }
-module.exports = { samanthaStatus, voicePackStatus, installVoicePack, vcRedistStatus, SAMANTHA_INFO_URL, VCREDIST_URL };
+module.exports = { samanthaStatus, voicePackStatus, installVoicePack, vcRedistStatus, SAMANTHA_INFO_URL, VCREDIST_URL, _removeDir: removeDir };

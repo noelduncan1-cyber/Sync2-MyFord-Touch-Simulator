@@ -208,16 +208,43 @@ async function installFirmware(src, destRoot, progress = () => {}) {
       await copyTree(tree, path.join(tmpRoot, 'firmware'), n => progress('copying', n));
       tree = path.join(tmpRoot, 'firmware');
     } else if (/\.zip$/i.test(src)) {
-      progress('unzipping', 0);
-      unzipTo(src, stage, n => progress('unzipping', n));
-      tree = findTree(stage);
-      if (!tree) { // Ford update zip: contains the .sec
-        const sec = findFile(stage, /\.sec$/i);
-        if (!sec) throw new Error('no firmware tree or .sec image inside that zip');
-        progress('extracting', 0);
-        extractExfat(sec, path.join(tmpRoot, 'firmware'), n => progress('extracting', n));
-        tree = path.join(tmpRoot, 'firmware');
-      } else if (tree !== path.join(tmpRoot, 'firmware')) {
+      // Ford's update download nests zips: outer zip -> SyncMyRide/
+      // EA5T-14D544-BA.zip -> EA5T-14D544-BA.sec. Keep unwrapping until
+      // a firmware tree or a .sec shows up (bounded, largest zip first
+      // so the main package wins over language/accessory zips).
+      let zipSrc = src;
+      for (let depth = 0; depth < 4 && !tree; depth++) {
+        const stageN = path.join(tmpRoot, 'stage' + depth);
+        progress('unzipping', 0);
+        unzipTo(zipSrc, stageN, n => progress('unzipping', n));
+        tree = findTree(stageN);
+        if (tree) break;
+        const sec = findFile(stageN, /\.sec$/i);
+        if (sec) {
+          progress('extracting', 0);
+          extractExfat(sec, path.join(tmpRoot, 'firmware'), n => progress('extracting', n));
+          tree = path.join(tmpRoot, 'firmware');
+          break;
+        }
+        const nested = [];
+        (function collect(d, dep) {
+          if (dep > 6) return;
+          let ents = []; try { ents = fs.readdirSync(d, { withFileTypes: true }); } catch (e) { return; }
+          for (const e of ents) {
+            const full = path.join(d, e.name);
+            if (e.isDirectory()) collect(full, dep + 1);
+            else if (/\.zip$/i.test(e.name)) nested.push(full);
+          }
+        })(stageN, 0);
+        if (!nested.length) break;
+        nested.sort((a, b) => {
+          const score = p => (/14D544/i.test(path.basename(p)) ? 1e15 : 0) + fs.statSync(p).size;
+          return score(b) - score(a);
+        });
+        zipSrc = nested[0];
+      }
+      if (!tree) throw new Error('no firmware tree or .sec image inside that zip');
+      if (tree !== path.join(tmpRoot, 'firmware')) {
         await copyTree(tree, path.join(tmpRoot, 'firmware'), n => progress('copying', n));
         tree = path.join(tmpRoot, 'firmware');
       }

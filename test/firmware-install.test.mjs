@@ -50,6 +50,20 @@ ok(fs.existsSync(path.join(r1.tree, '8inchSkins', 'Ford', 'Home.swf')), 'zip ins
 ok(r1.swfs === 2, 'zip install counts SWFs');
 ok(!fs.existsSync(path.join(tmp, 'evil.txt')), 'zip-slip entry does not escape');
 
+// Ford update download structure: outer zip -> SyncMyRide/<pkg>.zip -> tree,
+// with a smaller accessory zip alongside that must not win.
+const innerZip = makeZip(treeEntries);
+const outerZip = makeZip([
+  ['autoinstall.lst', 'x'],
+  ['SyncMyRide/EA5T-14F497-AE.zip', makeZip([['readme.txt', 'language pack']])],
+  ['SyncMyRide/EA5T-14D544-BA.zip', innerZip],
+]);
+const outerPath = path.join(tmp, 'ford-update.zip');
+fs.writeFileSync(outerPath, outerZip);
+const r3 = await installFirmware(outerPath, path.join(tmp, 'out-nested'));
+ok(fs.existsSync(path.join(r3.tree, '8inchSkins', 'Ford', 'Home.swf')), 'nested Ford update zip installs');
+ok(r3.swfs === 2, 'nested install counts SWFs');
+
 // folder install (parent containing extracted-fs)
 const parent = path.join(tmp, 'parent');
 fs.mkdirSync(path.join(parent, 'extracted-fs', '8inchSkins', 'Ford'), { recursive: true });

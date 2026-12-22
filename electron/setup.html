@@ -78,6 +78,7 @@ function render(){
 async function installFrom(p){
   if (!p) return;
   $('msg').textContent = 'Installing firmware…';
+  $('fsPath').textContent = 'Installing firmware… this can take a few minutes on a slow drive.';
   $('fwProg').hidden = false; $('fwProg').removeAttribute('value');
   const r = await window.sync2Window.setupInstallFirmware(p);
   $('fwProg').hidden = true;
@@ -110,7 +111,8 @@ window.sync2Window.onSetupProgress(v => {
     $('vpProg').hidden = false;
     if (v.total) { $('vpProg').max = v.total; $('vpProg').value = v.done; }
     $('msg').textContent = v.stage + (v.total ? ' ' + Math.round(v.done / v.total * 100) + '%' : '…');
-  } else if (v.stage) $('msg').textContent = v.stage + '… ' + (v.n || '') + ' files';
+  } else if (v.stage) { const t = v.stage + '… ' + (v.n || '') + ' files';
+    $('msg').textContent = t; $('fsPath').textContent = 'Installing firmware — ' + t; }
 });
 async function checkDeps(){
   const init = await window.sync2Window.setupGet();

@@ -9,8 +9,8 @@
     "server": "node scripts/fetch-ruffle.js && node server.js",
     "test": "node test/run-all.mjs",
     "build:bootstrap": "sh tools/build-bootstrap.sh",
-    "dist:win": "node scripts/fetch-ruffle.js && electron-builder --win portable",
-    "dist:win:installer": "node scripts/fetch-ruffle.js && electron-builder --win nsis"
+    "dist:win": "node scripts/fetch-ruffle.js && electron-builder --win portable --publish never",
+    "dist:win:installer": "node scripts/fetch-ruffle.js && electron-builder --win nsis --publish never"
   },
   "keywords": [
     "ford",
@@ -58,8 +58,7 @@
       "target": [
         "portable",
         "nsis"
-      ],
-      "icon": "build/icon.png"
+      ]
     },
     "portable": {
       "artifactName": "SYNC2-Host-portable.exe"

@@ -172,6 +172,11 @@ Trigger a crash from the debug window and the full 911 Assist sequence runs. Mus
 
 Samantha speaks first, using her recorded prompts: she announces the crash and your brand — Ford, Lincoln, or Mercury — reads the latitude and longitude digit by digit, then reports the impact type, airbag and seat-belt status, and speed change before the line opens and the call ends. The coordinates and crash details are set in the debug window. You can also run the Assist-off and no-phone versions. When it's over, Bluetooth Audio resumes if it was playing, and USB music comes back at half volume. No real call is placed.
 
+<div align="center">
+<a href="https://youtu.be/ehorLGfmecg"><img src="https://img.youtube.com/vi/ehorLGfmecg/hqdefault.jpg" width="640" alt="Watch the 911 Assist simulation on YouTube"></a>
+<br><sub>▶ Watch the 911 Assist simulation on YouTube</sub>
+</div>
+
 | 911 countdown | Emergency call |
 |---|---|
 | <img src="docs/screenshots/emergency-countdown.png" width="390" alt="911 Assist countdown"> | <img src="docs/screenshots/emergency-call.png" width="390" alt="Emergency call screen"> |

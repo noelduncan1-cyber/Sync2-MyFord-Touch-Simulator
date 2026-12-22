@@ -103,7 +103,7 @@ ipcMain.handle('sync2:setup-finish', (e, cfg) => {
 function maybeSetupThenStart() {
   const cfg = loadConfig();
   const fw = findFirmware(cfg);
-  if (fw) {
+  if (fw && !cfg.forceSetup) {
     process.env.SYNC_FS = fw;
     if (cfg.musicDir && !process.env.SYNC_MUSIC_DIR)
       process.env.SYNC_MUSIC_DIR = cfg.musicDir;
@@ -484,7 +484,7 @@ function startApp() {
         { label: 'Gauge Cluster', accelerator: 'CmdOrCtrl+G', click: createClusterWindow },
         { label: 'Toggle Debug Window', accelerator: 'CmdOrCtrl+D', click: toggleDebug },
         { label: 'Reload SYNC', accelerator: 'CmdOrCtrl+R', click: () => syncWin && syncWin.reload() },
-        { label: 'First-run setup…', click: () => { saveConfig({}); app.relaunch(); app.exit(0); } },
+        { label: 'First-run setup…', click: () => { saveConfig({ ...loadConfig(), forceSetup: true }); app.relaunch(); app.exit(0); } },
         { type: 'separator' }, { role: 'quit' },
       ]},
       { label: 'View', submenu: [

@@ -76,15 +76,22 @@ function render(){
   $('go').disabled = !(cfg.syncFs && cfg.fsValid);
 }
 async function installFrom(p){
-  if (!p) return;
+  if (!p || installFrom.busy) return;
+  installFrom.busy = true;
+  $('pickFile').disabled = true; $('pickFs').disabled = true;
   $('msg').textContent = 'Installing firmware…';
   $('fsPath').textContent = 'Installing firmware… this can take a few minutes on a slow drive.';
   $('fwProg').hidden = false; $('fwProg').removeAttribute('value');
   const r = await window.sync2Window.setupInstallFirmware(p);
   $('fwProg').hidden = true;
+  installFrom.busy = false;
+  $('pickFile').disabled = false; $('pickFs').disabled = false;
   if (r && r.ok) { cfg.syncFs = r.path; cfg.fsValid = true;
     $('msg').innerHTML = '<span class="ok">Firmware installed (' + r.swfs + ' skin SWFs).</span>'; }
-  else $('msg').innerHTML = '<span class="bad">' + ((r && r.error) || 'install failed') + '</span>';
+  else { const err = (r && r.error) || 'install failed';
+    $('msg').innerHTML = '<span class="bad">' + err + '</span>';
+    $('fsPath').innerHTML = '<span class="bad">Firmware install failed: ' + err + '</span>';
+    return; }
   render();
 }
 const drop = $('drop');

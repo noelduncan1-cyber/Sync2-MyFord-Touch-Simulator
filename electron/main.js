@@ -92,6 +92,10 @@ ipcMain.handle('sync2:setup-pick', async (e, kind) => {
 });
 ipcMain.handle('sync2:setup-finish', (e, cfg) => {
   saveConfig({ syncFs: cfg.syncFs || '', musicDir: cfg.musicDir || '' });
+  // server.js reads these at require time in startApp(); without this
+  // the first launch after setup cannot find userData/firmware.
+  if (cfg.syncFs) process.env.SYNC_FS = cfg.syncFs;
+  if (cfg.musicDir) process.env.SYNC_MUSIC_DIR = cfg.musicDir;
   if (setupWin && !setupWin.isDestroyed()) setupWin.close();
   startApp();
   return true;

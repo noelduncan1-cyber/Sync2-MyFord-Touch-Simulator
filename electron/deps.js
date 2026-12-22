@@ -89,7 +89,7 @@ async function installVoicePack(asrDir, progress = () => {}) {
     await download(WHISPER_ZIP_URL, zip, (d, t) => progress('downloading whisper.cpp', d, t));
     progress('unzipping whisper.cpp', 0, 0);
     const stage = path.join(tmp, 'stage');
-    unzipTo(zip, stage);
+    await unzipTo(zip, stage);
     // Normalize to asr/win64/Release/whisper-cli.exe (+ its DLLs beside it)
     let exeSrc = null;
     const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {

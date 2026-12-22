@@ -57,7 +57,9 @@ and everything else is automatic.</p>
  <p><small>Recorded Samantha prompts work either way. For Samantha to speak
  lines that weren't recorded, you need the free Classic Voices app: click
  “Download Classic Voices for Samantha…”, install the Windows version, open
- it and download the Samantha voice, then come back here and click Re-check.
+ it and download this exact voice: <b>iOS → iOS 6 (6.1.6) → English
+ (United States) → Samantha (Enhanced)</b>. (Samantha Compact also works if
+ you already have it.) Then come back here and click Re-check.
  Classic Voices is a third-party project (not affiliated with
  Apple/Cerence/Ford), so SYNC 2 can't download Samantha for you. The voice pack
  (whisper.cpp + model, MIT) enables the voice button and “Hey SYNC”.</small></p>
@@ -131,7 +133,7 @@ async function checkDeps(){
   const s = cfg.samantha || {};
   $('samantha').innerHTML = s.available
     ? '<span class="ok">✓ Samantha voice found:</span> ' + s.selected
-    : '<span class="bad">Samantha Compact not found.</span> <small>Recorded prompts still play; unrecorded lines will be silent. Download Classic Voices below, install Samantha in it, then Re-check.</small>';
+    : '<span class="bad">Samantha voice not found.</span> <small>Recorded prompts still play; unrecorded lines will be silent. In Classic Voices download: iOS → iOS 6 (6.1.6) → English (United States) → Samantha (Enhanced), then Re-check.</small>';
   $('samanthaLink').hidden = !!s.available;
   const vp = cfg.voicePack || {};
   $('voicePack').innerHTML = vp.available

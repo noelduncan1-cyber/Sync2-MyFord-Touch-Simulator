@@ -32,10 +32,13 @@ Settings and the installed firmware live in `%APPDATA%\SYNC2-Host\`
 - **Voice pack (free, open-source)**: one click in setup downloads
   whisper.cpp + the ggml model for the voice button and "Hey SYNC".
   Local-only recognition; nothing leaves the PC.
-- **Samantha Compact voice**: setup detects it if installed and uses it
-  for unrecorded lines. It's a commercial Nuance voice, so it can't be
-  auto-downloaded legally — recorded Samantha prompts work without it,
-  unrecorded lines are silent until it's installed.
+- **Samantha voice**: setup detects it if installed and uses it
+  for unrecorded lines. Get it from the free Classic Voices app
+  (linked in setup): download **iOS → iOS 6 (6.1.6) → English
+  (United States) → Samantha (Enhanced)**, then click Re-check in
+  setup. Samantha Compact also works if you already have it.
+  Recorded Samantha prompts work without it; unrecorded lines are
+  silent until it's installed.
 - **Bluetooth Audio**: pair your phone with the PC in Windows Settings
   first; the backend is embedded, nothing else to install. Use a decent
   adapter in a rear USB 2.0 port; in Device Manager, uncheck "Allow the

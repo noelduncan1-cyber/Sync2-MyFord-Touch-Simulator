@@ -51,11 +51,15 @@ and everything else is automatic.</p>
  <progress id="vpProg" hidden></progress>
  <div class="row">
    <button class="secondary" id="getVoicePack">Download voice pack (free, open-source)</button>
-   <button class="secondary" id="samanthaLink" hidden>About Samantha Compact…</button>
+   <button class="secondary" id="samanthaLink" hidden>Download Classic Voices for Samantha…</button>
    <button class="secondary" id="recheck">Re-check</button>
  </div>
- <p><small>Recorded Samantha prompts work either way. Samantha Compact is a
- third-party voice (Classic Voices project, not affiliated with Apple/Cerence/Ford), so it can't be auto-downloaded — install it from its own releases page, download Samantha there, then Re-check. If it's installed on this PC it's detected and used for unrecorded lines. The voice pack
+ <p><small>Recorded Samantha prompts work either way. For Samantha to speak
+ lines that weren't recorded, you need the free Classic Voices app: click
+ “Download Classic Voices for Samantha…”, install the Windows version, open
+ it and download the Samantha voice, then come back here and click Re-check.
+ Classic Voices is a third-party project (not affiliated with
+ Apple/Cerence/Ford), so SYNC 2 can't download Samantha for you. The voice pack
  (whisper.cpp + model, MIT) enables the voice button and “Hey SYNC”.</small></p>
 </div>
 
@@ -127,7 +131,7 @@ async function checkDeps(){
   const s = cfg.samantha || {};
   $('samantha').innerHTML = s.available
     ? '<span class="ok">✓ Samantha voice found:</span> ' + s.selected
-    : '<span class="bad">Samantha Compact not found.</span> <small>Recorded prompts still play; unrecorded lines will be silent.</small>';
+    : '<span class="bad">Samantha Compact not found.</span> <small>Recorded prompts still play; unrecorded lines will be silent. Download Classic Voices below, install Samantha in it, then Re-check.</small>';
   $('samanthaLink').hidden = !!s.available;
   const vp = cfg.voicePack || {};
   $('voicePack').innerHTML = vp.available

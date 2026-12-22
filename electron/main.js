@@ -29,6 +29,18 @@ function saveConfig(cfg) {
   try { fs.mkdirSync(path.dirname(configFile()), { recursive: true });
     fs.writeFileSync(configFile(), JSON.stringify(cfg, null, 2)); } catch (e) {}
 }
+/* Remember whether the debug / cluster windows were open, so a
+   relaunch restores the same set of windows the user left (first
+   run: SYNC only). Closing a window yourself records closed;
+   windows closing because the app is quitting (goodbye playing /
+   done) must NOT overwrite the remembered open state. */
+function rememberWindowOpen(key, open) {
+  if (goodbyeState !== 'idle') return;
+  const cfg = loadConfig();
+  if (cfg[key] === open) return;
+  cfg[key] = open;
+  saveConfig(cfg);
+}
 const fsValid = p => !!p && fs.existsSync(path.join(p, '8inchSkins'));
 function findFirmware(cfg) {
   const cands = [process.env.SYNC_FS, cfg.syncFs, path.join(app.getPath('userData'), 'firmware'),
@@ -91,7 +103,8 @@ ipcMain.handle('sync2:setup-pick', async (e, kind) => {
   return { path: chosen, valid: kind === 'fs' ? fsValid(chosen) : true };
 });
 ipcMain.handle('sync2:setup-finish', (e, cfg) => {
-  saveConfig({ syncFs: cfg.syncFs || '', musicDir: cfg.musicDir || '' });
+  saveConfig({ ...loadConfig(), syncFs: cfg.syncFs || '',
+    musicDir: cfg.musicDir || '', forceSetup: false });
   // server.js reads these at require time in startApp(); without this
   // the first launch after setup cannot find userData/firmware.
   if (cfg.syncFs) process.env.SYNC_FS = cfg.syncFs;
@@ -396,6 +409,7 @@ function broadcastFullscreen(v) {
     if (win && !win.isDestroyed()) win.webContents.send('sync2:fullscreen', v);
 }
 function createDebugWindow() {
+  rememberWindowOpen('debugOpen', true);
   if (debugWin) { debugWin.show(); debugWin.focus(); return; }
   debugWin = new BrowserWindow({
     ...savedPos('debug', 800, 480),
@@ -407,9 +421,11 @@ function createDebugWindow() {
   trackWindowPosition(debugWin, 'debug', posFile());
   showWhenReady(debugWin, 'debug');
   debugWin.loadURL(baseUrl + '/?debug=1&demo=1&splash=none');
+  debugWin.on('close', () => rememberWindowOpen('debugOpen', false));
   debugWin.on('closed', () => { debugWin = null; });
 }
 function createClusterWindow() {
+  rememberWindowOpen('clusterOpen', true);
   if (clusterWin) { clusterWin.show(); clusterWin.focus(); return; }
   /* Physical-size scaling . Measured from his 1920x1080
      screenshot: SYNC content is exactly 800x480 (x1036-1835,
@@ -438,11 +454,13 @@ function createClusterWindow() {
   trackWindowPosition(clusterWin,'cluster',posFile());
   showWhenReady(clusterWin, 'cluster');
   clusterWin.loadURL(baseUrl + '/cluster.html');
+  clusterWin.on('close',()=>rememberWindowOpen('clusterOpen', false));
   clusterWin.on('closed',()=>{clusterWin=null});
 }
 function toggleDebug() {
   if (!debugWin) return createDebugWindow();
-  if (debugWin.isVisible()) debugWin.hide(); else { debugWin.show(); debugWin.focus(); }
+  if (debugWin.isVisible()) { debugWin.hide(); rememberWindowOpen('debugOpen', false); }
+  else { debugWin.show(); debugWin.focus(); rememberWindowOpen('debugOpen', true); }
 }
 
 /* Single instance (launch safety 2026-12-21): if a previous
@@ -455,8 +473,10 @@ if (!gotInstanceLock) {
 } else {
   app.on('second-instance', () => {
     launchLog('second-instance: surfacing existing windows');
-    for (const w of [syncWin, debugWin, clusterWin])
+    for (const w of [syncWin, clusterWin])
       if (w && !w.isDestroyed()) { w.show(); }
+    // A debug window the user toggled off stays off.
+    if (debugWin && !debugWin.isDestroyed() && debugWin.isVisible()) debugWin.show();
     if (syncWin && !syncWin.isDestroyed()) syncWin.focus();
   });
   app.whenReady().then(() => {
@@ -496,8 +516,11 @@ function startApp() {
       ]},
     ]));
     launchLog('server listening ' + baseUrl + ', creating windows');
-    createSyncWindow(); // one window by default; debug (Ctrl+D) and
-    // cluster (Ctrl+G) open on demand from the SYNC menu.
+    createSyncWindow(); // SYNC always; debug (Ctrl+D) and cluster
+    // (Ctrl+G) reopen only if they were open when the app last quit.
+    const winCfg = loadConfig();
+    if (winCfg.debugOpen) createDebugWindow();
+    if (winCfg.clusterOpen) createClusterWindow();
   });
 }
 app.on('window-all-closed', () => app.quit());
